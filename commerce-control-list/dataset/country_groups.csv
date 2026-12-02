@@ -1,0 +1,2801 @@
+country_name,iso3,group_code,group_name,member
+Afghanistan,AFG,A:1,Wassenaar participating states,0
+Afghanistan,AFG,A:2,Missile technology control regime,0
+Afghanistan,AFG,A:3,Australia group,0
+Afghanistan,AFG,A:4,Nuclear suppliers group,0
+Afghanistan,AFG,A:5,Close allies and partners,0
+Afghanistan,AFG,A:6,Additional partners subject to targeted controls,0
+Afghanistan,AFG,B,Countries eligible for License Exception GBS,1
+Afghanistan,AFG,D:1,National Security,0
+Afghanistan,AFG,D:2,Nuclear,0
+Afghanistan,AFG,D:3,Chemical & Biological,1
+Afghanistan,AFG,D:4,Missile Technology,0
+Afghanistan,AFG,D:5,U.S. Arms Embargoed Countries,1
+Afghanistan,AFG,E:1,Terrorist supporting countries,0
+Afghanistan,AFG,E:2,Unilateral embargo,0
+Albania,ALB,A:1,Wassenaar participating states,0
+Albania,ALB,A:2,Missile technology control regime,0
+Albania,ALB,A:3,Australia group,0
+Albania,ALB,A:4,Nuclear suppliers group,0
+Albania,ALB,A:5,Close allies and partners,0
+Albania,ALB,A:6,Additional partners subject to targeted controls,1
+Albania,ALB,B,Countries eligible for License Exception GBS,1
+Albania,ALB,D:1,National Security,0
+Albania,ALB,D:2,Nuclear,0
+Albania,ALB,D:3,Chemical & Biological,0
+Albania,ALB,D:4,Missile Technology,0
+Albania,ALB,D:5,U.S. Arms Embargoed Countries,0
+Albania,ALB,E:1,Terrorist supporting countries,0
+Albania,ALB,E:2,Unilateral embargo,0
+Algeria,DZA,A:1,Wassenaar participating states,0
+Algeria,DZA,A:2,Missile technology control regime,0
+Algeria,DZA,A:3,Australia group,0
+Algeria,DZA,A:4,Nuclear suppliers group,0
+Algeria,DZA,A:5,Close allies and partners,0
+Algeria,DZA,A:6,Additional partners subject to targeted controls,0
+Algeria,DZA,B,Countries eligible for License Exception GBS,1
+Algeria,DZA,D:1,National Security,0
+Algeria,DZA,D:2,Nuclear,0
+Algeria,DZA,D:3,Chemical & Biological,0
+Algeria,DZA,D:4,Missile Technology,0
+Algeria,DZA,D:5,U.S. Arms Embargoed Countries,0
+Algeria,DZA,E:1,Terrorist supporting countries,0
+Algeria,DZA,E:2,Unilateral embargo,0
+Andorra,AND,A:1,Wassenaar participating states,0
+Andorra,AND,A:2,Missile technology control regime,0
+Andorra,AND,A:3,Australia group,0
+Andorra,AND,A:4,Nuclear suppliers group,0
+Andorra,AND,A:5,Close allies and partners,0
+Andorra,AND,A:6,Additional partners subject to targeted controls,0
+Andorra,AND,B,Countries eligible for License Exception GBS,1
+Andorra,AND,D:1,National Security,0
+Andorra,AND,D:2,Nuclear,0
+Andorra,AND,D:3,Chemical & Biological,0
+Andorra,AND,D:4,Missile Technology,0
+Andorra,AND,D:5,U.S. Arms Embargoed Countries,0
+Andorra,AND,E:1,Terrorist supporting countries,0
+Andorra,AND,E:2,Unilateral embargo,0
+Angola,AGO,A:1,Wassenaar participating states,0
+Angola,AGO,A:2,Missile technology control regime,0
+Angola,AGO,A:3,Australia group,0
+Angola,AGO,A:4,Nuclear suppliers group,0
+Angola,AGO,A:5,Close allies and partners,0
+Angola,AGO,A:6,Additional partners subject to targeted controls,0
+Angola,AGO,B,Countries eligible for License Exception GBS,1
+Angola,AGO,D:1,National Security,0
+Angola,AGO,D:2,Nuclear,0
+Angola,AGO,D:3,Chemical & Biological,0
+Angola,AGO,D:4,Missile Technology,0
+Angola,AGO,D:5,U.S. Arms Embargoed Countries,0
+Angola,AGO,E:1,Terrorist supporting countries,0
+Angola,AGO,E:2,Unilateral embargo,0
+Antigua and Barbuda,ATG,A:1,Wassenaar participating states,0
+Antigua and Barbuda,ATG,A:2,Missile technology control regime,0
+Antigua and Barbuda,ATG,A:3,Australia group,0
+Antigua and Barbuda,ATG,A:4,Nuclear suppliers group,0
+Antigua and Barbuda,ATG,A:5,Close allies and partners,0
+Antigua and Barbuda,ATG,A:6,Additional partners subject to targeted controls,0
+Antigua and Barbuda,ATG,B,Countries eligible for License Exception GBS,1
+Antigua and Barbuda,ATG,D:1,National Security,0
+Antigua and Barbuda,ATG,D:2,Nuclear,0
+Antigua and Barbuda,ATG,D:3,Chemical & Biological,0
+Antigua and Barbuda,ATG,D:4,Missile Technology,0
+Antigua and Barbuda,ATG,D:5,U.S. Arms Embargoed Countries,0
+Antigua and Barbuda,ATG,E:1,Terrorist supporting countries,0
+Antigua and Barbuda,ATG,E:2,Unilateral embargo,0
+Argentina,ARG,A:1,Wassenaar participating states,1
+Argentina,ARG,A:2,Missile technology control regime,1
+Argentina,ARG,A:3,Australia group,1
+Argentina,ARG,A:4,Nuclear suppliers group,1
+Argentina,ARG,A:5,Close allies and partners,1
+Argentina,ARG,A:6,Additional partners subject to targeted controls,0
+Argentina,ARG,B,Countries eligible for License Exception GBS,1
+Argentina,ARG,D:1,National Security,0
+Argentina,ARG,D:2,Nuclear,0
+Argentina,ARG,D:3,Chemical & Biological,0
+Argentina,ARG,D:4,Missile Technology,0
+Argentina,ARG,D:5,U.S. Arms Embargoed Countries,0
+Argentina,ARG,E:1,Terrorist supporting countries,0
+Argentina,ARG,E:2,Unilateral embargo,0
+Armenia,ARM,A:1,Wassenaar participating states,0
+Armenia,ARM,A:2,Missile technology control regime,0
+Armenia,ARM,A:3,Australia group,0
+Armenia,ARM,A:4,Nuclear suppliers group,0
+Armenia,ARM,A:5,Close allies and partners,0
+Armenia,ARM,A:6,Additional partners subject to targeted controls,0
+Armenia,ARM,B,Countries eligible for License Exception GBS,0
+Armenia,ARM,D:1,National Security,1
+Armenia,ARM,D:2,Nuclear,0
+Armenia,ARM,D:3,Chemical & Biological,1
+Armenia,ARM,D:4,Missile Technology,0
+Armenia,ARM,D:5,U.S. Arms Embargoed Countries,0
+Armenia,ARM,E:1,Terrorist supporting countries,0
+Armenia,ARM,E:2,Unilateral embargo,0
+Aruba,ABW,A:1,Wassenaar participating states,0
+Aruba,ABW,A:2,Missile technology control regime,0
+Aruba,ABW,A:3,Australia group,0
+Aruba,ABW,A:4,Nuclear suppliers group,0
+Aruba,ABW,A:5,Close allies and partners,0
+Aruba,ABW,A:6,Additional partners subject to targeted controls,0
+Aruba,ABW,B,Countries eligible for License Exception GBS,1
+Aruba,ABW,D:1,National Security,0
+Aruba,ABW,D:2,Nuclear,0
+Aruba,ABW,D:3,Chemical & Biological,0
+Aruba,ABW,D:4,Missile Technology,0
+Aruba,ABW,D:5,U.S. Arms Embargoed Countries,0
+Aruba,ABW,E:1,Terrorist supporting countries,0
+Aruba,ABW,E:2,Unilateral embargo,0
+Australia,AUS,A:1,Wassenaar participating states,1
+Australia,AUS,A:2,Missile technology control regime,1
+Australia,AUS,A:3,Australia group,1
+Australia,AUS,A:4,Nuclear suppliers group,1
+Australia,AUS,A:5,Close allies and partners,1
+Australia,AUS,A:6,Additional partners subject to targeted controls,0
+Australia,AUS,B,Countries eligible for License Exception GBS,1
+Australia,AUS,D:1,National Security,0
+Australia,AUS,D:2,Nuclear,0
+Australia,AUS,D:3,Chemical & Biological,0
+Australia,AUS,D:4,Missile Technology,0
+Australia,AUS,D:5,U.S. Arms Embargoed Countries,0
+Australia,AUS,E:1,Terrorist supporting countries,0
+Australia,AUS,E:2,Unilateral embargo,0
+Austria,AUT,A:1,Wassenaar participating states,1
+Austria,AUT,A:2,Missile technology control regime,1
+Austria,AUT,A:3,Australia group,1
+Austria,AUT,A:4,Nuclear suppliers group,1
+Austria,AUT,A:5,Close allies and partners,1
+Austria,AUT,A:6,Additional partners subject to targeted controls,0
+Austria,AUT,B,Countries eligible for License Exception GBS,1
+Austria,AUT,D:1,National Security,0
+Austria,AUT,D:2,Nuclear,0
+Austria,AUT,D:3,Chemical & Biological,0
+Austria,AUT,D:4,Missile Technology,0
+Austria,AUT,D:5,U.S. Arms Embargoed Countries,0
+Austria,AUT,E:1,Terrorist supporting countries,0
+Austria,AUT,E:2,Unilateral embargo,0
+Azerbaijan,AZE,A:1,Wassenaar participating states,0
+Azerbaijan,AZE,A:2,Missile technology control regime,0
+Azerbaijan,AZE,A:3,Australia group,0
+Azerbaijan,AZE,A:4,Nuclear suppliers group,0
+Azerbaijan,AZE,A:5,Close allies and partners,0
+Azerbaijan,AZE,A:6,Additional partners subject to targeted controls,0
+Azerbaijan,AZE,B,Countries eligible for License Exception GBS,0
+Azerbaijan,AZE,D:1,National Security,1
+Azerbaijan,AZE,D:2,Nuclear,0
+Azerbaijan,AZE,D:3,Chemical & Biological,1
+Azerbaijan,AZE,D:4,Missile Technology,0
+Azerbaijan,AZE,D:5,U.S. Arms Embargoed Countries,0
+Azerbaijan,AZE,E:1,Terrorist supporting countries,0
+Azerbaijan,AZE,E:2,Unilateral embargo,0
+"Bahamas, The",BHS,A:1,Wassenaar participating states,0
+"Bahamas, The",BHS,A:2,Missile technology control regime,0
+"Bahamas, The",BHS,A:3,Australia group,0
+"Bahamas, The",BHS,A:4,Nuclear suppliers group,0
+"Bahamas, The",BHS,A:5,Close allies and partners,0
+"Bahamas, The",BHS,A:6,Additional partners subject to targeted controls,0
+"Bahamas, The",BHS,B,Countries eligible for License Exception GBS,1
+"Bahamas, The",BHS,D:1,National Security,0
+"Bahamas, The",BHS,D:2,Nuclear,0
+"Bahamas, The",BHS,D:3,Chemical & Biological,0
+"Bahamas, The",BHS,D:4,Missile Technology,0
+"Bahamas, The",BHS,D:5,U.S. Arms Embargoed Countries,0
+"Bahamas, The",BHS,E:1,Terrorist supporting countries,0
+"Bahamas, The",BHS,E:2,Unilateral embargo,0
+Bahrain,BHR,A:1,Wassenaar participating states,0
+Bahrain,BHR,A:2,Missile technology control regime,0
+Bahrain,BHR,A:3,Australia group,0
+Bahrain,BHR,A:4,Nuclear suppliers group,0
+Bahrain,BHR,A:5,Close allies and partners,0
+Bahrain,BHR,A:6,Additional partners subject to targeted controls,0
+Bahrain,BHR,B,Countries eligible for License Exception GBS,1
+Bahrain,BHR,D:1,National Security,0
+Bahrain,BHR,D:2,Nuclear,0
+Bahrain,BHR,D:3,Chemical & Biological,1
+Bahrain,BHR,D:4,Missile Technology,1
+Bahrain,BHR,D:5,U.S. Arms Embargoed Countries,0
+Bahrain,BHR,E:1,Terrorist supporting countries,0
+Bahrain,BHR,E:2,Unilateral embargo,0
+Bangladesh,BGD,A:1,Wassenaar participating states,0
+Bangladesh,BGD,A:2,Missile technology control regime,0
+Bangladesh,BGD,A:3,Australia group,0
+Bangladesh,BGD,A:4,Nuclear suppliers group,0
+Bangladesh,BGD,A:5,Close allies and partners,0
+Bangladesh,BGD,A:6,Additional partners subject to targeted controls,0
+Bangladesh,BGD,B,Countries eligible for License Exception GBS,1
+Bangladesh,BGD,D:1,National Security,0
+Bangladesh,BGD,D:2,Nuclear,0
+Bangladesh,BGD,D:3,Chemical & Biological,0
+Bangladesh,BGD,D:4,Missile Technology,0
+Bangladesh,BGD,D:5,U.S. Arms Embargoed Countries,0
+Bangladesh,BGD,E:1,Terrorist supporting countries,0
+Bangladesh,BGD,E:2,Unilateral embargo,0
+Barbados,BRB,A:1,Wassenaar participating states,0
+Barbados,BRB,A:2,Missile technology control regime,0
+Barbados,BRB,A:3,Australia group,0
+Barbados,BRB,A:4,Nuclear suppliers group,0
+Barbados,BRB,A:5,Close allies and partners,0
+Barbados,BRB,A:6,Additional partners subject to targeted controls,0
+Barbados,BRB,B,Countries eligible for License Exception GBS,1
+Barbados,BRB,D:1,National Security,0
+Barbados,BRB,D:2,Nuclear,0
+Barbados,BRB,D:3,Chemical & Biological,0
+Barbados,BRB,D:4,Missile Technology,0
+Barbados,BRB,D:5,U.S. Arms Embargoed Countries,0
+Barbados,BRB,E:1,Terrorist supporting countries,0
+Barbados,BRB,E:2,Unilateral embargo,0
+Belarus,BLR,A:1,Wassenaar participating states,0
+Belarus,BLR,A:2,Missile technology control regime,0
+Belarus,BLR,A:3,Australia group,0
+Belarus,BLR,A:4,Nuclear suppliers group,0
+Belarus,BLR,A:5,Close allies and partners,0
+Belarus,BLR,A:6,Additional partners subject to targeted controls,0
+Belarus,BLR,B,Countries eligible for License Exception GBS,0
+Belarus,BLR,D:1,National Security,1
+Belarus,BLR,D:2,Nuclear,1
+Belarus,BLR,D:3,Chemical & Biological,1
+Belarus,BLR,D:4,Missile Technology,1
+Belarus,BLR,D:5,U.S. Arms Embargoed Countries,1
+Belarus,BLR,E:1,Terrorist supporting countries,0
+Belarus,BLR,E:2,Unilateral embargo,0
+Belgium,BEL,A:1,Wassenaar participating states,1
+Belgium,BEL,A:2,Missile technology control regime,1
+Belgium,BEL,A:3,Australia group,1
+Belgium,BEL,A:4,Nuclear suppliers group,1
+Belgium,BEL,A:5,Close allies and partners,1
+Belgium,BEL,A:6,Additional partners subject to targeted controls,0
+Belgium,BEL,B,Countries eligible for License Exception GBS,1
+Belgium,BEL,D:1,National Security,0
+Belgium,BEL,D:2,Nuclear,0
+Belgium,BEL,D:3,Chemical & Biological,0
+Belgium,BEL,D:4,Missile Technology,0
+Belgium,BEL,D:5,U.S. Arms Embargoed Countries,0
+Belgium,BEL,E:1,Terrorist supporting countries,0
+Belgium,BEL,E:2,Unilateral embargo,0
+Belize,BLZ,A:1,Wassenaar participating states,0
+Belize,BLZ,A:2,Missile technology control regime,0
+Belize,BLZ,A:3,Australia group,0
+Belize,BLZ,A:4,Nuclear suppliers group,0
+Belize,BLZ,A:5,Close allies and partners,0
+Belize,BLZ,A:6,Additional partners subject to targeted controls,0
+Belize,BLZ,B,Countries eligible for License Exception GBS,1
+Belize,BLZ,D:1,National Security,0
+Belize,BLZ,D:2,Nuclear,0
+Belize,BLZ,D:3,Chemical & Biological,0
+Belize,BLZ,D:4,Missile Technology,0
+Belize,BLZ,D:5,U.S. Arms Embargoed Countries,0
+Belize,BLZ,E:1,Terrorist supporting countries,0
+Belize,BLZ,E:2,Unilateral embargo,0
+Benin,BEN,A:1,Wassenaar participating states,0
+Benin,BEN,A:2,Missile technology control regime,0
+Benin,BEN,A:3,Australia group,0
+Benin,BEN,A:4,Nuclear suppliers group,0
+Benin,BEN,A:5,Close allies and partners,0
+Benin,BEN,A:6,Additional partners subject to targeted controls,0
+Benin,BEN,B,Countries eligible for License Exception GBS,1
+Benin,BEN,D:1,National Security,0
+Benin,BEN,D:2,Nuclear,0
+Benin,BEN,D:3,Chemical & Biological,0
+Benin,BEN,D:4,Missile Technology,0
+Benin,BEN,D:5,U.S. Arms Embargoed Countries,0
+Benin,BEN,E:1,Terrorist supporting countries,0
+Benin,BEN,E:2,Unilateral embargo,0
+Bhutan,BTN,A:1,Wassenaar participating states,0
+Bhutan,BTN,A:2,Missile technology control regime,0
+Bhutan,BTN,A:3,Australia group,0
+Bhutan,BTN,A:4,Nuclear suppliers group,0
+Bhutan,BTN,A:5,Close allies and partners,0
+Bhutan,BTN,A:6,Additional partners subject to targeted controls,0
+Bhutan,BTN,B,Countries eligible for License Exception GBS,1
+Bhutan,BTN,D:1,National Security,0
+Bhutan,BTN,D:2,Nuclear,0
+Bhutan,BTN,D:3,Chemical & Biological,0
+Bhutan,BTN,D:4,Missile Technology,0
+Bhutan,BTN,D:5,U.S. Arms Embargoed Countries,0
+Bhutan,BTN,E:1,Terrorist supporting countries,0
+Bhutan,BTN,E:2,Unilateral embargo,0
+Bolivia,BOL,A:1,Wassenaar participating states,0
+Bolivia,BOL,A:2,Missile technology control regime,0
+Bolivia,BOL,A:3,Australia group,0
+Bolivia,BOL,A:4,Nuclear suppliers group,0
+Bolivia,BOL,A:5,Close allies and partners,0
+Bolivia,BOL,A:6,Additional partners subject to targeted controls,0
+Bolivia,BOL,B,Countries eligible for License Exception GBS,1
+Bolivia,BOL,D:1,National Security,0
+Bolivia,BOL,D:2,Nuclear,0
+Bolivia,BOL,D:3,Chemical & Biological,0
+Bolivia,BOL,D:4,Missile Technology,0
+Bolivia,BOL,D:5,U.S. Arms Embargoed Countries,0
+Bolivia,BOL,E:1,Terrorist supporting countries,0
+Bolivia,BOL,E:2,Unilateral embargo,0
+Bosnia and Herzegovina,BIH,A:1,Wassenaar participating states,0
+Bosnia and Herzegovina,BIH,A:2,Missile technology control regime,0
+Bosnia and Herzegovina,BIH,A:3,Australia group,0
+Bosnia and Herzegovina,BIH,A:4,Nuclear suppliers group,0
+Bosnia and Herzegovina,BIH,A:5,Close allies and partners,0
+Bosnia and Herzegovina,BIH,A:6,Additional partners subject to targeted controls,0
+Bosnia and Herzegovina,BIH,B,Countries eligible for License Exception GBS,1
+Bosnia and Herzegovina,BIH,D:1,National Security,0
+Bosnia and Herzegovina,BIH,D:2,Nuclear,0
+Bosnia and Herzegovina,BIH,D:3,Chemical & Biological,0
+Bosnia and Herzegovina,BIH,D:4,Missile Technology,0
+Bosnia and Herzegovina,BIH,D:5,U.S. Arms Embargoed Countries,0
+Bosnia and Herzegovina,BIH,E:1,Terrorist supporting countries,0
+Bosnia and Herzegovina,BIH,E:2,Unilateral embargo,0
+Botswana,BWA,A:1,Wassenaar participating states,0
+Botswana,BWA,A:2,Missile technology control regime,0
+Botswana,BWA,A:3,Australia group,0
+Botswana,BWA,A:4,Nuclear suppliers group,0
+Botswana,BWA,A:5,Close allies and partners,0
+Botswana,BWA,A:6,Additional partners subject to targeted controls,0
+Botswana,BWA,B,Countries eligible for License Exception GBS,1
+Botswana,BWA,D:1,National Security,0
+Botswana,BWA,D:2,Nuclear,0
+Botswana,BWA,D:3,Chemical & Biological,0
+Botswana,BWA,D:4,Missile Technology,0
+Botswana,BWA,D:5,U.S. Arms Embargoed Countries,0
+Botswana,BWA,E:1,Terrorist supporting countries,0
+Botswana,BWA,E:2,Unilateral embargo,0
+Brazil,BRA,A:1,Wassenaar participating states,0
+Brazil,BRA,A:2,Missile technology control regime,1
+Brazil,BRA,A:3,Australia group,0
+Brazil,BRA,A:4,Nuclear suppliers group,1
+Brazil,BRA,A:5,Close allies and partners,0
+Brazil,BRA,A:6,Additional partners subject to targeted controls,0
+Brazil,BRA,B,Countries eligible for License Exception GBS,1
+Brazil,BRA,D:1,National Security,0
+Brazil,BRA,D:2,Nuclear,0
+Brazil,BRA,D:3,Chemical & Biological,0
+Brazil,BRA,D:4,Missile Technology,0
+Brazil,BRA,D:5,U.S. Arms Embargoed Countries,0
+Brazil,BRA,E:1,Terrorist supporting countries,0
+Brazil,BRA,E:2,Unilateral embargo,0
+Brunei,BRN,A:1,Wassenaar participating states,0
+Brunei,BRN,A:2,Missile technology control regime,0
+Brunei,BRN,A:3,Australia group,0
+Brunei,BRN,A:4,Nuclear suppliers group,0
+Brunei,BRN,A:5,Close allies and partners,0
+Brunei,BRN,A:6,Additional partners subject to targeted controls,0
+Brunei,BRN,B,Countries eligible for License Exception GBS,1
+Brunei,BRN,D:1,National Security,0
+Brunei,BRN,D:2,Nuclear,0
+Brunei,BRN,D:3,Chemical & Biological,0
+Brunei,BRN,D:4,Missile Technology,0
+Brunei,BRN,D:5,U.S. Arms Embargoed Countries,0
+Brunei,BRN,E:1,Terrorist supporting countries,0
+Brunei,BRN,E:2,Unilateral embargo,0
+Bulgaria,BGR,A:1,Wassenaar participating states,1
+Bulgaria,BGR,A:2,Missile technology control regime,1
+Bulgaria,BGR,A:3,Australia group,1
+Bulgaria,BGR,A:4,Nuclear suppliers group,1
+Bulgaria,BGR,A:5,Close allies and partners,1
+Bulgaria,BGR,A:6,Additional partners subject to targeted controls,0
+Bulgaria,BGR,B,Countries eligible for License Exception GBS,1
+Bulgaria,BGR,D:1,National Security,0
+Bulgaria,BGR,D:2,Nuclear,0
+Bulgaria,BGR,D:3,Chemical & Biological,0
+Bulgaria,BGR,D:4,Missile Technology,0
+Bulgaria,BGR,D:5,U.S. Arms Embargoed Countries,0
+Bulgaria,BGR,E:1,Terrorist supporting countries,0
+Bulgaria,BGR,E:2,Unilateral embargo,0
+Burkina Faso,BFA,A:1,Wassenaar participating states,0
+Burkina Faso,BFA,A:2,Missile technology control regime,0
+Burkina Faso,BFA,A:3,Australia group,0
+Burkina Faso,BFA,A:4,Nuclear suppliers group,0
+Burkina Faso,BFA,A:5,Close allies and partners,0
+Burkina Faso,BFA,A:6,Additional partners subject to targeted controls,0
+Burkina Faso,BFA,B,Countries eligible for License Exception GBS,1
+Burkina Faso,BFA,D:1,National Security,0
+Burkina Faso,BFA,D:2,Nuclear,0
+Burkina Faso,BFA,D:3,Chemical & Biological,0
+Burkina Faso,BFA,D:4,Missile Technology,0
+Burkina Faso,BFA,D:5,U.S. Arms Embargoed Countries,0
+Burkina Faso,BFA,E:1,Terrorist supporting countries,0
+Burkina Faso,BFA,E:2,Unilateral embargo,0
+Burma,MMR,A:1,Wassenaar participating states,0
+Burma,MMR,A:2,Missile technology control regime,0
+Burma,MMR,A:3,Australia group,0
+Burma,MMR,A:4,Nuclear suppliers group,0
+Burma,MMR,A:5,Close allies and partners,0
+Burma,MMR,A:6,Additional partners subject to targeted controls,0
+Burma,MMR,B,Countries eligible for License Exception GBS,0
+Burma,MMR,D:1,National Security,1
+Burma,MMR,D:2,Nuclear,0
+Burma,MMR,D:3,Chemical & Biological,1
+Burma,MMR,D:4,Missile Technology,0
+Burma,MMR,D:5,U.S. Arms Embargoed Countries,1
+Burma,MMR,E:1,Terrorist supporting countries,0
+Burma,MMR,E:2,Unilateral embargo,0
+Burundi,BDI,A:1,Wassenaar participating states,0
+Burundi,BDI,A:2,Missile technology control regime,0
+Burundi,BDI,A:3,Australia group,0
+Burundi,BDI,A:4,Nuclear suppliers group,0
+Burundi,BDI,A:5,Close allies and partners,0
+Burundi,BDI,A:6,Additional partners subject to targeted controls,0
+Burundi,BDI,B,Countries eligible for License Exception GBS,1
+Burundi,BDI,D:1,National Security,0
+Burundi,BDI,D:2,Nuclear,0
+Burundi,BDI,D:3,Chemical & Biological,0
+Burundi,BDI,D:4,Missile Technology,0
+Burundi,BDI,D:5,U.S. Arms Embargoed Countries,0
+Burundi,BDI,E:1,Terrorist supporting countries,0
+Burundi,BDI,E:2,Unilateral embargo,0
+Cambodia,KHM,A:1,Wassenaar participating states,0
+Cambodia,KHM,A:2,Missile technology control regime,0
+Cambodia,KHM,A:3,Australia group,0
+Cambodia,KHM,A:4,Nuclear suppliers group,0
+Cambodia,KHM,A:5,Close allies and partners,0
+Cambodia,KHM,A:6,Additional partners subject to targeted controls,0
+Cambodia,KHM,B,Countries eligible for License Exception GBS,0
+Cambodia,KHM,D:1,National Security,1
+Cambodia,KHM,D:2,Nuclear,0
+Cambodia,KHM,D:3,Chemical & Biological,0
+Cambodia,KHM,D:4,Missile Technology,0
+Cambodia,KHM,D:5,U.S. Arms Embargoed Countries,0
+Cambodia,KHM,E:1,Terrorist supporting countries,0
+Cambodia,KHM,E:2,Unilateral embargo,0
+Cameroon,CMR,A:1,Wassenaar participating states,0
+Cameroon,CMR,A:2,Missile technology control regime,0
+Cameroon,CMR,A:3,Australia group,0
+Cameroon,CMR,A:4,Nuclear suppliers group,0
+Cameroon,CMR,A:5,Close allies and partners,0
+Cameroon,CMR,A:6,Additional partners subject to targeted controls,0
+Cameroon,CMR,B,Countries eligible for License Exception GBS,1
+Cameroon,CMR,D:1,National Security,0
+Cameroon,CMR,D:2,Nuclear,0
+Cameroon,CMR,D:3,Chemical & Biological,0
+Cameroon,CMR,D:4,Missile Technology,0
+Cameroon,CMR,D:5,U.S. Arms Embargoed Countries,0
+Cameroon,CMR,E:1,Terrorist supporting countries,0
+Cameroon,CMR,E:2,Unilateral embargo,0
+Canada,CAN,A:1,Wassenaar participating states,1
+Canada,CAN,A:2,Missile technology control regime,1
+Canada,CAN,A:3,Australia group,1
+Canada,CAN,A:4,Nuclear suppliers group,1
+Canada,CAN,A:5,Close allies and partners,1
+Canada,CAN,A:6,Additional partners subject to targeted controls,0
+Canada,CAN,B,Countries eligible for License Exception GBS,1
+Canada,CAN,D:1,National Security,0
+Canada,CAN,D:2,Nuclear,0
+Canada,CAN,D:3,Chemical & Biological,0
+Canada,CAN,D:4,Missile Technology,0
+Canada,CAN,D:5,U.S. Arms Embargoed Countries,0
+Canada,CAN,E:1,Terrorist supporting countries,0
+Canada,CAN,E:2,Unilateral embargo,0
+Cape Verde,CPV,A:1,Wassenaar participating states,0
+Cape Verde,CPV,A:2,Missile technology control regime,0
+Cape Verde,CPV,A:3,Australia group,0
+Cape Verde,CPV,A:4,Nuclear suppliers group,0
+Cape Verde,CPV,A:5,Close allies and partners,0
+Cape Verde,CPV,A:6,Additional partners subject to targeted controls,0
+Cape Verde,CPV,B,Countries eligible for License Exception GBS,1
+Cape Verde,CPV,D:1,National Security,0
+Cape Verde,CPV,D:2,Nuclear,0
+Cape Verde,CPV,D:3,Chemical & Biological,0
+Cape Verde,CPV,D:4,Missile Technology,0
+Cape Verde,CPV,D:5,U.S. Arms Embargoed Countries,0
+Cape Verde,CPV,E:1,Terrorist supporting countries,0
+Cape Verde,CPV,E:2,Unilateral embargo,0
+Central African Republic,CAF,A:1,Wassenaar participating states,0
+Central African Republic,CAF,A:2,Missile technology control regime,0
+Central African Republic,CAF,A:3,Australia group,0
+Central African Republic,CAF,A:4,Nuclear suppliers group,0
+Central African Republic,CAF,A:5,Close allies and partners,0
+Central African Republic,CAF,A:6,Additional partners subject to targeted controls,0
+Central African Republic,CAF,B,Countries eligible for License Exception GBS,1
+Central African Republic,CAF,D:1,National Security,0
+Central African Republic,CAF,D:2,Nuclear,0
+Central African Republic,CAF,D:3,Chemical & Biological,0
+Central African Republic,CAF,D:4,Missile Technology,0
+Central African Republic,CAF,D:5,U.S. Arms Embargoed Countries,1
+Central African Republic,CAF,E:1,Terrorist supporting countries,0
+Central African Republic,CAF,E:2,Unilateral embargo,0
+Chad,TCD,A:1,Wassenaar participating states,0
+Chad,TCD,A:2,Missile technology control regime,0
+Chad,TCD,A:3,Australia group,0
+Chad,TCD,A:4,Nuclear suppliers group,0
+Chad,TCD,A:5,Close allies and partners,0
+Chad,TCD,A:6,Additional partners subject to targeted controls,0
+Chad,TCD,B,Countries eligible for License Exception GBS,1
+Chad,TCD,D:1,National Security,0
+Chad,TCD,D:2,Nuclear,0
+Chad,TCD,D:3,Chemical & Biological,0
+Chad,TCD,D:4,Missile Technology,0
+Chad,TCD,D:5,U.S. Arms Embargoed Countries,0
+Chad,TCD,E:1,Terrorist supporting countries,0
+Chad,TCD,E:2,Unilateral embargo,0
+Chile,CHL,A:1,Wassenaar participating states,0
+Chile,CHL,A:2,Missile technology control regime,0
+Chile,CHL,A:3,Australia group,0
+Chile,CHL,A:4,Nuclear suppliers group,0
+Chile,CHL,A:5,Close allies and partners,0
+Chile,CHL,A:6,Additional partners subject to targeted controls,0
+Chile,CHL,B,Countries eligible for License Exception GBS,1
+Chile,CHL,D:1,National Security,0
+Chile,CHL,D:2,Nuclear,0
+Chile,CHL,D:3,Chemical & Biological,0
+Chile,CHL,D:4,Missile Technology,0
+Chile,CHL,D:5,U.S. Arms Embargoed Countries,0
+Chile,CHL,E:1,Terrorist supporting countries,0
+Chile,CHL,E:2,Unilateral embargo,0
+China,CHN,A:1,Wassenaar participating states,0
+China,CHN,A:2,Missile technology control regime,0
+China,CHN,A:3,Australia group,0
+China,CHN,A:4,Nuclear suppliers group,0
+China,CHN,A:5,Close allies and partners,0
+China,CHN,A:6,Additional partners subject to targeted controls,0
+China,CHN,B,Countries eligible for License Exception GBS,0
+China,CHN,D:1,National Security,1
+China,CHN,D:2,Nuclear,0
+China,CHN,D:3,Chemical & Biological,1
+China,CHN,D:4,Missile Technology,1
+China,CHN,D:5,U.S. Arms Embargoed Countries,1
+China,CHN,E:1,Terrorist supporting countries,0
+China,CHN,E:2,Unilateral embargo,0
+Colombia,COL,A:1,Wassenaar participating states,0
+Colombia,COL,A:2,Missile technology control regime,0
+Colombia,COL,A:3,Australia group,0
+Colombia,COL,A:4,Nuclear suppliers group,0
+Colombia,COL,A:5,Close allies and partners,0
+Colombia,COL,A:6,Additional partners subject to targeted controls,0
+Colombia,COL,B,Countries eligible for License Exception GBS,1
+Colombia,COL,D:1,National Security,0
+Colombia,COL,D:2,Nuclear,0
+Colombia,COL,D:3,Chemical & Biological,0
+Colombia,COL,D:4,Missile Technology,0
+Colombia,COL,D:5,U.S. Arms Embargoed Countries,0
+Colombia,COL,E:1,Terrorist supporting countries,0
+Colombia,COL,E:2,Unilateral embargo,0
+Comoros,COM,A:1,Wassenaar participating states,0
+Comoros,COM,A:2,Missile technology control regime,0
+Comoros,COM,A:3,Australia group,0
+Comoros,COM,A:4,Nuclear suppliers group,0
+Comoros,COM,A:5,Close allies and partners,0
+Comoros,COM,A:6,Additional partners subject to targeted controls,0
+Comoros,COM,B,Countries eligible for License Exception GBS,1
+Comoros,COM,D:1,National Security,0
+Comoros,COM,D:2,Nuclear,0
+Comoros,COM,D:3,Chemical & Biological,0
+Comoros,COM,D:4,Missile Technology,0
+Comoros,COM,D:5,U.S. Arms Embargoed Countries,0
+Comoros,COM,E:1,Terrorist supporting countries,0
+Comoros,COM,E:2,Unilateral embargo,0
+Congo (Democratic Republic of the),COD,A:1,Wassenaar participating states,0
+Congo (Democratic Republic of the),COD,A:2,Missile technology control regime,0
+Congo (Democratic Republic of the),COD,A:3,Australia group,0
+Congo (Democratic Republic of the),COD,A:4,Nuclear suppliers group,0
+Congo (Democratic Republic of the),COD,A:5,Close allies and partners,0
+Congo (Democratic Republic of the),COD,A:6,Additional partners subject to targeted controls,0
+Congo (Democratic Republic of the),COD,B,Countries eligible for License Exception GBS,0
+Congo (Democratic Republic of the),COD,D:1,National Security,0
+Congo (Democratic Republic of the),COD,D:2,Nuclear,0
+Congo (Democratic Republic of the),COD,D:3,Chemical & Biological,0
+Congo (Democratic Republic of the),COD,D:4,Missile Technology,0
+Congo (Democratic Republic of the),COD,D:5,U.S. Arms Embargoed Countries,0
+Congo (Democratic Republic of the),COD,E:1,Terrorist supporting countries,0
+Congo (Democratic Republic of the),COD,E:2,Unilateral embargo,0
+Congo (Republic of the),COG,A:1,Wassenaar participating states,0
+Congo (Republic of the),COG,A:2,Missile technology control regime,0
+Congo (Republic of the),COG,A:3,Australia group,0
+Congo (Republic of the),COG,A:4,Nuclear suppliers group,0
+Congo (Republic of the),COG,A:5,Close allies and partners,0
+Congo (Republic of the),COG,A:6,Additional partners subject to targeted controls,0
+Congo (Republic of the),COG,B,Countries eligible for License Exception GBS,1
+Congo (Republic of the),COG,D:1,National Security,0
+Congo (Republic of the),COG,D:2,Nuclear,0
+Congo (Republic of the),COG,D:3,Chemical & Biological,0
+Congo (Republic of the),COG,D:4,Missile Technology,0
+Congo (Republic of the),COG,D:5,U.S. Arms Embargoed Countries,1
+Congo (Republic of the),COG,E:1,Terrorist supporting countries,0
+Congo (Republic of the),COG,E:2,Unilateral embargo,0
+Costa Rica,CRI,A:1,Wassenaar participating states,0
+Costa Rica,CRI,A:2,Missile technology control regime,0
+Costa Rica,CRI,A:3,Australia group,0
+Costa Rica,CRI,A:4,Nuclear suppliers group,0
+Costa Rica,CRI,A:5,Close allies and partners,0
+Costa Rica,CRI,A:6,Additional partners subject to targeted controls,0
+Costa Rica,CRI,B,Countries eligible for License Exception GBS,1
+Costa Rica,CRI,D:1,National Security,0
+Costa Rica,CRI,D:2,Nuclear,0
+Costa Rica,CRI,D:3,Chemical & Biological,0
+Costa Rica,CRI,D:4,Missile Technology,0
+Costa Rica,CRI,D:5,U.S. Arms Embargoed Countries,0
+Costa Rica,CRI,E:1,Terrorist supporting countries,0
+Costa Rica,CRI,E:2,Unilateral embargo,0
+Cote d'Ivoire,CIV,A:1,Wassenaar participating states,0
+Cote d'Ivoire,CIV,A:2,Missile technology control regime,0
+Cote d'Ivoire,CIV,A:3,Australia group,0
+Cote d'Ivoire,CIV,A:4,Nuclear suppliers group,0
+Cote d'Ivoire,CIV,A:5,Close allies and partners,0
+Cote d'Ivoire,CIV,A:6,Additional partners subject to targeted controls,0
+Cote d'Ivoire,CIV,B,Countries eligible for License Exception GBS,1
+Cote d'Ivoire,CIV,D:1,National Security,0
+Cote d'Ivoire,CIV,D:2,Nuclear,0
+Cote d'Ivoire,CIV,D:3,Chemical & Biological,0
+Cote d'Ivoire,CIV,D:4,Missile Technology,0
+Cote d'Ivoire,CIV,D:5,U.S. Arms Embargoed Countries,0
+Cote d'Ivoire,CIV,E:1,Terrorist supporting countries,0
+Cote d'Ivoire,CIV,E:2,Unilateral embargo,0
+Croatia,HRV,A:1,Wassenaar participating states,1
+Croatia,HRV,A:2,Missile technology control regime,0
+Croatia,HRV,A:3,Australia group,1
+Croatia,HRV,A:4,Nuclear suppliers group,1
+Croatia,HRV,A:5,Close allies and partners,1
+Croatia,HRV,A:6,Additional partners subject to targeted controls,0
+Croatia,HRV,B,Countries eligible for License Exception GBS,1
+Croatia,HRV,D:1,National Security,0
+Croatia,HRV,D:2,Nuclear,0
+Croatia,HRV,D:3,Chemical & Biological,0
+Croatia,HRV,D:4,Missile Technology,0
+Croatia,HRV,D:5,U.S. Arms Embargoed Countries,0
+Croatia,HRV,E:1,Terrorist supporting countries,0
+Croatia,HRV,E:2,Unilateral embargo,0
+Cuba,CUB,A:1,Wassenaar participating states,0
+Cuba,CUB,A:2,Missile technology control regime,0
+Cuba,CUB,A:3,Australia group,0
+Cuba,CUB,A:4,Nuclear suppliers group,0
+Cuba,CUB,A:5,Close allies and partners,0
+Cuba,CUB,A:6,Additional partners subject to targeted controls,0
+Cuba,CUB,B,Countries eligible for License Exception GBS,0
+Cuba,CUB,D:1,National Security,0
+Cuba,CUB,D:2,Nuclear,1
+Cuba,CUB,D:3,Chemical & Biological,1
+Cuba,CUB,D:4,Missile Technology,0
+Cuba,CUB,D:5,U.S. Arms Embargoed Countries,1
+Cuba,CUB,E:1,Terrorist supporting countries,0
+Cuba,CUB,E:2,Unilateral embargo,1
+Curaçao,CUW,A:1,Wassenaar participating states,0
+Curaçao,CUW,A:2,Missile technology control regime,0
+Curaçao,CUW,A:3,Australia group,0
+Curaçao,CUW,A:4,Nuclear suppliers group,0
+Curaçao,CUW,A:5,Close allies and partners,0
+Curaçao,CUW,A:6,Additional partners subject to targeted controls,0
+Curaçao,CUW,B,Countries eligible for License Exception GBS,1
+Curaçao,CUW,D:1,National Security,0
+Curaçao,CUW,D:2,Nuclear,0
+Curaçao,CUW,D:3,Chemical & Biological,0
+Curaçao,CUW,D:4,Missile Technology,0
+Curaçao,CUW,D:5,U.S. Arms Embargoed Countries,0
+Curaçao,CUW,E:1,Terrorist supporting countries,0
+Curaçao,CUW,E:2,Unilateral embargo,0
+Cyprus,CYP,A:1,Wassenaar participating states,0
+Cyprus,CYP,A:2,Missile technology control regime,0
+Cyprus,CYP,A:3,Australia group,1
+Cyprus,CYP,A:4,Nuclear suppliers group,1
+Cyprus,CYP,A:5,Close allies and partners,0
+Cyprus,CYP,A:6,Additional partners subject to targeted controls,1
+Cyprus,CYP,B,Countries eligible for License Exception GBS,1
+Cyprus,CYP,D:1,National Security,0
+Cyprus,CYP,D:2,Nuclear,0
+Cyprus,CYP,D:3,Chemical & Biological,0
+Cyprus,CYP,D:4,Missile Technology,0
+Cyprus,CYP,D:5,U.S. Arms Embargoed Countries,0
+Cyprus,CYP,E:1,Terrorist supporting countries,0
+Cyprus,CYP,E:2,Unilateral embargo,0
+Czech Republic,CZE,A:1,Wassenaar participating states,1
+Czech Republic,CZE,A:2,Missile technology control regime,1
+Czech Republic,CZE,A:3,Australia group,1
+Czech Republic,CZE,A:4,Nuclear suppliers group,1
+Czech Republic,CZE,A:5,Close allies and partners,1
+Czech Republic,CZE,A:6,Additional partners subject to targeted controls,0
+Czech Republic,CZE,B,Countries eligible for License Exception GBS,1
+Czech Republic,CZE,D:1,National Security,0
+Czech Republic,CZE,D:2,Nuclear,0
+Czech Republic,CZE,D:3,Chemical & Biological,0
+Czech Republic,CZE,D:4,Missile Technology,0
+Czech Republic,CZE,D:5,U.S. Arms Embargoed Countries,0
+Czech Republic,CZE,E:1,Terrorist supporting countries,0
+Czech Republic,CZE,E:2,Unilateral embargo,0
+Denmark,DNK,A:1,Wassenaar participating states,1
+Denmark,DNK,A:2,Missile technology control regime,1
+Denmark,DNK,A:3,Australia group,1
+Denmark,DNK,A:4,Nuclear suppliers group,1
+Denmark,DNK,A:5,Close allies and partners,1
+Denmark,DNK,A:6,Additional partners subject to targeted controls,0
+Denmark,DNK,B,Countries eligible for License Exception GBS,1
+Denmark,DNK,D:1,National Security,0
+Denmark,DNK,D:2,Nuclear,0
+Denmark,DNK,D:3,Chemical & Biological,0
+Denmark,DNK,D:4,Missile Technology,0
+Denmark,DNK,D:5,U.S. Arms Embargoed Countries,0
+Denmark,DNK,E:1,Terrorist supporting countries,0
+Denmark,DNK,E:2,Unilateral embargo,0
+Djibouti,DJI,A:1,Wassenaar participating states,0
+Djibouti,DJI,A:2,Missile technology control regime,0
+Djibouti,DJI,A:3,Australia group,0
+Djibouti,DJI,A:4,Nuclear suppliers group,0
+Djibouti,DJI,A:5,Close allies and partners,0
+Djibouti,DJI,A:6,Additional partners subject to targeted controls,0
+Djibouti,DJI,B,Countries eligible for License Exception GBS,1
+Djibouti,DJI,D:1,National Security,0
+Djibouti,DJI,D:2,Nuclear,0
+Djibouti,DJI,D:3,Chemical & Biological,0
+Djibouti,DJI,D:4,Missile Technology,0
+Djibouti,DJI,D:5,U.S. Arms Embargoed Countries,0
+Djibouti,DJI,E:1,Terrorist supporting countries,0
+Djibouti,DJI,E:2,Unilateral embargo,0
+Dominica,DMA,A:1,Wassenaar participating states,0
+Dominica,DMA,A:2,Missile technology control regime,0
+Dominica,DMA,A:3,Australia group,0
+Dominica,DMA,A:4,Nuclear suppliers group,0
+Dominica,DMA,A:5,Close allies and partners,0
+Dominica,DMA,A:6,Additional partners subject to targeted controls,0
+Dominica,DMA,B,Countries eligible for License Exception GBS,1
+Dominica,DMA,D:1,National Security,0
+Dominica,DMA,D:2,Nuclear,0
+Dominica,DMA,D:3,Chemical & Biological,0
+Dominica,DMA,D:4,Missile Technology,0
+Dominica,DMA,D:5,U.S. Arms Embargoed Countries,0
+Dominica,DMA,E:1,Terrorist supporting countries,0
+Dominica,DMA,E:2,Unilateral embargo,0
+Dominican Republic,DOM,A:1,Wassenaar participating states,0
+Dominican Republic,DOM,A:2,Missile technology control regime,0
+Dominican Republic,DOM,A:3,Australia group,0
+Dominican Republic,DOM,A:4,Nuclear suppliers group,0
+Dominican Republic,DOM,A:5,Close allies and partners,0
+Dominican Republic,DOM,A:6,Additional partners subject to targeted controls,0
+Dominican Republic,DOM,B,Countries eligible for License Exception GBS,1
+Dominican Republic,DOM,D:1,National Security,0
+Dominican Republic,DOM,D:2,Nuclear,0
+Dominican Republic,DOM,D:3,Chemical & Biological,0
+Dominican Republic,DOM,D:4,Missile Technology,0
+Dominican Republic,DOM,D:5,U.S. Arms Embargoed Countries,0
+Dominican Republic,DOM,E:1,Terrorist supporting countries,0
+Dominican Republic,DOM,E:2,Unilateral embargo,0
+Ecuador,ECU,A:1,Wassenaar participating states,0
+Ecuador,ECU,A:2,Missile technology control regime,0
+Ecuador,ECU,A:3,Australia group,0
+Ecuador,ECU,A:4,Nuclear suppliers group,0
+Ecuador,ECU,A:5,Close allies and partners,0
+Ecuador,ECU,A:6,Additional partners subject to targeted controls,0
+Ecuador,ECU,B,Countries eligible for License Exception GBS,1
+Ecuador,ECU,D:1,National Security,0
+Ecuador,ECU,D:2,Nuclear,0
+Ecuador,ECU,D:3,Chemical & Biological,0
+Ecuador,ECU,D:4,Missile Technology,0
+Ecuador,ECU,D:5,U.S. Arms Embargoed Countries,0
+Ecuador,ECU,E:1,Terrorist supporting countries,0
+Ecuador,ECU,E:2,Unilateral embargo,0
+Egypt,EGY,A:1,Wassenaar participating states,0
+Egypt,EGY,A:2,Missile technology control regime,0
+Egypt,EGY,A:3,Australia group,0
+Egypt,EGY,A:4,Nuclear suppliers group,0
+Egypt,EGY,A:5,Close allies and partners,0
+Egypt,EGY,A:6,Additional partners subject to targeted controls,0
+Egypt,EGY,B,Countries eligible for License Exception GBS,1
+Egypt,EGY,D:1,National Security,0
+Egypt,EGY,D:2,Nuclear,0
+Egypt,EGY,D:3,Chemical & Biological,1
+Egypt,EGY,D:4,Missile Technology,1
+Egypt,EGY,D:5,U.S. Arms Embargoed Countries,0
+Egypt,EGY,E:1,Terrorist supporting countries,0
+Egypt,EGY,E:2,Unilateral embargo,0
+El Salvador,SLV,A:1,Wassenaar participating states,0
+El Salvador,SLV,A:2,Missile technology control regime,0
+El Salvador,SLV,A:3,Australia group,0
+El Salvador,SLV,A:4,Nuclear suppliers group,0
+El Salvador,SLV,A:5,Close allies and partners,0
+El Salvador,SLV,A:6,Additional partners subject to targeted controls,0
+El Salvador,SLV,B,Countries eligible for License Exception GBS,1
+El Salvador,SLV,D:1,National Security,0
+El Salvador,SLV,D:2,Nuclear,0
+El Salvador,SLV,D:3,Chemical & Biological,0
+El Salvador,SLV,D:4,Missile Technology,0
+El Salvador,SLV,D:5,U.S. Arms Embargoed Countries,0
+El Salvador,SLV,E:1,Terrorist supporting countries,0
+El Salvador,SLV,E:2,Unilateral embargo,0
+Equatorial Guinea,GNQ,A:1,Wassenaar participating states,0
+Equatorial Guinea,GNQ,A:2,Missile technology control regime,0
+Equatorial Guinea,GNQ,A:3,Australia group,0
+Equatorial Guinea,GNQ,A:4,Nuclear suppliers group,0
+Equatorial Guinea,GNQ,A:5,Close allies and partners,0
+Equatorial Guinea,GNQ,A:6,Additional partners subject to targeted controls,0
+Equatorial Guinea,GNQ,B,Countries eligible for License Exception GBS,1
+Equatorial Guinea,GNQ,D:1,National Security,0
+Equatorial Guinea,GNQ,D:2,Nuclear,0
+Equatorial Guinea,GNQ,D:3,Chemical & Biological,0
+Equatorial Guinea,GNQ,D:4,Missile Technology,0
+Equatorial Guinea,GNQ,D:5,U.S. Arms Embargoed Countries,0
+Equatorial Guinea,GNQ,E:1,Terrorist supporting countries,0
+Equatorial Guinea,GNQ,E:2,Unilateral embargo,0
+Eritrea,ERI,A:1,Wassenaar participating states,0
+Eritrea,ERI,A:2,Missile technology control regime,0
+Eritrea,ERI,A:3,Australia group,0
+Eritrea,ERI,A:4,Nuclear suppliers group,0
+Eritrea,ERI,A:5,Close allies and partners,0
+Eritrea,ERI,A:6,Additional partners subject to targeted controls,0
+Eritrea,ERI,B,Countries eligible for License Exception GBS,1
+Eritrea,ERI,D:1,National Security,0
+Eritrea,ERI,D:2,Nuclear,0
+Eritrea,ERI,D:3,Chemical & Biological,0
+Eritrea,ERI,D:4,Missile Technology,0
+Eritrea,ERI,D:5,U.S. Arms Embargoed Countries,1
+Eritrea,ERI,E:1,Terrorist supporting countries,0
+Eritrea,ERI,E:2,Unilateral embargo,0
+Estonia,EST,A:1,Wassenaar participating states,1
+Estonia,EST,A:2,Missile technology control regime,0
+Estonia,EST,A:3,Australia group,1
+Estonia,EST,A:4,Nuclear suppliers group,1
+Estonia,EST,A:5,Close allies and partners,1
+Estonia,EST,A:6,Additional partners subject to targeted controls,0
+Estonia,EST,B,Countries eligible for License Exception GBS,1
+Estonia,EST,D:1,National Security,0
+Estonia,EST,D:2,Nuclear,0
+Estonia,EST,D:3,Chemical & Biological,0
+Estonia,EST,D:4,Missile Technology,0
+Estonia,EST,D:5,U.S. Arms Embargoed Countries,0
+Estonia,EST,E:1,Terrorist supporting countries,0
+Estonia,EST,E:2,Unilateral embargo,0
+Eswatini,SWZ,A:1,Wassenaar participating states,0
+Eswatini,SWZ,A:2,Missile technology control regime,0
+Eswatini,SWZ,A:3,Australia group,0
+Eswatini,SWZ,A:4,Nuclear suppliers group,0
+Eswatini,SWZ,A:5,Close allies and partners,0
+Eswatini,SWZ,A:6,Additional partners subject to targeted controls,0
+Eswatini,SWZ,B,Countries eligible for License Exception GBS,1
+Eswatini,SWZ,D:1,National Security,0
+Eswatini,SWZ,D:2,Nuclear,0
+Eswatini,SWZ,D:3,Chemical & Biological,0
+Eswatini,SWZ,D:4,Missile Technology,0
+Eswatini,SWZ,D:5,U.S. Arms Embargoed Countries,0
+Eswatini,SWZ,E:1,Terrorist supporting countries,0
+Eswatini,SWZ,E:2,Unilateral embargo,0
+Ethiopia,ETH,A:1,Wassenaar participating states,0
+Ethiopia,ETH,A:2,Missile technology control regime,0
+Ethiopia,ETH,A:3,Australia group,0
+Ethiopia,ETH,A:4,Nuclear suppliers group,0
+Ethiopia,ETH,A:5,Close allies and partners,0
+Ethiopia,ETH,A:6,Additional partners subject to targeted controls,0
+Ethiopia,ETH,B,Countries eligible for License Exception GBS,1
+Ethiopia,ETH,D:1,National Security,0
+Ethiopia,ETH,D:2,Nuclear,0
+Ethiopia,ETH,D:3,Chemical & Biological,0
+Ethiopia,ETH,D:4,Missile Technology,0
+Ethiopia,ETH,D:5,U.S. Arms Embargoed Countries,0
+Ethiopia,ETH,E:1,Terrorist supporting countries,0
+Ethiopia,ETH,E:2,Unilateral embargo,0
+Fiji,FJI,A:1,Wassenaar participating states,0
+Fiji,FJI,A:2,Missile technology control regime,0
+Fiji,FJI,A:3,Australia group,0
+Fiji,FJI,A:4,Nuclear suppliers group,0
+Fiji,FJI,A:5,Close allies and partners,0
+Fiji,FJI,A:6,Additional partners subject to targeted controls,0
+Fiji,FJI,B,Countries eligible for License Exception GBS,1
+Fiji,FJI,D:1,National Security,0
+Fiji,FJI,D:2,Nuclear,0
+Fiji,FJI,D:3,Chemical & Biological,0
+Fiji,FJI,D:4,Missile Technology,0
+Fiji,FJI,D:5,U.S. Arms Embargoed Countries,0
+Fiji,FJI,E:1,Terrorist supporting countries,0
+Fiji,FJI,E:2,Unilateral embargo,0
+Finland,FIN,A:1,Wassenaar participating states,1
+Finland,FIN,A:2,Missile technology control regime,1
+Finland,FIN,A:3,Australia group,1
+Finland,FIN,A:4,Nuclear suppliers group,1
+Finland,FIN,A:5,Close allies and partners,1
+Finland,FIN,A:6,Additional partners subject to targeted controls,0
+Finland,FIN,B,Countries eligible for License Exception GBS,1
+Finland,FIN,D:1,National Security,0
+Finland,FIN,D:2,Nuclear,0
+Finland,FIN,D:3,Chemical & Biological,0
+Finland,FIN,D:4,Missile Technology,0
+Finland,FIN,D:5,U.S. Arms Embargoed Countries,0
+Finland,FIN,E:1,Terrorist supporting countries,0
+Finland,FIN,E:2,Unilateral embargo,0
+France,FRA,A:1,Wassenaar participating states,1
+France,FRA,A:2,Missile technology control regime,1
+France,FRA,A:3,Australia group,1
+France,FRA,A:4,Nuclear suppliers group,1
+France,FRA,A:5,Close allies and partners,1
+France,FRA,A:6,Additional partners subject to targeted controls,0
+France,FRA,B,Countries eligible for License Exception GBS,1
+France,FRA,D:1,National Security,0
+France,FRA,D:2,Nuclear,0
+France,FRA,D:3,Chemical & Biological,0
+France,FRA,D:4,Missile Technology,0
+France,FRA,D:5,U.S. Arms Embargoed Countries,0
+France,FRA,E:1,Terrorist supporting countries,0
+France,FRA,E:2,Unilateral embargo,0
+Gabon,GAB,A:1,Wassenaar participating states,0
+Gabon,GAB,A:2,Missile technology control regime,0
+Gabon,GAB,A:3,Australia group,0
+Gabon,GAB,A:4,Nuclear suppliers group,0
+Gabon,GAB,A:5,Close allies and partners,0
+Gabon,GAB,A:6,Additional partners subject to targeted controls,0
+Gabon,GAB,B,Countries eligible for License Exception GBS,1
+Gabon,GAB,D:1,National Security,0
+Gabon,GAB,D:2,Nuclear,0
+Gabon,GAB,D:3,Chemical & Biological,0
+Gabon,GAB,D:4,Missile Technology,0
+Gabon,GAB,D:5,U.S. Arms Embargoed Countries,0
+Gabon,GAB,E:1,Terrorist supporting countries,0
+Gabon,GAB,E:2,Unilateral embargo,0
+"Gambia, The",GMB,A:1,Wassenaar participating states,0
+"Gambia, The",GMB,A:2,Missile technology control regime,0
+"Gambia, The",GMB,A:3,Australia group,0
+"Gambia, The",GMB,A:4,Nuclear suppliers group,0
+"Gambia, The",GMB,A:5,Close allies and partners,0
+"Gambia, The",GMB,A:6,Additional partners subject to targeted controls,0
+"Gambia, The",GMB,B,Countries eligible for License Exception GBS,1
+"Gambia, The",GMB,D:1,National Security,0
+"Gambia, The",GMB,D:2,Nuclear,0
+"Gambia, The",GMB,D:3,Chemical & Biological,0
+"Gambia, The",GMB,D:4,Missile Technology,0
+"Gambia, The",GMB,D:5,U.S. Arms Embargoed Countries,0
+"Gambia, The",GMB,E:1,Terrorist supporting countries,0
+"Gambia, The",GMB,E:2,Unilateral embargo,0
+Georgia,GEO,A:1,Wassenaar participating states,0
+Georgia,GEO,A:2,Missile technology control regime,0
+Georgia,GEO,A:3,Australia group,0
+Georgia,GEO,A:4,Nuclear suppliers group,0
+Georgia,GEO,A:5,Close allies and partners,0
+Georgia,GEO,A:6,Additional partners subject to targeted controls,0
+Georgia,GEO,B,Countries eligible for License Exception GBS,0
+Georgia,GEO,D:1,National Security,1
+Georgia,GEO,D:2,Nuclear,0
+Georgia,GEO,D:3,Chemical & Biological,1
+Georgia,GEO,D:4,Missile Technology,0
+Georgia,GEO,D:5,U.S. Arms Embargoed Countries,0
+Georgia,GEO,E:1,Terrorist supporting countries,0
+Georgia,GEO,E:2,Unilateral embargo,0
+Germany,DEU,A:1,Wassenaar participating states,1
+Germany,DEU,A:2,Missile technology control regime,1
+Germany,DEU,A:3,Australia group,1
+Germany,DEU,A:4,Nuclear suppliers group,1
+Germany,DEU,A:5,Close allies and partners,1
+Germany,DEU,A:6,Additional partners subject to targeted controls,0
+Germany,DEU,B,Countries eligible for License Exception GBS,1
+Germany,DEU,D:1,National Security,0
+Germany,DEU,D:2,Nuclear,0
+Germany,DEU,D:3,Chemical & Biological,0
+Germany,DEU,D:4,Missile Technology,0
+Germany,DEU,D:5,U.S. Arms Embargoed Countries,0
+Germany,DEU,E:1,Terrorist supporting countries,0
+Germany,DEU,E:2,Unilateral embargo,0
+Ghana,GHA,A:1,Wassenaar participating states,0
+Ghana,GHA,A:2,Missile technology control regime,0
+Ghana,GHA,A:3,Australia group,0
+Ghana,GHA,A:4,Nuclear suppliers group,0
+Ghana,GHA,A:5,Close allies and partners,0
+Ghana,GHA,A:6,Additional partners subject to targeted controls,0
+Ghana,GHA,B,Countries eligible for License Exception GBS,1
+Ghana,GHA,D:1,National Security,0
+Ghana,GHA,D:2,Nuclear,0
+Ghana,GHA,D:3,Chemical & Biological,0
+Ghana,GHA,D:4,Missile Technology,0
+Ghana,GHA,D:5,U.S. Arms Embargoed Countries,0
+Ghana,GHA,E:1,Terrorist supporting countries,0
+Ghana,GHA,E:2,Unilateral embargo,0
+Greece,GRC,A:1,Wassenaar participating states,1
+Greece,GRC,A:2,Missile technology control regime,1
+Greece,GRC,A:3,Australia group,1
+Greece,GRC,A:4,Nuclear suppliers group,1
+Greece,GRC,A:5,Close allies and partners,1
+Greece,GRC,A:6,Additional partners subject to targeted controls,0
+Greece,GRC,B,Countries eligible for License Exception GBS,1
+Greece,GRC,D:1,National Security,0
+Greece,GRC,D:2,Nuclear,0
+Greece,GRC,D:3,Chemical & Biological,0
+Greece,GRC,D:4,Missile Technology,0
+Greece,GRC,D:5,U.S. Arms Embargoed Countries,0
+Greece,GRC,E:1,Terrorist supporting countries,0
+Greece,GRC,E:2,Unilateral embargo,0
+Grenada,GRD,A:1,Wassenaar participating states,0
+Grenada,GRD,A:2,Missile technology control regime,0
+Grenada,GRD,A:3,Australia group,0
+Grenada,GRD,A:4,Nuclear suppliers group,0
+Grenada,GRD,A:5,Close allies and partners,0
+Grenada,GRD,A:6,Additional partners subject to targeted controls,0
+Grenada,GRD,B,Countries eligible for License Exception GBS,1
+Grenada,GRD,D:1,National Security,0
+Grenada,GRD,D:2,Nuclear,0
+Grenada,GRD,D:3,Chemical & Biological,0
+Grenada,GRD,D:4,Missile Technology,0
+Grenada,GRD,D:5,U.S. Arms Embargoed Countries,0
+Grenada,GRD,E:1,Terrorist supporting countries,0
+Grenada,GRD,E:2,Unilateral embargo,0
+Guatemala,GTM,A:1,Wassenaar participating states,0
+Guatemala,GTM,A:2,Missile technology control regime,0
+Guatemala,GTM,A:3,Australia group,0
+Guatemala,GTM,A:4,Nuclear suppliers group,0
+Guatemala,GTM,A:5,Close allies and partners,0
+Guatemala,GTM,A:6,Additional partners subject to targeted controls,0
+Guatemala,GTM,B,Countries eligible for License Exception GBS,1
+Guatemala,GTM,D:1,National Security,0
+Guatemala,GTM,D:2,Nuclear,0
+Guatemala,GTM,D:3,Chemical & Biological,0
+Guatemala,GTM,D:4,Missile Technology,0
+Guatemala,GTM,D:5,U.S. Arms Embargoed Countries,0
+Guatemala,GTM,E:1,Terrorist supporting countries,0
+Guatemala,GTM,E:2,Unilateral embargo,0
+Guinea,GIN,A:1,Wassenaar participating states,0
+Guinea,GIN,A:2,Missile technology control regime,0
+Guinea,GIN,A:3,Australia group,0
+Guinea,GIN,A:4,Nuclear suppliers group,0
+Guinea,GIN,A:5,Close allies and partners,0
+Guinea,GIN,A:6,Additional partners subject to targeted controls,0
+Guinea,GIN,B,Countries eligible for License Exception GBS,1
+Guinea,GIN,D:1,National Security,0
+Guinea,GIN,D:2,Nuclear,0
+Guinea,GIN,D:3,Chemical & Biological,0
+Guinea,GIN,D:4,Missile Technology,0
+Guinea,GIN,D:5,U.S. Arms Embargoed Countries,0
+Guinea,GIN,E:1,Terrorist supporting countries,0
+Guinea,GIN,E:2,Unilateral embargo,0
+Guinea-Bissau,GNB,A:1,Wassenaar participating states,0
+Guinea-Bissau,GNB,A:2,Missile technology control regime,0
+Guinea-Bissau,GNB,A:3,Australia group,0
+Guinea-Bissau,GNB,A:4,Nuclear suppliers group,0
+Guinea-Bissau,GNB,A:5,Close allies and partners,0
+Guinea-Bissau,GNB,A:6,Additional partners subject to targeted controls,0
+Guinea-Bissau,GNB,B,Countries eligible for License Exception GBS,1
+Guinea-Bissau,GNB,D:1,National Security,0
+Guinea-Bissau,GNB,D:2,Nuclear,0
+Guinea-Bissau,GNB,D:3,Chemical & Biological,0
+Guinea-Bissau,GNB,D:4,Missile Technology,0
+Guinea-Bissau,GNB,D:5,U.S. Arms Embargoed Countries,0
+Guinea-Bissau,GNB,E:1,Terrorist supporting countries,0
+Guinea-Bissau,GNB,E:2,Unilateral embargo,0
+Guyana,GUY,A:1,Wassenaar participating states,0
+Guyana,GUY,A:2,Missile technology control regime,0
+Guyana,GUY,A:3,Australia group,0
+Guyana,GUY,A:4,Nuclear suppliers group,0
+Guyana,GUY,A:5,Close allies and partners,0
+Guyana,GUY,A:6,Additional partners subject to targeted controls,0
+Guyana,GUY,B,Countries eligible for License Exception GBS,1
+Guyana,GUY,D:1,National Security,0
+Guyana,GUY,D:2,Nuclear,0
+Guyana,GUY,D:3,Chemical & Biological,0
+Guyana,GUY,D:4,Missile Technology,0
+Guyana,GUY,D:5,U.S. Arms Embargoed Countries,0
+Guyana,GUY,E:1,Terrorist supporting countries,0
+Guyana,GUY,E:2,Unilateral embargo,0
+Haiti,HTI,A:1,Wassenaar participating states,0
+Haiti,HTI,A:2,Missile technology control regime,0
+Haiti,HTI,A:3,Australia group,0
+Haiti,HTI,A:4,Nuclear suppliers group,0
+Haiti,HTI,A:5,Close allies and partners,0
+Haiti,HTI,A:6,Additional partners subject to targeted controls,0
+Haiti,HTI,B,Countries eligible for License Exception GBS,1
+Haiti,HTI,D:1,National Security,0
+Haiti,HTI,D:2,Nuclear,0
+Haiti,HTI,D:3,Chemical & Biological,0
+Haiti,HTI,D:4,Missile Technology,0
+Haiti,HTI,D:5,U.S. Arms Embargoed Countries,1
+Haiti,HTI,E:1,Terrorist supporting countries,0
+Haiti,HTI,E:2,Unilateral embargo,0
+Honduras,HND,A:1,Wassenaar participating states,0
+Honduras,HND,A:2,Missile technology control regime,0
+Honduras,HND,A:3,Australia group,0
+Honduras,HND,A:4,Nuclear suppliers group,0
+Honduras,HND,A:5,Close allies and partners,0
+Honduras,HND,A:6,Additional partners subject to targeted controls,0
+Honduras,HND,B,Countries eligible for License Exception GBS,1
+Honduras,HND,D:1,National Security,0
+Honduras,HND,D:2,Nuclear,0
+Honduras,HND,D:3,Chemical & Biological,0
+Honduras,HND,D:4,Missile Technology,0
+Honduras,HND,D:5,U.S. Arms Embargoed Countries,0
+Honduras,HND,E:1,Terrorist supporting countries,0
+Honduras,HND,E:2,Unilateral embargo,0
+Hungary,HUN,A:1,Wassenaar participating states,1
+Hungary,HUN,A:2,Missile technology control regime,1
+Hungary,HUN,A:3,Australia group,1
+Hungary,HUN,A:4,Nuclear suppliers group,1
+Hungary,HUN,A:5,Close allies and partners,1
+Hungary,HUN,A:6,Additional partners subject to targeted controls,0
+Hungary,HUN,B,Countries eligible for License Exception GBS,1
+Hungary,HUN,D:1,National Security,0
+Hungary,HUN,D:2,Nuclear,0
+Hungary,HUN,D:3,Chemical & Biological,0
+Hungary,HUN,D:4,Missile Technology,0
+Hungary,HUN,D:5,U.S. Arms Embargoed Countries,0
+Hungary,HUN,E:1,Terrorist supporting countries,0
+Hungary,HUN,E:2,Unilateral embargo,0
+Iceland,ISL,A:1,Wassenaar participating states,1
+Iceland,ISL,A:2,Missile technology control regime,1
+Iceland,ISL,A:3,Australia group,1
+Iceland,ISL,A:4,Nuclear suppliers group,1
+Iceland,ISL,A:5,Close allies and partners,1
+Iceland,ISL,A:6,Additional partners subject to targeted controls,0
+Iceland,ISL,B,Countries eligible for License Exception GBS,1
+Iceland,ISL,D:1,National Security,0
+Iceland,ISL,D:2,Nuclear,0
+Iceland,ISL,D:3,Chemical & Biological,0
+Iceland,ISL,D:4,Missile Technology,0
+Iceland,ISL,D:5,U.S. Arms Embargoed Countries,0
+Iceland,ISL,E:1,Terrorist supporting countries,0
+Iceland,ISL,E:2,Unilateral embargo,0
+India,IND,A:1,Wassenaar participating states,1
+India,IND,A:2,Missile technology control regime,1
+India,IND,A:3,Australia group,1
+India,IND,A:4,Nuclear suppliers group,0
+India,IND,A:5,Close allies and partners,1
+India,IND,A:6,Additional partners subject to targeted controls,0
+India,IND,B,Countries eligible for License Exception GBS,1
+India,IND,D:1,National Security,0
+India,IND,D:2,Nuclear,0
+India,IND,D:3,Chemical & Biological,0
+India,IND,D:4,Missile Technology,0
+India,IND,D:5,U.S. Arms Embargoed Countries,0
+India,IND,E:1,Terrorist supporting countries,0
+India,IND,E:2,Unilateral embargo,0
+Indonesia,IDN,A:1,Wassenaar participating states,0
+Indonesia,IDN,A:2,Missile technology control regime,0
+Indonesia,IDN,A:3,Australia group,0
+Indonesia,IDN,A:4,Nuclear suppliers group,0
+Indonesia,IDN,A:5,Close allies and partners,0
+Indonesia,IDN,A:6,Additional partners subject to targeted controls,0
+Indonesia,IDN,B,Countries eligible for License Exception GBS,1
+Indonesia,IDN,D:1,National Security,0
+Indonesia,IDN,D:2,Nuclear,0
+Indonesia,IDN,D:3,Chemical & Biological,0
+Indonesia,IDN,D:4,Missile Technology,0
+Indonesia,IDN,D:5,U.S. Arms Embargoed Countries,0
+Indonesia,IDN,E:1,Terrorist supporting countries,0
+Indonesia,IDN,E:2,Unilateral embargo,0
+Iran,IRN,A:1,Wassenaar participating states,0
+Iran,IRN,A:2,Missile technology control regime,0
+Iran,IRN,A:3,Australia group,0
+Iran,IRN,A:4,Nuclear suppliers group,0
+Iran,IRN,A:5,Close allies and partners,0
+Iran,IRN,A:6,Additional partners subject to targeted controls,0
+Iran,IRN,B,Countries eligible for License Exception GBS,0
+Iran,IRN,D:1,National Security,0
+Iran,IRN,D:2,Nuclear,1
+Iran,IRN,D:3,Chemical & Biological,1
+Iran,IRN,D:4,Missile Technology,1
+Iran,IRN,D:5,U.S. Arms Embargoed Countries,1
+Iran,IRN,E:1,Terrorist supporting countries,1
+Iran,IRN,E:2,Unilateral embargo,0
+Iraq,IRQ,A:1,Wassenaar participating states,0
+Iraq,IRQ,A:2,Missile technology control regime,0
+Iraq,IRQ,A:3,Australia group,0
+Iraq,IRQ,A:4,Nuclear suppliers group,0
+Iraq,IRQ,A:5,Close allies and partners,0
+Iraq,IRQ,A:6,Additional partners subject to targeted controls,0
+Iraq,IRQ,B,Countries eligible for License Exception GBS,0
+Iraq,IRQ,D:1,National Security,1
+Iraq,IRQ,D:2,Nuclear,1
+Iraq,IRQ,D:3,Chemical & Biological,1
+Iraq,IRQ,D:4,Missile Technology,1
+Iraq,IRQ,D:5,U.S. Arms Embargoed Countries,1
+Iraq,IRQ,E:1,Terrorist supporting countries,0
+Iraq,IRQ,E:2,Unilateral embargo,0
+Ireland,IRL,A:1,Wassenaar participating states,1
+Ireland,IRL,A:2,Missile technology control regime,1
+Ireland,IRL,A:3,Australia group,1
+Ireland,IRL,A:4,Nuclear suppliers group,1
+Ireland,IRL,A:5,Close allies and partners,1
+Ireland,IRL,A:6,Additional partners subject to targeted controls,0
+Ireland,IRL,B,Countries eligible for License Exception GBS,1
+Ireland,IRL,D:1,National Security,0
+Ireland,IRL,D:2,Nuclear,0
+Ireland,IRL,D:3,Chemical & Biological,0
+Ireland,IRL,D:4,Missile Technology,0
+Ireland,IRL,D:5,U.S. Arms Embargoed Countries,0
+Ireland,IRL,E:1,Terrorist supporting countries,0
+Ireland,IRL,E:2,Unilateral embargo,0
+Israel,ISR,A:1,Wassenaar participating states,0
+Israel,ISR,A:2,Missile technology control regime,0
+Israel,ISR,A:3,Australia group,0
+Israel,ISR,A:4,Nuclear suppliers group,0
+Israel,ISR,A:5,Close allies and partners,0
+Israel,ISR,A:6,Additional partners subject to targeted controls,1
+Israel,ISR,B,Countries eligible for License Exception GBS,1
+Israel,ISR,D:1,National Security,0
+Israel,ISR,D:2,Nuclear,1
+Israel,ISR,D:3,Chemical & Biological,1
+Israel,ISR,D:4,Missile Technology,1
+Israel,ISR,D:5,U.S. Arms Embargoed Countries,0
+Israel,ISR,E:1,Terrorist supporting countries,0
+Israel,ISR,E:2,Unilateral embargo,0
+Italy,ITA,A:1,Wassenaar participating states,1
+Italy,ITA,A:2,Missile technology control regime,1
+Italy,ITA,A:3,Australia group,1
+Italy,ITA,A:4,Nuclear suppliers group,1
+Italy,ITA,A:5,Close allies and partners,1
+Italy,ITA,A:6,Additional partners subject to targeted controls,0
+Italy,ITA,B,Countries eligible for License Exception GBS,1
+Italy,ITA,D:1,National Security,0
+Italy,ITA,D:2,Nuclear,0
+Italy,ITA,D:3,Chemical & Biological,0
+Italy,ITA,D:4,Missile Technology,0
+Italy,ITA,D:5,U.S. Arms Embargoed Countries,0
+Italy,ITA,E:1,Terrorist supporting countries,0
+Italy,ITA,E:2,Unilateral embargo,0
+Jamaica,JAM,A:1,Wassenaar participating states,0
+Jamaica,JAM,A:2,Missile technology control regime,0
+Jamaica,JAM,A:3,Australia group,0
+Jamaica,JAM,A:4,Nuclear suppliers group,0
+Jamaica,JAM,A:5,Close allies and partners,0
+Jamaica,JAM,A:6,Additional partners subject to targeted controls,0
+Jamaica,JAM,B,Countries eligible for License Exception GBS,1
+Jamaica,JAM,D:1,National Security,0
+Jamaica,JAM,D:2,Nuclear,0
+Jamaica,JAM,D:3,Chemical & Biological,0
+Jamaica,JAM,D:4,Missile Technology,0
+Jamaica,JAM,D:5,U.S. Arms Embargoed Countries,0
+Jamaica,JAM,E:1,Terrorist supporting countries,0
+Jamaica,JAM,E:2,Unilateral embargo,0
+Japan,JPN,A:1,Wassenaar participating states,1
+Japan,JPN,A:2,Missile technology control regime,1
+Japan,JPN,A:3,Australia group,1
+Japan,JPN,A:4,Nuclear suppliers group,1
+Japan,JPN,A:5,Close allies and partners,1
+Japan,JPN,A:6,Additional partners subject to targeted controls,0
+Japan,JPN,B,Countries eligible for License Exception GBS,1
+Japan,JPN,D:1,National Security,0
+Japan,JPN,D:2,Nuclear,0
+Japan,JPN,D:3,Chemical & Biological,0
+Japan,JPN,D:4,Missile Technology,0
+Japan,JPN,D:5,U.S. Arms Embargoed Countries,0
+Japan,JPN,E:1,Terrorist supporting countries,0
+Japan,JPN,E:2,Unilateral embargo,0
+Jordan,JOR,A:1,Wassenaar participating states,0
+Jordan,JOR,A:2,Missile technology control regime,0
+Jordan,JOR,A:3,Australia group,0
+Jordan,JOR,A:4,Nuclear suppliers group,0
+Jordan,JOR,A:5,Close allies and partners,0
+Jordan,JOR,A:6,Additional partners subject to targeted controls,0
+Jordan,JOR,B,Countries eligible for License Exception GBS,1
+Jordan,JOR,D:1,National Security,0
+Jordan,JOR,D:2,Nuclear,0
+Jordan,JOR,D:3,Chemical & Biological,1
+Jordan,JOR,D:4,Missile Technology,1
+Jordan,JOR,D:5,U.S. Arms Embargoed Countries,0
+Jordan,JOR,E:1,Terrorist supporting countries,0
+Jordan,JOR,E:2,Unilateral embargo,0
+Kazakhstan,KAZ,A:1,Wassenaar participating states,0
+Kazakhstan,KAZ,A:2,Missile technology control regime,0
+Kazakhstan,KAZ,A:3,Australia group,0
+Kazakhstan,KAZ,A:4,Nuclear suppliers group,1
+Kazakhstan,KAZ,A:5,Close allies and partners,0
+Kazakhstan,KAZ,A:6,Additional partners subject to targeted controls,0
+Kazakhstan,KAZ,B,Countries eligible for License Exception GBS,0
+Kazakhstan,KAZ,D:1,National Security,1
+Kazakhstan,KAZ,D:2,Nuclear,0
+Kazakhstan,KAZ,D:3,Chemical & Biological,1
+Kazakhstan,KAZ,D:4,Missile Technology,0
+Kazakhstan,KAZ,D:5,U.S. Arms Embargoed Countries,0
+Kazakhstan,KAZ,E:1,Terrorist supporting countries,0
+Kazakhstan,KAZ,E:2,Unilateral embargo,0
+Kenya,KEN,A:1,Wassenaar participating states,0
+Kenya,KEN,A:2,Missile technology control regime,0
+Kenya,KEN,A:3,Australia group,0
+Kenya,KEN,A:4,Nuclear suppliers group,0
+Kenya,KEN,A:5,Close allies and partners,0
+Kenya,KEN,A:6,Additional partners subject to targeted controls,0
+Kenya,KEN,B,Countries eligible for License Exception GBS,1
+Kenya,KEN,D:1,National Security,0
+Kenya,KEN,D:2,Nuclear,0
+Kenya,KEN,D:3,Chemical & Biological,0
+Kenya,KEN,D:4,Missile Technology,0
+Kenya,KEN,D:5,U.S. Arms Embargoed Countries,0
+Kenya,KEN,E:1,Terrorist supporting countries,0
+Kenya,KEN,E:2,Unilateral embargo,0
+Kiribati,KIR,A:1,Wassenaar participating states,0
+Kiribati,KIR,A:2,Missile technology control regime,0
+Kiribati,KIR,A:3,Australia group,0
+Kiribati,KIR,A:4,Nuclear suppliers group,0
+Kiribati,KIR,A:5,Close allies and partners,0
+Kiribati,KIR,A:6,Additional partners subject to targeted controls,0
+Kiribati,KIR,B,Countries eligible for License Exception GBS,1
+Kiribati,KIR,D:1,National Security,0
+Kiribati,KIR,D:2,Nuclear,0
+Kiribati,KIR,D:3,Chemical & Biological,0
+Kiribati,KIR,D:4,Missile Technology,0
+Kiribati,KIR,D:5,U.S. Arms Embargoed Countries,0
+Kiribati,KIR,E:1,Terrorist supporting countries,0
+Kiribati,KIR,E:2,Unilateral embargo,0
+"Korea, North",PRK,A:1,Wassenaar participating states,0
+"Korea, North",PRK,A:2,Missile technology control regime,0
+"Korea, North",PRK,A:3,Australia group,0
+"Korea, North",PRK,A:4,Nuclear suppliers group,0
+"Korea, North",PRK,A:5,Close allies and partners,0
+"Korea, North",PRK,A:6,Additional partners subject to targeted controls,0
+"Korea, North",PRK,B,Countries eligible for License Exception GBS,0
+"Korea, North",PRK,D:1,National Security,1
+"Korea, North",PRK,D:2,Nuclear,1
+"Korea, North",PRK,D:3,Chemical & Biological,1
+"Korea, North",PRK,D:4,Missile Technology,1
+"Korea, North",PRK,D:5,U.S. Arms Embargoed Countries,1
+"Korea, North",PRK,E:1,Terrorist supporting countries,1
+"Korea, North",PRK,E:2,Unilateral embargo,0
+"Korea, South",KOR,A:1,Wassenaar participating states,1
+"Korea, South",KOR,A:2,Missile technology control regime,1
+"Korea, South",KOR,A:3,Australia group,1
+"Korea, South",KOR,A:4,Nuclear suppliers group,1
+"Korea, South",KOR,A:5,Close allies and partners,1
+"Korea, South",KOR,A:6,Additional partners subject to targeted controls,0
+"Korea, South",KOR,B,Countries eligible for License Exception GBS,1
+"Korea, South",KOR,D:1,National Security,0
+"Korea, South",KOR,D:2,Nuclear,0
+"Korea, South",KOR,D:3,Chemical & Biological,0
+"Korea, South",KOR,D:4,Missile Technology,0
+"Korea, South",KOR,D:5,U.S. Arms Embargoed Countries,0
+"Korea, South",KOR,E:1,Terrorist supporting countries,0
+"Korea, South",KOR,E:2,Unilateral embargo,0
+Kosovo,XKX,A:1,Wassenaar participating states,0
+Kosovo,XKX,A:2,Missile technology control regime,0
+Kosovo,XKX,A:3,Australia group,0
+Kosovo,XKX,A:4,Nuclear suppliers group,0
+Kosovo,XKX,A:5,Close allies and partners,0
+Kosovo,XKX,A:6,Additional partners subject to targeted controls,0
+Kosovo,XKX,B,Countries eligible for License Exception GBS,1
+Kosovo,XKX,D:1,National Security,0
+Kosovo,XKX,D:2,Nuclear,0
+Kosovo,XKX,D:3,Chemical & Biological,0
+Kosovo,XKX,D:4,Missile Technology,0
+Kosovo,XKX,D:5,U.S. Arms Embargoed Countries,0
+Kosovo,XKX,E:1,Terrorist supporting countries,0
+Kosovo,XKX,E:2,Unilateral embargo,0
+Kuwait,KWT,A:1,Wassenaar participating states,0
+Kuwait,KWT,A:2,Missile technology control regime,0
+Kuwait,KWT,A:3,Australia group,0
+Kuwait,KWT,A:4,Nuclear suppliers group,0
+Kuwait,KWT,A:5,Close allies and partners,0
+Kuwait,KWT,A:6,Additional partners subject to targeted controls,0
+Kuwait,KWT,B,Countries eligible for License Exception GBS,1
+Kuwait,KWT,D:1,National Security,0
+Kuwait,KWT,D:2,Nuclear,0
+Kuwait,KWT,D:3,Chemical & Biological,1
+Kuwait,KWT,D:4,Missile Technology,1
+Kuwait,KWT,D:5,U.S. Arms Embargoed Countries,0
+Kuwait,KWT,E:1,Terrorist supporting countries,0
+Kuwait,KWT,E:2,Unilateral embargo,0
+Kyrgyzstan,KGZ,A:1,Wassenaar participating states,0
+Kyrgyzstan,KGZ,A:2,Missile technology control regime,0
+Kyrgyzstan,KGZ,A:3,Australia group,0
+Kyrgyzstan,KGZ,A:4,Nuclear suppliers group,0
+Kyrgyzstan,KGZ,A:5,Close allies and partners,0
+Kyrgyzstan,KGZ,A:6,Additional partners subject to targeted controls,0
+Kyrgyzstan,KGZ,B,Countries eligible for License Exception GBS,0
+Kyrgyzstan,KGZ,D:1,National Security,1
+Kyrgyzstan,KGZ,D:2,Nuclear,0
+Kyrgyzstan,KGZ,D:3,Chemical & Biological,1
+Kyrgyzstan,KGZ,D:4,Missile Technology,0
+Kyrgyzstan,KGZ,D:5,U.S. Arms Embargoed Countries,0
+Kyrgyzstan,KGZ,E:1,Terrorist supporting countries,0
+Kyrgyzstan,KGZ,E:2,Unilateral embargo,0
+Laos,LAO,A:1,Wassenaar participating states,0
+Laos,LAO,A:2,Missile technology control regime,0
+Laos,LAO,A:3,Australia group,0
+Laos,LAO,A:4,Nuclear suppliers group,0
+Laos,LAO,A:5,Close allies and partners,0
+Laos,LAO,A:6,Additional partners subject to targeted controls,0
+Laos,LAO,B,Countries eligible for License Exception GBS,0
+Laos,LAO,D:1,National Security,1
+Laos,LAO,D:2,Nuclear,0
+Laos,LAO,D:3,Chemical & Biological,0
+Laos,LAO,D:4,Missile Technology,0
+Laos,LAO,D:5,U.S. Arms Embargoed Countries,0
+Laos,LAO,E:1,Terrorist supporting countries,0
+Laos,LAO,E:2,Unilateral embargo,0
+Latvia,LVA,A:1,Wassenaar participating states,1
+Latvia,LVA,A:2,Missile technology control regime,0
+Latvia,LVA,A:3,Australia group,1
+Latvia,LVA,A:4,Nuclear suppliers group,1
+Latvia,LVA,A:5,Close allies and partners,1
+Latvia,LVA,A:6,Additional partners subject to targeted controls,0
+Latvia,LVA,B,Countries eligible for License Exception GBS,1
+Latvia,LVA,D:1,National Security,0
+Latvia,LVA,D:2,Nuclear,0
+Latvia,LVA,D:3,Chemical & Biological,0
+Latvia,LVA,D:4,Missile Technology,0
+Latvia,LVA,D:5,U.S. Arms Embargoed Countries,0
+Latvia,LVA,E:1,Terrorist supporting countries,0
+Latvia,LVA,E:2,Unilateral embargo,0
+Lebanon,LBN,A:1,Wassenaar participating states,0
+Lebanon,LBN,A:2,Missile technology control regime,0
+Lebanon,LBN,A:3,Australia group,0
+Lebanon,LBN,A:4,Nuclear suppliers group,0
+Lebanon,LBN,A:5,Close allies and partners,0
+Lebanon,LBN,A:6,Additional partners subject to targeted controls,0
+Lebanon,LBN,B,Countries eligible for License Exception GBS,1
+Lebanon,LBN,D:1,National Security,0
+Lebanon,LBN,D:2,Nuclear,0
+Lebanon,LBN,D:3,Chemical & Biological,1
+Lebanon,LBN,D:4,Missile Technology,1
+Lebanon,LBN,D:5,U.S. Arms Embargoed Countries,1
+Lebanon,LBN,E:1,Terrorist supporting countries,0
+Lebanon,LBN,E:2,Unilateral embargo,0
+Lesotho,LSO,A:1,Wassenaar participating states,0
+Lesotho,LSO,A:2,Missile technology control regime,0
+Lesotho,LSO,A:3,Australia group,0
+Lesotho,LSO,A:4,Nuclear suppliers group,0
+Lesotho,LSO,A:5,Close allies and partners,0
+Lesotho,LSO,A:6,Additional partners subject to targeted controls,0
+Lesotho,LSO,B,Countries eligible for License Exception GBS,1
+Lesotho,LSO,D:1,National Security,0
+Lesotho,LSO,D:2,Nuclear,0
+Lesotho,LSO,D:3,Chemical & Biological,0
+Lesotho,LSO,D:4,Missile Technology,0
+Lesotho,LSO,D:5,U.S. Arms Embargoed Countries,0
+Lesotho,LSO,E:1,Terrorist supporting countries,0
+Lesotho,LSO,E:2,Unilateral embargo,0
+Liberia,LBR,A:1,Wassenaar participating states,0
+Liberia,LBR,A:2,Missile technology control regime,0
+Liberia,LBR,A:3,Australia group,0
+Liberia,LBR,A:4,Nuclear suppliers group,0
+Liberia,LBR,A:5,Close allies and partners,0
+Liberia,LBR,A:6,Additional partners subject to targeted controls,0
+Liberia,LBR,B,Countries eligible for License Exception GBS,1
+Liberia,LBR,D:1,National Security,0
+Liberia,LBR,D:2,Nuclear,0
+Liberia,LBR,D:3,Chemical & Biological,0
+Liberia,LBR,D:4,Missile Technology,0
+Liberia,LBR,D:5,U.S. Arms Embargoed Countries,0
+Liberia,LBR,E:1,Terrorist supporting countries,0
+Liberia,LBR,E:2,Unilateral embargo,0
+Libya,LBY,A:1,Wassenaar participating states,0
+Libya,LBY,A:2,Missile technology control regime,0
+Libya,LBY,A:3,Australia group,0
+Libya,LBY,A:4,Nuclear suppliers group,0
+Libya,LBY,A:5,Close allies and partners,0
+Libya,LBY,A:6,Additional partners subject to targeted controls,0
+Libya,LBY,B,Countries eligible for License Exception GBS,0
+Libya,LBY,D:1,National Security,1
+Libya,LBY,D:2,Nuclear,1
+Libya,LBY,D:3,Chemical & Biological,1
+Libya,LBY,D:4,Missile Technology,1
+Libya,LBY,D:5,U.S. Arms Embargoed Countries,1
+Libya,LBY,E:1,Terrorist supporting countries,0
+Libya,LBY,E:2,Unilateral embargo,0
+Liechtenstein,LIE,A:1,Wassenaar participating states,0
+Liechtenstein,LIE,A:2,Missile technology control regime,0
+Liechtenstein,LIE,A:3,Australia group,0
+Liechtenstein,LIE,A:4,Nuclear suppliers group,0
+Liechtenstein,LIE,A:5,Close allies and partners,0
+Liechtenstein,LIE,A:6,Additional partners subject to targeted controls,0
+Liechtenstein,LIE,B,Countries eligible for License Exception GBS,0
+Liechtenstein,LIE,D:1,National Security,0
+Liechtenstein,LIE,D:2,Nuclear,0
+Liechtenstein,LIE,D:3,Chemical & Biological,0
+Liechtenstein,LIE,D:4,Missile Technology,0
+Liechtenstein,LIE,D:5,U.S. Arms Embargoed Countries,0
+Liechtenstein,LIE,E:1,Terrorist supporting countries,0
+Liechtenstein,LIE,E:2,Unilateral embargo,0
+Lithuania,LTU,A:1,Wassenaar participating states,1
+Lithuania,LTU,A:2,Missile technology control regime,0
+Lithuania,LTU,A:3,Australia group,1
+Lithuania,LTU,A:4,Nuclear suppliers group,1
+Lithuania,LTU,A:5,Close allies and partners,1
+Lithuania,LTU,A:6,Additional partners subject to targeted controls,0
+Lithuania,LTU,B,Countries eligible for License Exception GBS,1
+Lithuania,LTU,D:1,National Security,0
+Lithuania,LTU,D:2,Nuclear,0
+Lithuania,LTU,D:3,Chemical & Biological,0
+Lithuania,LTU,D:4,Missile Technology,0
+Lithuania,LTU,D:5,U.S. Arms Embargoed Countries,0
+Lithuania,LTU,E:1,Terrorist supporting countries,0
+Lithuania,LTU,E:2,Unilateral embargo,0
+Luxembourg,LUX,A:1,Wassenaar participating states,1
+Luxembourg,LUX,A:2,Missile technology control regime,1
+Luxembourg,LUX,A:3,Australia group,1
+Luxembourg,LUX,A:4,Nuclear suppliers group,1
+Luxembourg,LUX,A:5,Close allies and partners,1
+Luxembourg,LUX,A:6,Additional partners subject to targeted controls,0
+Luxembourg,LUX,B,Countries eligible for License Exception GBS,1
+Luxembourg,LUX,D:1,National Security,0
+Luxembourg,LUX,D:2,Nuclear,0
+Luxembourg,LUX,D:3,Chemical & Biological,0
+Luxembourg,LUX,D:4,Missile Technology,0
+Luxembourg,LUX,D:5,U.S. Arms Embargoed Countries,0
+Luxembourg,LUX,E:1,Terrorist supporting countries,0
+Luxembourg,LUX,E:2,Unilateral embargo,0
+Macau,MAC,A:1,Wassenaar participating states,0
+Macau,MAC,A:2,Missile technology control regime,0
+Macau,MAC,A:3,Australia group,0
+Macau,MAC,A:4,Nuclear suppliers group,0
+Macau,MAC,A:5,Close allies and partners,0
+Macau,MAC,A:6,Additional partners subject to targeted controls,0
+Macau,MAC,B,Countries eligible for License Exception GBS,0
+Macau,MAC,D:1,National Security,1
+Macau,MAC,D:2,Nuclear,0
+Macau,MAC,D:3,Chemical & Biological,1
+Macau,MAC,D:4,Missile Technology,1
+Macau,MAC,D:5,U.S. Arms Embargoed Countries,0
+Macau,MAC,E:1,Terrorist supporting countries,0
+Macau,MAC,E:2,Unilateral embargo,0
+Madagascar,MDG,A:1,Wassenaar participating states,0
+Madagascar,MDG,A:2,Missile technology control regime,0
+Madagascar,MDG,A:3,Australia group,0
+Madagascar,MDG,A:4,Nuclear suppliers group,0
+Madagascar,MDG,A:5,Close allies and partners,0
+Madagascar,MDG,A:6,Additional partners subject to targeted controls,0
+Madagascar,MDG,B,Countries eligible for License Exception GBS,1
+Madagascar,MDG,D:1,National Security,0
+Madagascar,MDG,D:2,Nuclear,0
+Madagascar,MDG,D:3,Chemical & Biological,0
+Madagascar,MDG,D:4,Missile Technology,0
+Madagascar,MDG,D:5,U.S. Arms Embargoed Countries,0
+Madagascar,MDG,E:1,Terrorist supporting countries,0
+Madagascar,MDG,E:2,Unilateral embargo,0
+Malawi,MWI,A:1,Wassenaar participating states,0
+Malawi,MWI,A:2,Missile technology control regime,0
+Malawi,MWI,A:3,Australia group,0
+Malawi,MWI,A:4,Nuclear suppliers group,0
+Malawi,MWI,A:5,Close allies and partners,0
+Malawi,MWI,A:6,Additional partners subject to targeted controls,0
+Malawi,MWI,B,Countries eligible for License Exception GBS,1
+Malawi,MWI,D:1,National Security,0
+Malawi,MWI,D:2,Nuclear,0
+Malawi,MWI,D:3,Chemical & Biological,0
+Malawi,MWI,D:4,Missile Technology,0
+Malawi,MWI,D:5,U.S. Arms Embargoed Countries,0
+Malawi,MWI,E:1,Terrorist supporting countries,0
+Malawi,MWI,E:2,Unilateral embargo,0
+Malaysia,MYS,A:1,Wassenaar participating states,0
+Malaysia,MYS,A:2,Missile technology control regime,0
+Malaysia,MYS,A:3,Australia group,0
+Malaysia,MYS,A:4,Nuclear suppliers group,0
+Malaysia,MYS,A:5,Close allies and partners,0
+Malaysia,MYS,A:6,Additional partners subject to targeted controls,0
+Malaysia,MYS,B,Countries eligible for License Exception GBS,1
+Malaysia,MYS,D:1,National Security,0
+Malaysia,MYS,D:2,Nuclear,0
+Malaysia,MYS,D:3,Chemical & Biological,0
+Malaysia,MYS,D:4,Missile Technology,0
+Malaysia,MYS,D:5,U.S. Arms Embargoed Countries,0
+Malaysia,MYS,E:1,Terrorist supporting countries,0
+Malaysia,MYS,E:2,Unilateral embargo,0
+Maldives,MDV,A:1,Wassenaar participating states,0
+Maldives,MDV,A:2,Missile technology control regime,0
+Maldives,MDV,A:3,Australia group,0
+Maldives,MDV,A:4,Nuclear suppliers group,0
+Maldives,MDV,A:5,Close allies and partners,0
+Maldives,MDV,A:6,Additional partners subject to targeted controls,0
+Maldives,MDV,B,Countries eligible for License Exception GBS,1
+Maldives,MDV,D:1,National Security,0
+Maldives,MDV,D:2,Nuclear,0
+Maldives,MDV,D:3,Chemical & Biological,0
+Maldives,MDV,D:4,Missile Technology,0
+Maldives,MDV,D:5,U.S. Arms Embargoed Countries,0
+Maldives,MDV,E:1,Terrorist supporting countries,0
+Maldives,MDV,E:2,Unilateral embargo,0
+Mali,MLI,A:1,Wassenaar participating states,0
+Mali,MLI,A:2,Missile technology control regime,0
+Mali,MLI,A:3,Australia group,0
+Mali,MLI,A:4,Nuclear suppliers group,0
+Mali,MLI,A:5,Close allies and partners,0
+Mali,MLI,A:6,Additional partners subject to targeted controls,0
+Mali,MLI,B,Countries eligible for License Exception GBS,1
+Mali,MLI,D:1,National Security,0
+Mali,MLI,D:2,Nuclear,0
+Mali,MLI,D:3,Chemical & Biological,0
+Mali,MLI,D:4,Missile Technology,0
+Mali,MLI,D:5,U.S. Arms Embargoed Countries,0
+Mali,MLI,E:1,Terrorist supporting countries,0
+Mali,MLI,E:2,Unilateral embargo,0
+Malta,MLT,A:1,Wassenaar participating states,0
+Malta,MLT,A:2,Missile technology control regime,0
+Malta,MLT,A:3,Australia group,1
+Malta,MLT,A:4,Nuclear suppliers group,1
+Malta,MLT,A:5,Close allies and partners,0
+Malta,MLT,A:6,Additional partners subject to targeted controls,1
+Malta,MLT,B,Countries eligible for License Exception GBS,1
+Malta,MLT,D:1,National Security,0
+Malta,MLT,D:2,Nuclear,0
+Malta,MLT,D:3,Chemical & Biological,0
+Malta,MLT,D:4,Missile Technology,0
+Malta,MLT,D:5,U.S. Arms Embargoed Countries,0
+Malta,MLT,E:1,Terrorist supporting countries,0
+Malta,MLT,E:2,Unilateral embargo,0
+Marshall Islands,MHL,A:1,Wassenaar participating states,0
+Marshall Islands,MHL,A:2,Missile technology control regime,0
+Marshall Islands,MHL,A:3,Australia group,0
+Marshall Islands,MHL,A:4,Nuclear suppliers group,0
+Marshall Islands,MHL,A:5,Close allies and partners,0
+Marshall Islands,MHL,A:6,Additional partners subject to targeted controls,0
+Marshall Islands,MHL,B,Countries eligible for License Exception GBS,1
+Marshall Islands,MHL,D:1,National Security,0
+Marshall Islands,MHL,D:2,Nuclear,0
+Marshall Islands,MHL,D:3,Chemical & Biological,0
+Marshall Islands,MHL,D:4,Missile Technology,0
+Marshall Islands,MHL,D:5,U.S. Arms Embargoed Countries,0
+Marshall Islands,MHL,E:1,Terrorist supporting countries,0
+Marshall Islands,MHL,E:2,Unilateral embargo,0
+Mauritania,MRT,A:1,Wassenaar participating states,0
+Mauritania,MRT,A:2,Missile technology control regime,0
+Mauritania,MRT,A:3,Australia group,0
+Mauritania,MRT,A:4,Nuclear suppliers group,0
+Mauritania,MRT,A:5,Close allies and partners,0
+Mauritania,MRT,A:6,Additional partners subject to targeted controls,0
+Mauritania,MRT,B,Countries eligible for License Exception GBS,1
+Mauritania,MRT,D:1,National Security,0
+Mauritania,MRT,D:2,Nuclear,0
+Mauritania,MRT,D:3,Chemical & Biological,0
+Mauritania,MRT,D:4,Missile Technology,0
+Mauritania,MRT,D:5,U.S. Arms Embargoed Countries,0
+Mauritania,MRT,E:1,Terrorist supporting countries,0
+Mauritania,MRT,E:2,Unilateral embargo,0
+Mauritius,MUS,A:1,Wassenaar participating states,0
+Mauritius,MUS,A:2,Missile technology control regime,0
+Mauritius,MUS,A:3,Australia group,0
+Mauritius,MUS,A:4,Nuclear suppliers group,0
+Mauritius,MUS,A:5,Close allies and partners,0
+Mauritius,MUS,A:6,Additional partners subject to targeted controls,0
+Mauritius,MUS,B,Countries eligible for License Exception GBS,1
+Mauritius,MUS,D:1,National Security,0
+Mauritius,MUS,D:2,Nuclear,0
+Mauritius,MUS,D:3,Chemical & Biological,0
+Mauritius,MUS,D:4,Missile Technology,0
+Mauritius,MUS,D:5,U.S. Arms Embargoed Countries,0
+Mauritius,MUS,E:1,Terrorist supporting countries,0
+Mauritius,MUS,E:2,Unilateral embargo,0
+Mexico,MEX,A:1,Wassenaar participating states,1
+Mexico,MEX,A:2,Missile technology control regime,0
+Mexico,MEX,A:3,Australia group,1
+Mexico,MEX,A:4,Nuclear suppliers group,1
+Mexico,MEX,A:5,Close allies and partners,0
+Mexico,MEX,A:6,Additional partners subject to targeted controls,1
+Mexico,MEX,B,Countries eligible for License Exception GBS,1
+Mexico,MEX,D:1,National Security,0
+Mexico,MEX,D:2,Nuclear,0
+Mexico,MEX,D:3,Chemical & Biological,0
+Mexico,MEX,D:4,Missile Technology,0
+Mexico,MEX,D:5,U.S. Arms Embargoed Countries,0
+Mexico,MEX,E:1,Terrorist supporting countries,0
+Mexico,MEX,E:2,Unilateral embargo,0
+Micronesia (Federated State of),FSM,A:1,Wassenaar participating states,0
+Micronesia (Federated State of),FSM,A:2,Missile technology control regime,0
+Micronesia (Federated State of),FSM,A:3,Australia group,0
+Micronesia (Federated State of),FSM,A:4,Nuclear suppliers group,0
+Micronesia (Federated State of),FSM,A:5,Close allies and partners,0
+Micronesia (Federated State of),FSM,A:6,Additional partners subject to targeted controls,0
+Micronesia (Federated State of),FSM,B,Countries eligible for License Exception GBS,1
+Micronesia (Federated State of),FSM,D:1,National Security,0
+Micronesia (Federated State of),FSM,D:2,Nuclear,0
+Micronesia (Federated State of),FSM,D:3,Chemical & Biological,0
+Micronesia (Federated State of),FSM,D:4,Missile Technology,0
+Micronesia (Federated State of),FSM,D:5,U.S. Arms Embargoed Countries,0
+Micronesia (Federated State of),FSM,E:1,Terrorist supporting countries,0
+Micronesia (Federated State of),FSM,E:2,Unilateral embargo,0
+Moldova,MDA,A:1,Wassenaar participating states,0
+Moldova,MDA,A:2,Missile technology control regime,0
+Moldova,MDA,A:3,Australia group,0
+Moldova,MDA,A:4,Nuclear suppliers group,0
+Moldova,MDA,A:5,Close allies and partners,0
+Moldova,MDA,A:6,Additional partners subject to targeted controls,0
+Moldova,MDA,B,Countries eligible for License Exception GBS,0
+Moldova,MDA,D:1,National Security,1
+Moldova,MDA,D:2,Nuclear,0
+Moldova,MDA,D:3,Chemical & Biological,1
+Moldova,MDA,D:4,Missile Technology,0
+Moldova,MDA,D:5,U.S. Arms Embargoed Countries,0
+Moldova,MDA,E:1,Terrorist supporting countries,0
+Moldova,MDA,E:2,Unilateral embargo,0
+Monaco,MCO,A:1,Wassenaar participating states,0
+Monaco,MCO,A:2,Missile technology control regime,0
+Monaco,MCO,A:3,Australia group,0
+Monaco,MCO,A:4,Nuclear suppliers group,0
+Monaco,MCO,A:5,Close allies and partners,0
+Monaco,MCO,A:6,Additional partners subject to targeted controls,0
+Monaco,MCO,B,Countries eligible for License Exception GBS,1
+Monaco,MCO,D:1,National Security,0
+Monaco,MCO,D:2,Nuclear,0
+Monaco,MCO,D:3,Chemical & Biological,0
+Monaco,MCO,D:4,Missile Technology,0
+Monaco,MCO,D:5,U.S. Arms Embargoed Countries,0
+Monaco,MCO,E:1,Terrorist supporting countries,0
+Monaco,MCO,E:2,Unilateral embargo,0
+Mongolia,MNG,A:1,Wassenaar participating states,0
+Mongolia,MNG,A:2,Missile technology control regime,0
+Mongolia,MNG,A:3,Australia group,0
+Mongolia,MNG,A:4,Nuclear suppliers group,0
+Mongolia,MNG,A:5,Close allies and partners,0
+Mongolia,MNG,A:6,Additional partners subject to targeted controls,0
+Mongolia,MNG,B,Countries eligible for License Exception GBS,0
+Mongolia,MNG,D:1,National Security,1
+Mongolia,MNG,D:2,Nuclear,0
+Mongolia,MNG,D:3,Chemical & Biological,1
+Mongolia,MNG,D:4,Missile Technology,0
+Mongolia,MNG,D:5,U.S. Arms Embargoed Countries,0
+Mongolia,MNG,E:1,Terrorist supporting countries,0
+Mongolia,MNG,E:2,Unilateral embargo,0
+Montenegro,MNE,A:1,Wassenaar participating states,0
+Montenegro,MNE,A:2,Missile technology control regime,0
+Montenegro,MNE,A:3,Australia group,0
+Montenegro,MNE,A:4,Nuclear suppliers group,0
+Montenegro,MNE,A:5,Close allies and partners,0
+Montenegro,MNE,A:6,Additional partners subject to targeted controls,0
+Montenegro,MNE,B,Countries eligible for License Exception GBS,1
+Montenegro,MNE,D:1,National Security,0
+Montenegro,MNE,D:2,Nuclear,0
+Montenegro,MNE,D:3,Chemical & Biological,0
+Montenegro,MNE,D:4,Missile Technology,0
+Montenegro,MNE,D:5,U.S. Arms Embargoed Countries,0
+Montenegro,MNE,E:1,Terrorist supporting countries,0
+Montenegro,MNE,E:2,Unilateral embargo,0
+Morocco,MAR,A:1,Wassenaar participating states,0
+Morocco,MAR,A:2,Missile technology control regime,0
+Morocco,MAR,A:3,Australia group,0
+Morocco,MAR,A:4,Nuclear suppliers group,0
+Morocco,MAR,A:5,Close allies and partners,0
+Morocco,MAR,A:6,Additional partners subject to targeted controls,0
+Morocco,MAR,B,Countries eligible for License Exception GBS,1
+Morocco,MAR,D:1,National Security,0
+Morocco,MAR,D:2,Nuclear,0
+Morocco,MAR,D:3,Chemical & Biological,0
+Morocco,MAR,D:4,Missile Technology,0
+Morocco,MAR,D:5,U.S. Arms Embargoed Countries,0
+Morocco,MAR,E:1,Terrorist supporting countries,0
+Morocco,MAR,E:2,Unilateral embargo,0
+Mozambique,MOZ,A:1,Wassenaar participating states,0
+Mozambique,MOZ,A:2,Missile technology control regime,0
+Mozambique,MOZ,A:3,Australia group,0
+Mozambique,MOZ,A:4,Nuclear suppliers group,0
+Mozambique,MOZ,A:5,Close allies and partners,0
+Mozambique,MOZ,A:6,Additional partners subject to targeted controls,0
+Mozambique,MOZ,B,Countries eligible for License Exception GBS,1
+Mozambique,MOZ,D:1,National Security,0
+Mozambique,MOZ,D:2,Nuclear,0
+Mozambique,MOZ,D:3,Chemical & Biological,0
+Mozambique,MOZ,D:4,Missile Technology,0
+Mozambique,MOZ,D:5,U.S. Arms Embargoed Countries,0
+Mozambique,MOZ,E:1,Terrorist supporting countries,0
+Mozambique,MOZ,E:2,Unilateral embargo,0
+Namibia,NAM,A:1,Wassenaar participating states,0
+Namibia,NAM,A:2,Missile technology control regime,0
+Namibia,NAM,A:3,Australia group,0
+Namibia,NAM,A:4,Nuclear suppliers group,0
+Namibia,NAM,A:5,Close allies and partners,0
+Namibia,NAM,A:6,Additional partners subject to targeted controls,0
+Namibia,NAM,B,Countries eligible for License Exception GBS,1
+Namibia,NAM,D:1,National Security,0
+Namibia,NAM,D:2,Nuclear,0
+Namibia,NAM,D:3,Chemical & Biological,0
+Namibia,NAM,D:4,Missile Technology,0
+Namibia,NAM,D:5,U.S. Arms Embargoed Countries,0
+Namibia,NAM,E:1,Terrorist supporting countries,0
+Namibia,NAM,E:2,Unilateral embargo,0
+Nauru,NRU,A:1,Wassenaar participating states,0
+Nauru,NRU,A:2,Missile technology control regime,0
+Nauru,NRU,A:3,Australia group,0
+Nauru,NRU,A:4,Nuclear suppliers group,0
+Nauru,NRU,A:5,Close allies and partners,0
+Nauru,NRU,A:6,Additional partners subject to targeted controls,0
+Nauru,NRU,B,Countries eligible for License Exception GBS,1
+Nauru,NRU,D:1,National Security,0
+Nauru,NRU,D:2,Nuclear,0
+Nauru,NRU,D:3,Chemical & Biological,0
+Nauru,NRU,D:4,Missile Technology,0
+Nauru,NRU,D:5,U.S. Arms Embargoed Countries,0
+Nauru,NRU,E:1,Terrorist supporting countries,0
+Nauru,NRU,E:2,Unilateral embargo,0
+Nepal,NPL,A:1,Wassenaar participating states,0
+Nepal,NPL,A:2,Missile technology control regime,0
+Nepal,NPL,A:3,Australia group,0
+Nepal,NPL,A:4,Nuclear suppliers group,0
+Nepal,NPL,A:5,Close allies and partners,0
+Nepal,NPL,A:6,Additional partners subject to targeted controls,0
+Nepal,NPL,B,Countries eligible for License Exception GBS,1
+Nepal,NPL,D:1,National Security,0
+Nepal,NPL,D:2,Nuclear,0
+Nepal,NPL,D:3,Chemical & Biological,0
+Nepal,NPL,D:4,Missile Technology,0
+Nepal,NPL,D:5,U.S. Arms Embargoed Countries,0
+Nepal,NPL,E:1,Terrorist supporting countries,0
+Nepal,NPL,E:2,Unilateral embargo,0
+Netherlands,NLD,A:1,Wassenaar participating states,1
+Netherlands,NLD,A:2,Missile technology control regime,1
+Netherlands,NLD,A:3,Australia group,1
+Netherlands,NLD,A:4,Nuclear suppliers group,1
+Netherlands,NLD,A:5,Close allies and partners,1
+Netherlands,NLD,A:6,Additional partners subject to targeted controls,0
+Netherlands,NLD,B,Countries eligible for License Exception GBS,1
+Netherlands,NLD,D:1,National Security,0
+Netherlands,NLD,D:2,Nuclear,0
+Netherlands,NLD,D:3,Chemical & Biological,0
+Netherlands,NLD,D:4,Missile Technology,0
+Netherlands,NLD,D:5,U.S. Arms Embargoed Countries,0
+Netherlands,NLD,E:1,Terrorist supporting countries,0
+Netherlands,NLD,E:2,Unilateral embargo,0
+New Zealand,NZL,A:1,Wassenaar participating states,1
+New Zealand,NZL,A:2,Missile technology control regime,1
+New Zealand,NZL,A:3,Australia group,1
+New Zealand,NZL,A:4,Nuclear suppliers group,1
+New Zealand,NZL,A:5,Close allies and partners,1
+New Zealand,NZL,A:6,Additional partners subject to targeted controls,0
+New Zealand,NZL,B,Countries eligible for License Exception GBS,1
+New Zealand,NZL,D:1,National Security,0
+New Zealand,NZL,D:2,Nuclear,0
+New Zealand,NZL,D:3,Chemical & Biological,0
+New Zealand,NZL,D:4,Missile Technology,0
+New Zealand,NZL,D:5,U.S. Arms Embargoed Countries,0
+New Zealand,NZL,E:1,Terrorist supporting countries,0
+New Zealand,NZL,E:2,Unilateral embargo,0
+Nicaragua,NIC,A:1,Wassenaar participating states,0
+Nicaragua,NIC,A:2,Missile technology control regime,0
+Nicaragua,NIC,A:3,Australia group,0
+Nicaragua,NIC,A:4,Nuclear suppliers group,0
+Nicaragua,NIC,A:5,Close allies and partners,0
+Nicaragua,NIC,A:6,Additional partners subject to targeted controls,0
+Nicaragua,NIC,B,Countries eligible for License Exception GBS,0
+Nicaragua,NIC,D:1,National Security,1
+Nicaragua,NIC,D:2,Nuclear,0
+Nicaragua,NIC,D:3,Chemical & Biological,0
+Nicaragua,NIC,D:4,Missile Technology,0
+Nicaragua,NIC,D:5,U.S. Arms Embargoed Countries,1
+Nicaragua,NIC,E:1,Terrorist supporting countries,0
+Nicaragua,NIC,E:2,Unilateral embargo,0
+Niger,NER,A:1,Wassenaar participating states,0
+Niger,NER,A:2,Missile technology control regime,0
+Niger,NER,A:3,Australia group,0
+Niger,NER,A:4,Nuclear suppliers group,0
+Niger,NER,A:5,Close allies and partners,0
+Niger,NER,A:6,Additional partners subject to targeted controls,0
+Niger,NER,B,Countries eligible for License Exception GBS,1
+Niger,NER,D:1,National Security,0
+Niger,NER,D:2,Nuclear,0
+Niger,NER,D:3,Chemical & Biological,0
+Niger,NER,D:4,Missile Technology,0
+Niger,NER,D:5,U.S. Arms Embargoed Countries,0
+Niger,NER,E:1,Terrorist supporting countries,0
+Niger,NER,E:2,Unilateral embargo,0
+Nigeria,NGA,A:1,Wassenaar participating states,0
+Nigeria,NGA,A:2,Missile technology control regime,0
+Nigeria,NGA,A:3,Australia group,0
+Nigeria,NGA,A:4,Nuclear suppliers group,0
+Nigeria,NGA,A:5,Close allies and partners,0
+Nigeria,NGA,A:6,Additional partners subject to targeted controls,0
+Nigeria,NGA,B,Countries eligible for License Exception GBS,1
+Nigeria,NGA,D:1,National Security,0
+Nigeria,NGA,D:2,Nuclear,0
+Nigeria,NGA,D:3,Chemical & Biological,0
+Nigeria,NGA,D:4,Missile Technology,0
+Nigeria,NGA,D:5,U.S. Arms Embargoed Countries,0
+Nigeria,NGA,E:1,Terrorist supporting countries,0
+Nigeria,NGA,E:2,Unilateral embargo,0
+North Macedonia,MKD,A:1,Wassenaar participating states,0
+North Macedonia,MKD,A:2,Missile technology control regime,0
+North Macedonia,MKD,A:3,Australia group,0
+North Macedonia,MKD,A:4,Nuclear suppliers group,0
+North Macedonia,MKD,A:5,Close allies and partners,0
+North Macedonia,MKD,A:6,Additional partners subject to targeted controls,0
+North Macedonia,MKD,B,Countries eligible for License Exception GBS,1
+North Macedonia,MKD,D:1,National Security,0
+North Macedonia,MKD,D:2,Nuclear,0
+North Macedonia,MKD,D:3,Chemical & Biological,0
+North Macedonia,MKD,D:4,Missile Technology,0
+North Macedonia,MKD,D:5,U.S. Arms Embargoed Countries,0
+North Macedonia,MKD,E:1,Terrorist supporting countries,0
+North Macedonia,MKD,E:2,Unilateral embargo,0
+Norway,NOR,A:1,Wassenaar participating states,1
+Norway,NOR,A:2,Missile technology control regime,1
+Norway,NOR,A:3,Australia group,1
+Norway,NOR,A:4,Nuclear suppliers group,1
+Norway,NOR,A:5,Close allies and partners,1
+Norway,NOR,A:6,Additional partners subject to targeted controls,0
+Norway,NOR,B,Countries eligible for License Exception GBS,1
+Norway,NOR,D:1,National Security,0
+Norway,NOR,D:2,Nuclear,0
+Norway,NOR,D:3,Chemical & Biological,0
+Norway,NOR,D:4,Missile Technology,0
+Norway,NOR,D:5,U.S. Arms Embargoed Countries,0
+Norway,NOR,E:1,Terrorist supporting countries,0
+Norway,NOR,E:2,Unilateral embargo,0
+Oman,OMN,A:1,Wassenaar participating states,0
+Oman,OMN,A:2,Missile technology control regime,0
+Oman,OMN,A:3,Australia group,0
+Oman,OMN,A:4,Nuclear suppliers group,0
+Oman,OMN,A:5,Close allies and partners,0
+Oman,OMN,A:6,Additional partners subject to targeted controls,0
+Oman,OMN,B,Countries eligible for License Exception GBS,1
+Oman,OMN,D:1,National Security,0
+Oman,OMN,D:2,Nuclear,0
+Oman,OMN,D:3,Chemical & Biological,1
+Oman,OMN,D:4,Missile Technology,1
+Oman,OMN,D:5,U.S. Arms Embargoed Countries,0
+Oman,OMN,E:1,Terrorist supporting countries,0
+Oman,OMN,E:2,Unilateral embargo,0
+Pakistan,PAK,A:1,Wassenaar participating states,0
+Pakistan,PAK,A:2,Missile technology control regime,0
+Pakistan,PAK,A:3,Australia group,0
+Pakistan,PAK,A:4,Nuclear suppliers group,0
+Pakistan,PAK,A:5,Close allies and partners,0
+Pakistan,PAK,A:6,Additional partners subject to targeted controls,0
+Pakistan,PAK,B,Countries eligible for License Exception GBS,1
+Pakistan,PAK,D:1,National Security,0
+Pakistan,PAK,D:2,Nuclear,1
+Pakistan,PAK,D:3,Chemical & Biological,1
+Pakistan,PAK,D:4,Missile Technology,1
+Pakistan,PAK,D:5,U.S. Arms Embargoed Countries,0
+Pakistan,PAK,E:1,Terrorist supporting countries,0
+Pakistan,PAK,E:2,Unilateral embargo,0
+Palau,PLW,A:1,Wassenaar participating states,0
+Palau,PLW,A:2,Missile technology control regime,0
+Palau,PLW,A:3,Australia group,0
+Palau,PLW,A:4,Nuclear suppliers group,0
+Palau,PLW,A:5,Close allies and partners,0
+Palau,PLW,A:6,Additional partners subject to targeted controls,0
+Palau,PLW,B,Countries eligible for License Exception GBS,1
+Palau,PLW,D:1,National Security,0
+Palau,PLW,D:2,Nuclear,0
+Palau,PLW,D:3,Chemical & Biological,0
+Palau,PLW,D:4,Missile Technology,0
+Palau,PLW,D:5,U.S. Arms Embargoed Countries,0
+Palau,PLW,E:1,Terrorist supporting countries,0
+Palau,PLW,E:2,Unilateral embargo,0
+Panama,PAN,A:1,Wassenaar participating states,0
+Panama,PAN,A:2,Missile technology control regime,0
+Panama,PAN,A:3,Australia group,0
+Panama,PAN,A:4,Nuclear suppliers group,0
+Panama,PAN,A:5,Close allies and partners,0
+Panama,PAN,A:6,Additional partners subject to targeted controls,0
+Panama,PAN,B,Countries eligible for License Exception GBS,1
+Panama,PAN,D:1,National Security,0
+Panama,PAN,D:2,Nuclear,0
+Panama,PAN,D:3,Chemical & Biological,0
+Panama,PAN,D:4,Missile Technology,0
+Panama,PAN,D:5,U.S. Arms Embargoed Countries,0
+Panama,PAN,E:1,Terrorist supporting countries,0
+Panama,PAN,E:2,Unilateral embargo,0
+Papua New Guinea,PNG,A:1,Wassenaar participating states,0
+Papua New Guinea,PNG,A:2,Missile technology control regime,0
+Papua New Guinea,PNG,A:3,Australia group,0
+Papua New Guinea,PNG,A:4,Nuclear suppliers group,0
+Papua New Guinea,PNG,A:5,Close allies and partners,0
+Papua New Guinea,PNG,A:6,Additional partners subject to targeted controls,0
+Papua New Guinea,PNG,B,Countries eligible for License Exception GBS,1
+Papua New Guinea,PNG,D:1,National Security,0
+Papua New Guinea,PNG,D:2,Nuclear,0
+Papua New Guinea,PNG,D:3,Chemical & Biological,0
+Papua New Guinea,PNG,D:4,Missile Technology,0
+Papua New Guinea,PNG,D:5,U.S. Arms Embargoed Countries,0
+Papua New Guinea,PNG,E:1,Terrorist supporting countries,0
+Papua New Guinea,PNG,E:2,Unilateral embargo,0
+Paraguay,PRY,A:1,Wassenaar participating states,0
+Paraguay,PRY,A:2,Missile technology control regime,0
+Paraguay,PRY,A:3,Australia group,0
+Paraguay,PRY,A:4,Nuclear suppliers group,0
+Paraguay,PRY,A:5,Close allies and partners,0
+Paraguay,PRY,A:6,Additional partners subject to targeted controls,0
+Paraguay,PRY,B,Countries eligible for License Exception GBS,1
+Paraguay,PRY,D:1,National Security,0
+Paraguay,PRY,D:2,Nuclear,0
+Paraguay,PRY,D:3,Chemical & Biological,0
+Paraguay,PRY,D:4,Missile Technology,0
+Paraguay,PRY,D:5,U.S. Arms Embargoed Countries,0
+Paraguay,PRY,E:1,Terrorist supporting countries,0
+Paraguay,PRY,E:2,Unilateral embargo,0
+Peru,PER,A:1,Wassenaar participating states,0
+Peru,PER,A:2,Missile technology control regime,0
+Peru,PER,A:3,Australia group,0
+Peru,PER,A:4,Nuclear suppliers group,0
+Peru,PER,A:5,Close allies and partners,0
+Peru,PER,A:6,Additional partners subject to targeted controls,0
+Peru,PER,B,Countries eligible for License Exception GBS,1
+Peru,PER,D:1,National Security,0
+Peru,PER,D:2,Nuclear,0
+Peru,PER,D:3,Chemical & Biological,0
+Peru,PER,D:4,Missile Technology,0
+Peru,PER,D:5,U.S. Arms Embargoed Countries,0
+Peru,PER,E:1,Terrorist supporting countries,0
+Peru,PER,E:2,Unilateral embargo,0
+Philippines,PHL,A:1,Wassenaar participating states,0
+Philippines,PHL,A:2,Missile technology control regime,0
+Philippines,PHL,A:3,Australia group,0
+Philippines,PHL,A:4,Nuclear suppliers group,0
+Philippines,PHL,A:5,Close allies and partners,0
+Philippines,PHL,A:6,Additional partners subject to targeted controls,0
+Philippines,PHL,B,Countries eligible for License Exception GBS,1
+Philippines,PHL,D:1,National Security,0
+Philippines,PHL,D:2,Nuclear,0
+Philippines,PHL,D:3,Chemical & Biological,0
+Philippines,PHL,D:4,Missile Technology,0
+Philippines,PHL,D:5,U.S. Arms Embargoed Countries,0
+Philippines,PHL,E:1,Terrorist supporting countries,0
+Philippines,PHL,E:2,Unilateral embargo,0
+Poland,POL,A:1,Wassenaar participating states,1
+Poland,POL,A:2,Missile technology control regime,1
+Poland,POL,A:3,Australia group,1
+Poland,POL,A:4,Nuclear suppliers group,1
+Poland,POL,A:5,Close allies and partners,1
+Poland,POL,A:6,Additional partners subject to targeted controls,0
+Poland,POL,B,Countries eligible for License Exception GBS,1
+Poland,POL,D:1,National Security,0
+Poland,POL,D:2,Nuclear,0
+Poland,POL,D:3,Chemical & Biological,0
+Poland,POL,D:4,Missile Technology,0
+Poland,POL,D:5,U.S. Arms Embargoed Countries,0
+Poland,POL,E:1,Terrorist supporting countries,0
+Poland,POL,E:2,Unilateral embargo,0
+Portugal,PRT,A:1,Wassenaar participating states,1
+Portugal,PRT,A:2,Missile technology control regime,1
+Portugal,PRT,A:3,Australia group,1
+Portugal,PRT,A:4,Nuclear suppliers group,1
+Portugal,PRT,A:5,Close allies and partners,1
+Portugal,PRT,A:6,Additional partners subject to targeted controls,0
+Portugal,PRT,B,Countries eligible for License Exception GBS,1
+Portugal,PRT,D:1,National Security,0
+Portugal,PRT,D:2,Nuclear,0
+Portugal,PRT,D:3,Chemical & Biological,0
+Portugal,PRT,D:4,Missile Technology,0
+Portugal,PRT,D:5,U.S. Arms Embargoed Countries,0
+Portugal,PRT,E:1,Terrorist supporting countries,0
+Portugal,PRT,E:2,Unilateral embargo,0
+Qatar,QAT,A:1,Wassenaar participating states,0
+Qatar,QAT,A:2,Missile technology control regime,0
+Qatar,QAT,A:3,Australia group,0
+Qatar,QAT,A:4,Nuclear suppliers group,0
+Qatar,QAT,A:5,Close allies and partners,0
+Qatar,QAT,A:6,Additional partners subject to targeted controls,0
+Qatar,QAT,B,Countries eligible for License Exception GBS,1
+Qatar,QAT,D:1,National Security,0
+Qatar,QAT,D:2,Nuclear,0
+Qatar,QAT,D:3,Chemical & Biological,1
+Qatar,QAT,D:4,Missile Technology,1
+Qatar,QAT,D:5,U.S. Arms Embargoed Countries,0
+Qatar,QAT,E:1,Terrorist supporting countries,0
+Qatar,QAT,E:2,Unilateral embargo,0
+Romania,ROU,A:1,Wassenaar participating states,1
+Romania,ROU,A:2,Missile technology control regime,0
+Romania,ROU,A:3,Australia group,1
+Romania,ROU,A:4,Nuclear suppliers group,1
+Romania,ROU,A:5,Close allies and partners,1
+Romania,ROU,A:6,Additional partners subject to targeted controls,0
+Romania,ROU,B,Countries eligible for License Exception GBS,1
+Romania,ROU,D:1,National Security,0
+Romania,ROU,D:2,Nuclear,0
+Romania,ROU,D:3,Chemical & Biological,0
+Romania,ROU,D:4,Missile Technology,0
+Romania,ROU,D:5,U.S. Arms Embargoed Countries,0
+Romania,ROU,E:1,Terrorist supporting countries,0
+Romania,ROU,E:2,Unilateral embargo,0
+Russia,RUS,A:1,Wassenaar participating states,0
+Russia,RUS,A:2,Missile technology control regime,0
+Russia,RUS,A:3,Australia group,0
+Russia,RUS,A:4,Nuclear suppliers group,0
+Russia,RUS,A:5,Close allies and partners,0
+Russia,RUS,A:6,Additional partners subject to targeted controls,0
+Russia,RUS,B,Countries eligible for License Exception GBS,0
+Russia,RUS,D:1,National Security,1
+Russia,RUS,D:2,Nuclear,1
+Russia,RUS,D:3,Chemical & Biological,1
+Russia,RUS,D:4,Missile Technology,1
+Russia,RUS,D:5,U.S. Arms Embargoed Countries,1
+Russia,RUS,E:1,Terrorist supporting countries,0
+Russia,RUS,E:2,Unilateral embargo,0
+Rwanda,RWA,A:1,Wassenaar participating states,0
+Rwanda,RWA,A:2,Missile technology control regime,0
+Rwanda,RWA,A:3,Australia group,0
+Rwanda,RWA,A:4,Nuclear suppliers group,0
+Rwanda,RWA,A:5,Close allies and partners,0
+Rwanda,RWA,A:6,Additional partners subject to targeted controls,0
+Rwanda,RWA,B,Countries eligible for License Exception GBS,1
+Rwanda,RWA,D:1,National Security,0
+Rwanda,RWA,D:2,Nuclear,0
+Rwanda,RWA,D:3,Chemical & Biological,0
+Rwanda,RWA,D:4,Missile Technology,0
+Rwanda,RWA,D:5,U.S. Arms Embargoed Countries,0
+Rwanda,RWA,E:1,Terrorist supporting countries,0
+Rwanda,RWA,E:2,Unilateral embargo,0
+St. Kitts and Nevis,KNA,A:1,Wassenaar participating states,0
+St. Kitts and Nevis,KNA,A:2,Missile technology control regime,0
+St. Kitts and Nevis,KNA,A:3,Australia group,0
+St. Kitts and Nevis,KNA,A:4,Nuclear suppliers group,0
+St. Kitts and Nevis,KNA,A:5,Close allies and partners,0
+St. Kitts and Nevis,KNA,A:6,Additional partners subject to targeted controls,0
+St. Kitts and Nevis,KNA,B,Countries eligible for License Exception GBS,1
+St. Kitts and Nevis,KNA,D:1,National Security,0
+St. Kitts and Nevis,KNA,D:2,Nuclear,0
+St. Kitts and Nevis,KNA,D:3,Chemical & Biological,0
+St. Kitts and Nevis,KNA,D:4,Missile Technology,0
+St. Kitts and Nevis,KNA,D:5,U.S. Arms Embargoed Countries,0
+St. Kitts and Nevis,KNA,E:1,Terrorist supporting countries,0
+St. Kitts and Nevis,KNA,E:2,Unilateral embargo,0
+St. Lucia,LCA,A:1,Wassenaar participating states,0
+St. Lucia,LCA,A:2,Missile technology control regime,0
+St. Lucia,LCA,A:3,Australia group,0
+St. Lucia,LCA,A:4,Nuclear suppliers group,0
+St. Lucia,LCA,A:5,Close allies and partners,0
+St. Lucia,LCA,A:6,Additional partners subject to targeted controls,0
+St. Lucia,LCA,B,Countries eligible for License Exception GBS,1
+St. Lucia,LCA,D:1,National Security,0
+St. Lucia,LCA,D:2,Nuclear,0
+St. Lucia,LCA,D:3,Chemical & Biological,0
+St. Lucia,LCA,D:4,Missile Technology,0
+St. Lucia,LCA,D:5,U.S. Arms Embargoed Countries,0
+St. Lucia,LCA,E:1,Terrorist supporting countries,0
+St. Lucia,LCA,E:2,Unilateral embargo,0
+St. Vincent and the Grenadines,VCT,A:1,Wassenaar participating states,0
+St. Vincent and the Grenadines,VCT,A:2,Missile technology control regime,0
+St. Vincent and the Grenadines,VCT,A:3,Australia group,0
+St. Vincent and the Grenadines,VCT,A:4,Nuclear suppliers group,0
+St. Vincent and the Grenadines,VCT,A:5,Close allies and partners,0
+St. Vincent and the Grenadines,VCT,A:6,Additional partners subject to targeted controls,0
+St. Vincent and the Grenadines,VCT,B,Countries eligible for License Exception GBS,1
+St. Vincent and the Grenadines,VCT,D:1,National Security,0
+St. Vincent and the Grenadines,VCT,D:2,Nuclear,0
+St. Vincent and the Grenadines,VCT,D:3,Chemical & Biological,0
+St. Vincent and the Grenadines,VCT,D:4,Missile Technology,0
+St. Vincent and the Grenadines,VCT,D:5,U.S. Arms Embargoed Countries,0
+St. Vincent and the Grenadines,VCT,E:1,Terrorist supporting countries,0
+St. Vincent and the Grenadines,VCT,E:2,Unilateral embargo,0
+Samoa,WSM,A:1,Wassenaar participating states,0
+Samoa,WSM,A:2,Missile technology control regime,0
+Samoa,WSM,A:3,Australia group,0
+Samoa,WSM,A:4,Nuclear suppliers group,0
+Samoa,WSM,A:5,Close allies and partners,0
+Samoa,WSM,A:6,Additional partners subject to targeted controls,0
+Samoa,WSM,B,Countries eligible for License Exception GBS,1
+Samoa,WSM,D:1,National Security,0
+Samoa,WSM,D:2,Nuclear,0
+Samoa,WSM,D:3,Chemical & Biological,0
+Samoa,WSM,D:4,Missile Technology,0
+Samoa,WSM,D:5,U.S. Arms Embargoed Countries,0
+Samoa,WSM,E:1,Terrorist supporting countries,0
+Samoa,WSM,E:2,Unilateral embargo,0
+San Marino,SMR,A:1,Wassenaar participating states,0
+San Marino,SMR,A:2,Missile technology control regime,0
+San Marino,SMR,A:3,Australia group,0
+San Marino,SMR,A:4,Nuclear suppliers group,0
+San Marino,SMR,A:5,Close allies and partners,0
+San Marino,SMR,A:6,Additional partners subject to targeted controls,0
+San Marino,SMR,B,Countries eligible for License Exception GBS,1
+San Marino,SMR,D:1,National Security,0
+San Marino,SMR,D:2,Nuclear,0
+San Marino,SMR,D:3,Chemical & Biological,0
+San Marino,SMR,D:4,Missile Technology,0
+San Marino,SMR,D:5,U.S. Arms Embargoed Countries,0
+San Marino,SMR,E:1,Terrorist supporting countries,0
+San Marino,SMR,E:2,Unilateral embargo,0
+Sao Tome and Principe,STP,A:1,Wassenaar participating states,0
+Sao Tome and Principe,STP,A:2,Missile technology control regime,0
+Sao Tome and Principe,STP,A:3,Australia group,0
+Sao Tome and Principe,STP,A:4,Nuclear suppliers group,0
+Sao Tome and Principe,STP,A:5,Close allies and partners,0
+Sao Tome and Principe,STP,A:6,Additional partners subject to targeted controls,0
+Sao Tome and Principe,STP,B,Countries eligible for License Exception GBS,1
+Sao Tome and Principe,STP,D:1,National Security,0
+Sao Tome and Principe,STP,D:2,Nuclear,0
+Sao Tome and Principe,STP,D:3,Chemical & Biological,0
+Sao Tome and Principe,STP,D:4,Missile Technology,0
+Sao Tome and Principe,STP,D:5,U.S. Arms Embargoed Countries,0
+Sao Tome and Principe,STP,E:1,Terrorist supporting countries,0
+Sao Tome and Principe,STP,E:2,Unilateral embargo,0
+Saudi Arabia,SAU,A:1,Wassenaar participating states,0
+Saudi Arabia,SAU,A:2,Missile technology control regime,0
+Saudi Arabia,SAU,A:3,Australia group,0
+Saudi Arabia,SAU,A:4,Nuclear suppliers group,0
+Saudi Arabia,SAU,A:5,Close allies and partners,0
+Saudi Arabia,SAU,A:6,Additional partners subject to targeted controls,0
+Saudi Arabia,SAU,B,Countries eligible for License Exception GBS,1
+Saudi Arabia,SAU,D:1,National Security,0
+Saudi Arabia,SAU,D:2,Nuclear,0
+Saudi Arabia,SAU,D:3,Chemical & Biological,1
+Saudi Arabia,SAU,D:4,Missile Technology,1
+Saudi Arabia,SAU,D:5,U.S. Arms Embargoed Countries,0
+Saudi Arabia,SAU,E:1,Terrorist supporting countries,0
+Saudi Arabia,SAU,E:2,Unilateral embargo,0
+Senegal,SEN,A:1,Wassenaar participating states,0
+Senegal,SEN,A:2,Missile technology control regime,0
+Senegal,SEN,A:3,Australia group,0
+Senegal,SEN,A:4,Nuclear suppliers group,0
+Senegal,SEN,A:5,Close allies and partners,0
+Senegal,SEN,A:6,Additional partners subject to targeted controls,0
+Senegal,SEN,B,Countries eligible for License Exception GBS,1
+Senegal,SEN,D:1,National Security,0
+Senegal,SEN,D:2,Nuclear,0
+Senegal,SEN,D:3,Chemical & Biological,0
+Senegal,SEN,D:4,Missile Technology,0
+Senegal,SEN,D:5,U.S. Arms Embargoed Countries,0
+Senegal,SEN,E:1,Terrorist supporting countries,0
+Senegal,SEN,E:2,Unilateral embargo,0
+Serbia,SRB,A:1,Wassenaar participating states,0
+Serbia,SRB,A:2,Missile technology control regime,0
+Serbia,SRB,A:3,Australia group,0
+Serbia,SRB,A:4,Nuclear suppliers group,1
+Serbia,SRB,A:5,Close allies and partners,0
+Serbia,SRB,A:6,Additional partners subject to targeted controls,0
+Serbia,SRB,B,Countries eligible for License Exception GBS,1
+Serbia,SRB,D:1,National Security,0
+Serbia,SRB,D:2,Nuclear,0
+Serbia,SRB,D:3,Chemical & Biological,0
+Serbia,SRB,D:4,Missile Technology,0
+Serbia,SRB,D:5,U.S. Arms Embargoed Countries,0
+Serbia,SRB,E:1,Terrorist supporting countries,0
+Serbia,SRB,E:2,Unilateral embargo,0
+Seycheles,SYC,A:1,Wassenaar participating states,0
+Seycheles,SYC,A:2,Missile technology control regime,0
+Seycheles,SYC,A:3,Australia group,0
+Seycheles,SYC,A:4,Nuclear suppliers group,0
+Seycheles,SYC,A:5,Close allies and partners,0
+Seycheles,SYC,A:6,Additional partners subject to targeted controls,0
+Seycheles,SYC,B,Countries eligible for License Exception GBS,1
+Seycheles,SYC,D:1,National Security,0
+Seycheles,SYC,D:2,Nuclear,0
+Seycheles,SYC,D:3,Chemical & Biological,0
+Seycheles,SYC,D:4,Missile Technology,0
+Seycheles,SYC,D:5,U.S. Arms Embargoed Countries,0
+Seycheles,SYC,E:1,Terrorist supporting countries,0
+Seycheles,SYC,E:2,Unilateral embargo,0
+Sierra Leone,SLE,A:1,Wassenaar participating states,0
+Sierra Leone,SLE,A:2,Missile technology control regime,0
+Sierra Leone,SLE,A:3,Australia group,0
+Sierra Leone,SLE,A:4,Nuclear suppliers group,0
+Sierra Leone,SLE,A:5,Close allies and partners,0
+Sierra Leone,SLE,A:6,Additional partners subject to targeted controls,0
+Sierra Leone,SLE,B,Countries eligible for License Exception GBS,1
+Sierra Leone,SLE,D:1,National Security,0
+Sierra Leone,SLE,D:2,Nuclear,0
+Sierra Leone,SLE,D:3,Chemical & Biological,0
+Sierra Leone,SLE,D:4,Missile Technology,0
+Sierra Leone,SLE,D:5,U.S. Arms Embargoed Countries,0
+Sierra Leone,SLE,E:1,Terrorist supporting countries,0
+Sierra Leone,SLE,E:2,Unilateral embargo,0
+Singapore,SGP,A:1,Wassenaar participating states,0
+Singapore,SGP,A:2,Missile technology control regime,0
+Singapore,SGP,A:3,Australia group,0
+Singapore,SGP,A:4,Nuclear suppliers group,0
+Singapore,SGP,A:5,Close allies and partners,0
+Singapore,SGP,A:6,Additional partners subject to targeted controls,1
+Singapore,SGP,B,Countries eligible for License Exception GBS,1
+Singapore,SGP,D:1,National Security,0
+Singapore,SGP,D:2,Nuclear,0
+Singapore,SGP,D:3,Chemical & Biological,0
+Singapore,SGP,D:4,Missile Technology,0
+Singapore,SGP,D:5,U.S. Arms Embargoed Countries,0
+Singapore,SGP,E:1,Terrorist supporting countries,0
+Singapore,SGP,E:2,Unilateral embargo,0
+Sint Maarten (the Dutch two-fifths of the island of Saint Martin),SXM,A:1,Wassenaar participating states,0
+Sint Maarten (the Dutch two-fifths of the island of Saint Martin),SXM,A:2,Missile technology control regime,0
+Sint Maarten (the Dutch two-fifths of the island of Saint Martin),SXM,A:3,Australia group,0
+Sint Maarten (the Dutch two-fifths of the island of Saint Martin),SXM,A:4,Nuclear suppliers group,0
+Sint Maarten (the Dutch two-fifths of the island of Saint Martin),SXM,A:5,Close allies and partners,0
+Sint Maarten (the Dutch two-fifths of the island of Saint Martin),SXM,A:6,Additional partners subject to targeted controls,0
+Sint Maarten (the Dutch two-fifths of the island of Saint Martin),SXM,B,Countries eligible for License Exception GBS,1
+Sint Maarten (the Dutch two-fifths of the island of Saint Martin),SXM,D:1,National Security,0
+Sint Maarten (the Dutch two-fifths of the island of Saint Martin),SXM,D:2,Nuclear,0
+Sint Maarten (the Dutch two-fifths of the island of Saint Martin),SXM,D:3,Chemical & Biological,0
+Sint Maarten (the Dutch two-fifths of the island of Saint Martin),SXM,D:4,Missile Technology,0
+Sint Maarten (the Dutch two-fifths of the island of Saint Martin),SXM,D:5,U.S. Arms Embargoed Countries,0
+Sint Maarten (the Dutch two-fifths of the island of Saint Martin),SXM,E:1,Terrorist supporting countries,0
+Sint Maarten (the Dutch two-fifths of the island of Saint Martin),SXM,E:2,Unilateral embargo,0
+Slovakia,SVK,A:1,Wassenaar participating states,1
+Slovakia,SVK,A:2,Missile technology control regime,0
+Slovakia,SVK,A:3,Australia group,1
+Slovakia,SVK,A:4,Nuclear suppliers group,1
+Slovakia,SVK,A:5,Close allies and partners,1
+Slovakia,SVK,A:6,Additional partners subject to targeted controls,0
+Slovakia,SVK,B,Countries eligible for License Exception GBS,1
+Slovakia,SVK,D:1,National Security,0
+Slovakia,SVK,D:2,Nuclear,0
+Slovakia,SVK,D:3,Chemical & Biological,0
+Slovakia,SVK,D:4,Missile Technology,0
+Slovakia,SVK,D:5,U.S. Arms Embargoed Countries,0
+Slovakia,SVK,E:1,Terrorist supporting countries,0
+Slovakia,SVK,E:2,Unilateral embargo,0
+Slovenia,SVN,A:1,Wassenaar participating states,1
+Slovenia,SVN,A:2,Missile technology control regime,0
+Slovenia,SVN,A:3,Australia group,1
+Slovenia,SVN,A:4,Nuclear suppliers group,1
+Slovenia,SVN,A:5,Close allies and partners,1
+Slovenia,SVN,A:6,Additional partners subject to targeted controls,0
+Slovenia,SVN,B,Countries eligible for License Exception GBS,1
+Slovenia,SVN,D:1,National Security,0
+Slovenia,SVN,D:2,Nuclear,0
+Slovenia,SVN,D:3,Chemical & Biological,0
+Slovenia,SVN,D:4,Missile Technology,0
+Slovenia,SVN,D:5,U.S. Arms Embargoed Countries,0
+Slovenia,SVN,E:1,Terrorist supporting countries,0
+Slovenia,SVN,E:2,Unilateral embargo,0
+Solomon Islands,SLB,A:1,Wassenaar participating states,0
+Solomon Islands,SLB,A:2,Missile technology control regime,0
+Solomon Islands,SLB,A:3,Australia group,0
+Solomon Islands,SLB,A:4,Nuclear suppliers group,0
+Solomon Islands,SLB,A:5,Close allies and partners,0
+Solomon Islands,SLB,A:6,Additional partners subject to targeted controls,0
+Solomon Islands,SLB,B,Countries eligible for License Exception GBS,1
+Solomon Islands,SLB,D:1,National Security,0
+Solomon Islands,SLB,D:2,Nuclear,0
+Solomon Islands,SLB,D:3,Chemical & Biological,0
+Solomon Islands,SLB,D:4,Missile Technology,0
+Solomon Islands,SLB,D:5,U.S. Arms Embargoed Countries,0
+Solomon Islands,SLB,E:1,Terrorist supporting countries,0
+Solomon Islands,SLB,E:2,Unilateral embargo,0
+Somalia,SOM,A:1,Wassenaar participating states,0
+Somalia,SOM,A:2,Missile technology control regime,0
+Somalia,SOM,A:3,Australia group,0
+Somalia,SOM,A:4,Nuclear suppliers group,0
+Somalia,SOM,A:5,Close allies and partners,0
+Somalia,SOM,A:6,Additional partners subject to targeted controls,0
+Somalia,SOM,B,Countries eligible for License Exception GBS,1
+Somalia,SOM,D:1,National Security,0
+Somalia,SOM,D:2,Nuclear,0
+Somalia,SOM,D:3,Chemical & Biological,0
+Somalia,SOM,D:4,Missile Technology,0
+Somalia,SOM,D:5,U.S. Arms Embargoed Countries,1
+Somalia,SOM,E:1,Terrorist supporting countries,0
+Somalia,SOM,E:2,Unilateral embargo,0
+South Africa,ZAF,A:1,Wassenaar participating states,1
+South Africa,ZAF,A:2,Missile technology control regime,1
+South Africa,ZAF,A:3,Australia group,0
+South Africa,ZAF,A:4,Nuclear suppliers group,1
+South Africa,ZAF,A:5,Close allies and partners,0
+South Africa,ZAF,A:6,Additional partners subject to targeted controls,1
+South Africa,ZAF,B,Countries eligible for License Exception GBS,1
+South Africa,ZAF,D:1,National Security,0
+South Africa,ZAF,D:2,Nuclear,0
+South Africa,ZAF,D:3,Chemical & Biological,0
+South Africa,ZAF,D:4,Missile Technology,0
+South Africa,ZAF,D:5,U.S. Arms Embargoed Countries,0
+South Africa,ZAF,E:1,Terrorist supporting countries,0
+South Africa,ZAF,E:2,Unilateral embargo,0
+"South Sudan, Republic of",SSD,A:1,Wassenaar participating states,0
+"South Sudan, Republic of",SSD,A:2,Missile technology control regime,0
+"South Sudan, Republic of",SSD,A:3,Australia group,0
+"South Sudan, Republic of",SSD,A:4,Nuclear suppliers group,0
+"South Sudan, Republic of",SSD,A:5,Close allies and partners,0
+"South Sudan, Republic of",SSD,A:6,Additional partners subject to targeted controls,0
+"South Sudan, Republic of",SSD,B,Countries eligible for License Exception GBS,1
+"South Sudan, Republic of",SSD,D:1,National Security,0
+"South Sudan, Republic of",SSD,D:2,Nuclear,0
+"South Sudan, Republic of",SSD,D:3,Chemical & Biological,0
+"South Sudan, Republic of",SSD,D:4,Missile Technology,0
+"South Sudan, Republic of",SSD,D:5,U.S. Arms Embargoed Countries,1
+"South Sudan, Republic of",SSD,E:1,Terrorist supporting countries,0
+"South Sudan, Republic of",SSD,E:2,Unilateral embargo,0
+Spain,ESP,A:1,Wassenaar participating states,1
+Spain,ESP,A:2,Missile technology control regime,1
+Spain,ESP,A:3,Australia group,1
+Spain,ESP,A:4,Nuclear suppliers group,1
+Spain,ESP,A:5,Close allies and partners,1
+Spain,ESP,A:6,Additional partners subject to targeted controls,0
+Spain,ESP,B,Countries eligible for License Exception GBS,1
+Spain,ESP,D:1,National Security,0
+Spain,ESP,D:2,Nuclear,0
+Spain,ESP,D:3,Chemical & Biological,0
+Spain,ESP,D:4,Missile Technology,0
+Spain,ESP,D:5,U.S. Arms Embargoed Countries,0
+Spain,ESP,E:1,Terrorist supporting countries,0
+Spain,ESP,E:2,Unilateral embargo,0
+Sri Lanka,LKA,A:1,Wassenaar participating states,0
+Sri Lanka,LKA,A:2,Missile technology control regime,0
+Sri Lanka,LKA,A:3,Australia group,0
+Sri Lanka,LKA,A:4,Nuclear suppliers group,0
+Sri Lanka,LKA,A:5,Close allies and partners,0
+Sri Lanka,LKA,A:6,Additional partners subject to targeted controls,0
+Sri Lanka,LKA,B,Countries eligible for License Exception GBS,1
+Sri Lanka,LKA,D:1,National Security,0
+Sri Lanka,LKA,D:2,Nuclear,0
+Sri Lanka,LKA,D:3,Chemical & Biological,0
+Sri Lanka,LKA,D:4,Missile Technology,0
+Sri Lanka,LKA,D:5,U.S. Arms Embargoed Countries,0
+Sri Lanka,LKA,E:1,Terrorist supporting countries,0
+Sri Lanka,LKA,E:2,Unilateral embargo,0
+Sudan,SDN,A:1,Wassenaar participating states,0
+Sudan,SDN,A:2,Missile technology control regime,0
+Sudan,SDN,A:3,Australia group,0
+Sudan,SDN,A:4,Nuclear suppliers group,0
+Sudan,SDN,A:5,Close allies and partners,0
+Sudan,SDN,A:6,Additional partners subject to targeted controls,0
+Sudan,SDN,B,Countries eligible for License Exception GBS,1
+Sudan,SDN,D:1,National Security,0
+Sudan,SDN,D:2,Nuclear,0
+Sudan,SDN,D:3,Chemical & Biological,0
+Sudan,SDN,D:4,Missile Technology,0
+Sudan,SDN,D:5,U.S. Arms Embargoed Countries,1
+Sudan,SDN,E:1,Terrorist supporting countries,0
+Sudan,SDN,E:2,Unilateral embargo,0
+Suriname,SUR,A:1,Wassenaar participating states,0
+Suriname,SUR,A:2,Missile technology control regime,0
+Suriname,SUR,A:3,Australia group,0
+Suriname,SUR,A:4,Nuclear suppliers group,0
+Suriname,SUR,A:5,Close allies and partners,0
+Suriname,SUR,A:6,Additional partners subject to targeted controls,0
+Suriname,SUR,B,Countries eligible for License Exception GBS,1
+Suriname,SUR,D:1,National Security,0
+Suriname,SUR,D:2,Nuclear,0
+Suriname,SUR,D:3,Chemical & Biological,0
+Suriname,SUR,D:4,Missile Technology,0
+Suriname,SUR,D:5,U.S. Arms Embargoed Countries,0
+Suriname,SUR,E:1,Terrorist supporting countries,0
+Suriname,SUR,E:2,Unilateral embargo,0
+Sweden,SWE,A:1,Wassenaar participating states,1
+Sweden,SWE,A:2,Missile technology control regime,1
+Sweden,SWE,A:3,Australia group,1
+Sweden,SWE,A:4,Nuclear suppliers group,1
+Sweden,SWE,A:5,Close allies and partners,1
+Sweden,SWE,A:6,Additional partners subject to targeted controls,0
+Sweden,SWE,B,Countries eligible for License Exception GBS,1
+Sweden,SWE,D:1,National Security,0
+Sweden,SWE,D:2,Nuclear,0
+Sweden,SWE,D:3,Chemical & Biological,0
+Sweden,SWE,D:4,Missile Technology,0
+Sweden,SWE,D:5,U.S. Arms Embargoed Countries,0
+Sweden,SWE,E:1,Terrorist supporting countries,0
+Sweden,SWE,E:2,Unilateral embargo,0
+Switzerland,CHE,A:1,Wassenaar participating states,1
+Switzerland,CHE,A:2,Missile technology control regime,1
+Switzerland,CHE,A:3,Australia group,1
+Switzerland,CHE,A:4,Nuclear suppliers group,1
+Switzerland,CHE,A:5,Close allies and partners,1
+Switzerland,CHE,A:6,Additional partners subject to targeted controls,0
+Switzerland,CHE,B,Countries eligible for License Exception GBS,1
+Switzerland,CHE,D:1,National Security,0
+Switzerland,CHE,D:2,Nuclear,0
+Switzerland,CHE,D:3,Chemical & Biological,0
+Switzerland,CHE,D:4,Missile Technology,0
+Switzerland,CHE,D:5,U.S. Arms Embargoed Countries,0
+Switzerland,CHE,E:1,Terrorist supporting countries,0
+Switzerland,CHE,E:2,Unilateral embargo,0
+Syria,SYR,A:1,Wassenaar participating states,0
+Syria,SYR,A:2,Missile technology control regime,0
+Syria,SYR,A:3,Australia group,0
+Syria,SYR,A:4,Nuclear suppliers group,0
+Syria,SYR,A:5,Close allies and partners,0
+Syria,SYR,A:6,Additional partners subject to targeted controls,0
+Syria,SYR,B,Countries eligible for License Exception GBS,0
+Syria,SYR,D:1,National Security,0
+Syria,SYR,D:2,Nuclear,0
+Syria,SYR,D:3,Chemical & Biological,1
+Syria,SYR,D:4,Missile Technology,1
+Syria,SYR,D:5,U.S. Arms Embargoed Countries,1
+Syria,SYR,E:1,Terrorist supporting countries,1
+Syria,SYR,E:2,Unilateral embargo,0
+Taiwan,TWN,A:1,Wassenaar participating states,0
+Taiwan,TWN,A:2,Missile technology control regime,0
+Taiwan,TWN,A:3,Australia group,0
+Taiwan,TWN,A:4,Nuclear suppliers group,0
+Taiwan,TWN,A:5,Close allies and partners,0
+Taiwan,TWN,A:6,Additional partners subject to targeted controls,1
+Taiwan,TWN,B,Countries eligible for License Exception GBS,1
+Taiwan,TWN,D:1,National Security,0
+Taiwan,TWN,D:2,Nuclear,0
+Taiwan,TWN,D:3,Chemical & Biological,1
+Taiwan,TWN,D:4,Missile Technology,0
+Taiwan,TWN,D:5,U.S. Arms Embargoed Countries,0
+Taiwan,TWN,E:1,Terrorist supporting countries,0
+Taiwan,TWN,E:2,Unilateral embargo,0
+Tajikistan,TJK,A:1,Wassenaar participating states,0
+Tajikistan,TJK,A:2,Missile technology control regime,0
+Tajikistan,TJK,A:3,Australia group,0
+Tajikistan,TJK,A:4,Nuclear suppliers group,0
+Tajikistan,TJK,A:5,Close allies and partners,0
+Tajikistan,TJK,A:6,Additional partners subject to targeted controls,0
+Tajikistan,TJK,B,Countries eligible for License Exception GBS,0
+Tajikistan,TJK,D:1,National Security,1
+Tajikistan,TJK,D:2,Nuclear,0
+Tajikistan,TJK,D:3,Chemical & Biological,1
+Tajikistan,TJK,D:4,Missile Technology,0
+Tajikistan,TJK,D:5,U.S. Arms Embargoed Countries,0
+Tajikistan,TJK,E:1,Terrorist supporting countries,0
+Tajikistan,TJK,E:2,Unilateral embargo,0
+Tanzania,TZA,A:1,Wassenaar participating states,0
+Tanzania,TZA,A:2,Missile technology control regime,0
+Tanzania,TZA,A:3,Australia group,0
+Tanzania,TZA,A:4,Nuclear suppliers group,0
+Tanzania,TZA,A:5,Close allies and partners,0
+Tanzania,TZA,A:6,Additional partners subject to targeted controls,0
+Tanzania,TZA,B,Countries eligible for License Exception GBS,1
+Tanzania,TZA,D:1,National Security,0
+Tanzania,TZA,D:2,Nuclear,0
+Tanzania,TZA,D:3,Chemical & Biological,0
+Tanzania,TZA,D:4,Missile Technology,0
+Tanzania,TZA,D:5,U.S. Arms Embargoed Countries,0
+Tanzania,TZA,E:1,Terrorist supporting countries,0
+Tanzania,TZA,E:2,Unilateral embargo,0
+Thailand,THA,A:1,Wassenaar participating states,0
+Thailand,THA,A:2,Missile technology control regime,0
+Thailand,THA,A:3,Australia group,0
+Thailand,THA,A:4,Nuclear suppliers group,0
+Thailand,THA,A:5,Close allies and partners,0
+Thailand,THA,A:6,Additional partners subject to targeted controls,0
+Thailand,THA,B,Countries eligible for License Exception GBS,1
+Thailand,THA,D:1,National Security,0
+Thailand,THA,D:2,Nuclear,0
+Thailand,THA,D:3,Chemical & Biological,0
+Thailand,THA,D:4,Missile Technology,0
+Thailand,THA,D:5,U.S. Arms Embargoed Countries,0
+Thailand,THA,E:1,Terrorist supporting countries,0
+Thailand,THA,E:2,Unilateral embargo,0
+Timor-Leste,TLS,A:1,Wassenaar participating states,0
+Timor-Leste,TLS,A:2,Missile technology control regime,0
+Timor-Leste,TLS,A:3,Australia group,0
+Timor-Leste,TLS,A:4,Nuclear suppliers group,0
+Timor-Leste,TLS,A:5,Close allies and partners,0
+Timor-Leste,TLS,A:6,Additional partners subject to targeted controls,0
+Timor-Leste,TLS,B,Countries eligible for License Exception GBS,1
+Timor-Leste,TLS,D:1,National Security,0
+Timor-Leste,TLS,D:2,Nuclear,0
+Timor-Leste,TLS,D:3,Chemical & Biological,0
+Timor-Leste,TLS,D:4,Missile Technology,0
+Timor-Leste,TLS,D:5,U.S. Arms Embargoed Countries,0
+Timor-Leste,TLS,E:1,Terrorist supporting countries,0
+Timor-Leste,TLS,E:2,Unilateral embargo,0
+Togo,TGO,A:1,Wassenaar participating states,0
+Togo,TGO,A:2,Missile technology control regime,0
+Togo,TGO,A:3,Australia group,0
+Togo,TGO,A:4,Nuclear suppliers group,0
+Togo,TGO,A:5,Close allies and partners,0
+Togo,TGO,A:6,Additional partners subject to targeted controls,0
+Togo,TGO,B,Countries eligible for License Exception GBS,1
+Togo,TGO,D:1,National Security,0
+Togo,TGO,D:2,Nuclear,0
+Togo,TGO,D:3,Chemical & Biological,0
+Togo,TGO,D:4,Missile Technology,0
+Togo,TGO,D:5,U.S. Arms Embargoed Countries,0
+Togo,TGO,E:1,Terrorist supporting countries,0
+Togo,TGO,E:2,Unilateral embargo,0
+Tonga,TON,A:1,Wassenaar participating states,0
+Tonga,TON,A:2,Missile technology control regime,0
+Tonga,TON,A:3,Australia group,0
+Tonga,TON,A:4,Nuclear suppliers group,0
+Tonga,TON,A:5,Close allies and partners,0
+Tonga,TON,A:6,Additional partners subject to targeted controls,0
+Tonga,TON,B,Countries eligible for License Exception GBS,1
+Tonga,TON,D:1,National Security,0
+Tonga,TON,D:2,Nuclear,0
+Tonga,TON,D:3,Chemical & Biological,0
+Tonga,TON,D:4,Missile Technology,0
+Tonga,TON,D:5,U.S. Arms Embargoed Countries,0
+Tonga,TON,E:1,Terrorist supporting countries,0
+Tonga,TON,E:2,Unilateral embargo,0
+Trinidad and Tobago,TTO,A:1,Wassenaar participating states,0
+Trinidad and Tobago,TTO,A:2,Missile technology control regime,0
+Trinidad and Tobago,TTO,A:3,Australia group,0
+Trinidad and Tobago,TTO,A:4,Nuclear suppliers group,0
+Trinidad and Tobago,TTO,A:5,Close allies and partners,0
+Trinidad and Tobago,TTO,A:6,Additional partners subject to targeted controls,0
+Trinidad and Tobago,TTO,B,Countries eligible for License Exception GBS,1
+Trinidad and Tobago,TTO,D:1,National Security,0
+Trinidad and Tobago,TTO,D:2,Nuclear,0
+Trinidad and Tobago,TTO,D:3,Chemical & Biological,0
+Trinidad and Tobago,TTO,D:4,Missile Technology,0
+Trinidad and Tobago,TTO,D:5,U.S. Arms Embargoed Countries,0
+Trinidad and Tobago,TTO,E:1,Terrorist supporting countries,0
+Trinidad and Tobago,TTO,E:2,Unilateral embargo,0
+Tunisia,TUN,A:1,Wassenaar participating states,0
+Tunisia,TUN,A:2,Missile technology control regime,0
+Tunisia,TUN,A:3,Australia group,0
+Tunisia,TUN,A:4,Nuclear suppliers group,0
+Tunisia,TUN,A:5,Close allies and partners,0
+Tunisia,TUN,A:6,Additional partners subject to targeted controls,0
+Tunisia,TUN,B,Countries eligible for License Exception GBS,1
+Tunisia,TUN,D:1,National Security,0
+Tunisia,TUN,D:2,Nuclear,0
+Tunisia,TUN,D:3,Chemical & Biological,0
+Tunisia,TUN,D:4,Missile Technology,0
+Tunisia,TUN,D:5,U.S. Arms Embargoed Countries,0
+Tunisia,TUN,E:1,Terrorist supporting countries,0
+Tunisia,TUN,E:2,Unilateral embargo,0
+Türkiye,TUR,A:1,Wassenaar participating states,1
+Türkiye,TUR,A:2,Missile technology control regime,1
+Türkiye,TUR,A:3,Australia group,1
+Türkiye,TUR,A:4,Nuclear suppliers group,1
+Türkiye,TUR,A:5,Close allies and partners,1
+Türkiye,TUR,A:6,Additional partners subject to targeted controls,0
+Türkiye,TUR,B,Countries eligible for License Exception GBS,1
+Türkiye,TUR,D:1,National Security,0
+Türkiye,TUR,D:2,Nuclear,0
+Türkiye,TUR,D:3,Chemical & Biological,0
+Türkiye,TUR,D:4,Missile Technology,0
+Türkiye,TUR,D:5,U.S. Arms Embargoed Countries,0
+Türkiye,TUR,E:1,Terrorist supporting countries,0
+Türkiye,TUR,E:2,Unilateral embargo,0
+Turkmenistan,TKM,A:1,Wassenaar participating states,0
+Turkmenistan,TKM,A:2,Missile technology control regime,0
+Turkmenistan,TKM,A:3,Australia group,0
+Turkmenistan,TKM,A:4,Nuclear suppliers group,0
+Turkmenistan,TKM,A:5,Close allies and partners,0
+Turkmenistan,TKM,A:6,Additional partners subject to targeted controls,0
+Turkmenistan,TKM,B,Countries eligible for License Exception GBS,0
+Turkmenistan,TKM,D:1,National Security,1
+Turkmenistan,TKM,D:2,Nuclear,0
+Turkmenistan,TKM,D:3,Chemical & Biological,1
+Turkmenistan,TKM,D:4,Missile Technology,0
+Turkmenistan,TKM,D:5,U.S. Arms Embargoed Countries,0
+Turkmenistan,TKM,E:1,Terrorist supporting countries,0
+Turkmenistan,TKM,E:2,Unilateral embargo,0
+Tuvalu,TUV,A:1,Wassenaar participating states,0
+Tuvalu,TUV,A:2,Missile technology control regime,0
+Tuvalu,TUV,A:3,Australia group,0
+Tuvalu,TUV,A:4,Nuclear suppliers group,0
+Tuvalu,TUV,A:5,Close allies and partners,0
+Tuvalu,TUV,A:6,Additional partners subject to targeted controls,0
+Tuvalu,TUV,B,Countries eligible for License Exception GBS,1
+Tuvalu,TUV,D:1,National Security,0
+Tuvalu,TUV,D:2,Nuclear,0
+Tuvalu,TUV,D:3,Chemical & Biological,0
+Tuvalu,TUV,D:4,Missile Technology,0
+Tuvalu,TUV,D:5,U.S. Arms Embargoed Countries,0
+Tuvalu,TUV,E:1,Terrorist supporting countries,0
+Tuvalu,TUV,E:2,Unilateral embargo,0
+Uganda,UGA,A:1,Wassenaar participating states,0
+Uganda,UGA,A:2,Missile technology control regime,0
+Uganda,UGA,A:3,Australia group,0
+Uganda,UGA,A:4,Nuclear suppliers group,0
+Uganda,UGA,A:5,Close allies and partners,0
+Uganda,UGA,A:6,Additional partners subject to targeted controls,0
+Uganda,UGA,B,Countries eligible for License Exception GBS,1
+Uganda,UGA,D:1,National Security,0
+Uganda,UGA,D:2,Nuclear,0
+Uganda,UGA,D:3,Chemical & Biological,0
+Uganda,UGA,D:4,Missile Technology,0
+Uganda,UGA,D:5,U.S. Arms Embargoed Countries,0
+Uganda,UGA,E:1,Terrorist supporting countries,0
+Uganda,UGA,E:2,Unilateral embargo,0
+Ukraine,UKR,A:1,Wassenaar participating states,0
+Ukraine,UKR,A:2,Missile technology control regime,1
+Ukraine,UKR,A:3,Australia group,1
+Ukraine,UKR,A:4,Nuclear suppliers group,1
+Ukraine,UKR,A:5,Close allies and partners,0
+Ukraine,UKR,A:6,Additional partners subject to targeted controls,0
+Ukraine,UKR,B,Countries eligible for License Exception GBS,1
+Ukraine,UKR,D:1,National Security,0
+Ukraine,UKR,D:2,Nuclear,0
+Ukraine,UKR,D:3,Chemical & Biological,0
+Ukraine,UKR,D:4,Missile Technology,0
+Ukraine,UKR,D:5,U.S. Arms Embargoed Countries,0
+Ukraine,UKR,E:1,Terrorist supporting countries,0
+Ukraine,UKR,E:2,Unilateral embargo,0
+United Arab Emirates,ARE,A:1,Wassenaar participating states,0
+United Arab Emirates,ARE,A:2,Missile technology control regime,0
+United Arab Emirates,ARE,A:3,Australia group,0
+United Arab Emirates,ARE,A:4,Nuclear suppliers group,0
+United Arab Emirates,ARE,A:5,Close allies and partners,1
+United Arab Emirates,ARE,A:6,Additional partners subject to targeted controls,0
+United Arab Emirates,ARE,B,Countries eligible for License Exception GBS,1
+United Arab Emirates,ARE,D:1,National Security,0
+United Arab Emirates,ARE,D:2,Nuclear,0
+United Arab Emirates,ARE,D:3,Chemical & Biological,0
+United Arab Emirates,ARE,D:4,Missile Technology,0
+United Arab Emirates,ARE,D:5,U.S. Arms Embargoed Countries,0
+United Arab Emirates,ARE,E:1,Terrorist supporting countries,0
+United Arab Emirates,ARE,E:2,Unilateral embargo,0
+United Kingdom,GBR,A:1,Wassenaar participating states,1
+United Kingdom,GBR,A:2,Missile technology control regime,1
+United Kingdom,GBR,A:3,Australia group,1
+United Kingdom,GBR,A:4,Nuclear suppliers group,1
+United Kingdom,GBR,A:5,Close allies and partners,1
+United Kingdom,GBR,A:6,Additional partners subject to targeted controls,0
+United Kingdom,GBR,B,Countries eligible for License Exception GBS,1
+United Kingdom,GBR,D:1,National Security,0
+United Kingdom,GBR,D:2,Nuclear,0
+United Kingdom,GBR,D:3,Chemical & Biological,0
+United Kingdom,GBR,D:4,Missile Technology,0
+United Kingdom,GBR,D:5,U.S. Arms Embargoed Countries,0
+United Kingdom,GBR,E:1,Terrorist supporting countries,0
+United Kingdom,GBR,E:2,Unilateral embargo,0
+Uruguay,URY,A:1,Wassenaar participating states,0
+Uruguay,URY,A:2,Missile technology control regime,0
+Uruguay,URY,A:3,Australia group,0
+Uruguay,URY,A:4,Nuclear suppliers group,0
+Uruguay,URY,A:5,Close allies and partners,0
+Uruguay,URY,A:6,Additional partners subject to targeted controls,0
+Uruguay,URY,B,Countries eligible for License Exception GBS,1
+Uruguay,URY,D:1,National Security,0
+Uruguay,URY,D:2,Nuclear,0
+Uruguay,URY,D:3,Chemical & Biological,0
+Uruguay,URY,D:4,Missile Technology,0
+Uruguay,URY,D:5,U.S. Arms Embargoed Countries,0
+Uruguay,URY,E:1,Terrorist supporting countries,0
+Uruguay,URY,E:2,Unilateral embargo,0
+Uzbekistan,UZB,A:1,Wassenaar participating states,0
+Uzbekistan,UZB,A:2,Missile technology control regime,0
+Uzbekistan,UZB,A:3,Australia group,0
+Uzbekistan,UZB,A:4,Nuclear suppliers group,0
+Uzbekistan,UZB,A:5,Close allies and partners,0
+Uzbekistan,UZB,A:6,Additional partners subject to targeted controls,0
+Uzbekistan,UZB,B,Countries eligible for License Exception GBS,0
+Uzbekistan,UZB,D:1,National Security,1
+Uzbekistan,UZB,D:2,Nuclear,0
+Uzbekistan,UZB,D:3,Chemical & Biological,1
+Uzbekistan,UZB,D:4,Missile Technology,0
+Uzbekistan,UZB,D:5,U.S. Arms Embargoed Countries,0
+Uzbekistan,UZB,E:1,Terrorist supporting countries,0
+Uzbekistan,UZB,E:2,Unilateral embargo,0
+Vanuatu,VUT,A:1,Wassenaar participating states,0
+Vanuatu,VUT,A:2,Missile technology control regime,0
+Vanuatu,VUT,A:3,Australia group,0
+Vanuatu,VUT,A:4,Nuclear suppliers group,0
+Vanuatu,VUT,A:5,Close allies and partners,0
+Vanuatu,VUT,A:6,Additional partners subject to targeted controls,0
+Vanuatu,VUT,B,Countries eligible for License Exception GBS,1
+Vanuatu,VUT,D:1,National Security,0
+Vanuatu,VUT,D:2,Nuclear,0
+Vanuatu,VUT,D:3,Chemical & Biological,0
+Vanuatu,VUT,D:4,Missile Technology,0
+Vanuatu,VUT,D:5,U.S. Arms Embargoed Countries,0
+Vanuatu,VUT,E:1,Terrorist supporting countries,0
+Vanuatu,VUT,E:2,Unilateral embargo,0
+Vatican City,VAT,A:1,Wassenaar participating states,0
+Vatican City,VAT,A:2,Missile technology control regime,0
+Vatican City,VAT,A:3,Australia group,0
+Vatican City,VAT,A:4,Nuclear suppliers group,0
+Vatican City,VAT,A:5,Close allies and partners,0
+Vatican City,VAT,A:6,Additional partners subject to targeted controls,0
+Vatican City,VAT,B,Countries eligible for License Exception GBS,1
+Vatican City,VAT,D:1,National Security,0
+Vatican City,VAT,D:2,Nuclear,0
+Vatican City,VAT,D:3,Chemical & Biological,0
+Vatican City,VAT,D:4,Missile Technology,0
+Vatican City,VAT,D:5,U.S. Arms Embargoed Countries,0
+Vatican City,VAT,E:1,Terrorist supporting countries,0
+Vatican City,VAT,E:2,Unilateral embargo,0
+Venezuela,VEN,A:1,Wassenaar participating states,0
+Venezuela,VEN,A:2,Missile technology control regime,0
+Venezuela,VEN,A:3,Australia group,0
+Venezuela,VEN,A:4,Nuclear suppliers group,0
+Venezuela,VEN,A:5,Close allies and partners,0
+Venezuela,VEN,A:6,Additional partners subject to targeted controls,0
+Venezuela,VEN,B,Countries eligible for License Exception GBS,0
+Venezuela,VEN,D:1,National Security,1
+Venezuela,VEN,D:2,Nuclear,1
+Venezuela,VEN,D:3,Chemical & Biological,1
+Venezuela,VEN,D:4,Missile Technology,1
+Venezuela,VEN,D:5,U.S. Arms Embargoed Countries,1
+Venezuela,VEN,E:1,Terrorist supporting countries,0
+Venezuela,VEN,E:2,Unilateral embargo,0
+Vietnam,VNM,A:1,Wassenaar participating states,0
+Vietnam,VNM,A:2,Missile technology control regime,0
+Vietnam,VNM,A:3,Australia group,0
+Vietnam,VNM,A:4,Nuclear suppliers group,0
+Vietnam,VNM,A:5,Close allies and partners,0
+Vietnam,VNM,A:6,Additional partners subject to targeted controls,0
+Vietnam,VNM,B,Countries eligible for License Exception GBS,0
+Vietnam,VNM,D:1,National Security,1
+Vietnam,VNM,D:2,Nuclear,0
+Vietnam,VNM,D:3,Chemical & Biological,1
+Vietnam,VNM,D:4,Missile Technology,0
+Vietnam,VNM,D:5,U.S. Arms Embargoed Countries,0
+Vietnam,VNM,E:1,Terrorist supporting countries,0
+Vietnam,VNM,E:2,Unilateral embargo,0
+Western Sahara,ESH,A:1,Wassenaar participating states,0
+Western Sahara,ESH,A:2,Missile technology control regime,0
+Western Sahara,ESH,A:3,Australia group,0
+Western Sahara,ESH,A:4,Nuclear suppliers group,0
+Western Sahara,ESH,A:5,Close allies and partners,0
+Western Sahara,ESH,A:6,Additional partners subject to targeted controls,0
+Western Sahara,ESH,B,Countries eligible for License Exception GBS,1
+Western Sahara,ESH,D:1,National Security,0
+Western Sahara,ESH,D:2,Nuclear,0
+Western Sahara,ESH,D:3,Chemical & Biological,0
+Western Sahara,ESH,D:4,Missile Technology,0
+Western Sahara,ESH,D:5,U.S. Arms Embargoed Countries,0
+Western Sahara,ESH,E:1,Terrorist supporting countries,0
+Western Sahara,ESH,E:2,Unilateral embargo,0
+Yemen,YEM,A:1,Wassenaar participating states,0
+Yemen,YEM,A:2,Missile technology control regime,0
+Yemen,YEM,A:3,Australia group,0
+Yemen,YEM,A:4,Nuclear suppliers group,0
+Yemen,YEM,A:5,Close allies and partners,0
+Yemen,YEM,A:6,Additional partners subject to targeted controls,0
+Yemen,YEM,B,Countries eligible for License Exception GBS,0
+Yemen,YEM,D:1,National Security,1
+Yemen,YEM,D:2,Nuclear,0
+Yemen,YEM,D:3,Chemical & Biological,1
+Yemen,YEM,D:4,Missile Technology,1
+Yemen,YEM,D:5,U.S. Arms Embargoed Countries,0
+Yemen,YEM,E:1,Terrorist supporting countries,0
+Yemen,YEM,E:2,Unilateral embargo,0
+Zambia,ZMB,A:1,Wassenaar participating states,0
+Zambia,ZMB,A:2,Missile technology control regime,0
+Zambia,ZMB,A:3,Australia group,0
+Zambia,ZMB,A:4,Nuclear suppliers group,0
+Zambia,ZMB,A:5,Close allies and partners,0
+Zambia,ZMB,A:6,Additional partners subject to targeted controls,0
+Zambia,ZMB,B,Countries eligible for License Exception GBS,1
+Zambia,ZMB,D:1,National Security,0
+Zambia,ZMB,D:2,Nuclear,0
+Zambia,ZMB,D:3,Chemical & Biological,0
+Zambia,ZMB,D:4,Missile Technology,0
+Zambia,ZMB,D:5,U.S. Arms Embargoed Countries,0
+Zambia,ZMB,E:1,Terrorist supporting countries,0
+Zambia,ZMB,E:2,Unilateral embargo,0
+Zimbabwe,ZWE,A:1,Wassenaar participating states,0
+Zimbabwe,ZWE,A:2,Missile technology control regime,0
+Zimbabwe,ZWE,A:3,Australia group,0
+Zimbabwe,ZWE,A:4,Nuclear suppliers group,0
+Zimbabwe,ZWE,A:5,Close allies and partners,0
+Zimbabwe,ZWE,A:6,Additional partners subject to targeted controls,0
+Zimbabwe,ZWE,B,Countries eligible for License Exception GBS,1
+Zimbabwe,ZWE,D:1,National Security,0
+Zimbabwe,ZWE,D:2,Nuclear,0
+Zimbabwe,ZWE,D:3,Chemical & Biological,0
+Zimbabwe,ZWE,D:4,Missile Technology,0
+Zimbabwe,ZWE,D:5,U.S. Arms Embargoed Countries,1
+Zimbabwe,ZWE,E:1,Terrorist supporting countries,0
+Zimbabwe,ZWE,E:2,Unilateral embargo,0

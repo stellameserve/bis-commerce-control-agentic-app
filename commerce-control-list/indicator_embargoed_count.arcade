@@ -1,0 +1,36 @@
+// ══════════════════════════════════════════════════════════════
+//  BIS Commerce Control List — embargo indicator formatting
+//
+//  Profile : Dashboard indicator formatting
+//            (Indicator ▸ Indicator options ▸ Advanced formatting)
+//  Returns : Dictionary of indicator display keys
+//  Arcade  : 1.40  (ArcGIS Online, JS SDK 5.1)
+//
+//  Core bundle only here — no FeatureSet, no Filter, no Portal.
+//  The count is already computed by the element's data source;
+//  this expression only dresses it. Pair with the data source in
+//  data_embargoed_count.arcade, statistic Count.
+// ══════════════════════════════════════════════════════════════
+
+var SEV_HIGH = '#ee5568';
+var DIM      = '#7c8fa3';
+
+var n = DefaultValue($datapoint.value, 0);
+
+// total_destinations rides along only when the indicator reads the
+// data expression without aggregating it.
+var denom = IIf(HasKey($datapoint, 'total_destinations'),
+                $datapoint.total_destinations, -1);
+
+var bottom = IIf(denom > 0,
+                 'of ' + Text(denom, '#,###') + ' destinations · 15 CFR 746',
+                 '15 CFR part 746');
+
+return {
+  topText:         'EMBARGOED DESTINATIONS',
+  topTextColor:    DIM,
+  middleText:      Text(n, '#,###'),
+  middleTextColor: IIf(n > 0, SEV_HIGH, DIM),
+  bottomText:      bottom,
+  bottomTextColor: DIM
+};

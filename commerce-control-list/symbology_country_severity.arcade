@@ -1,0 +1,29 @@
+// ══════════════════════════════════════════════════════════════
+//  BIS Commerce Control List — country symbology
+//
+//  Profile : Visualization  (Styles ▸ + Expression)
+//  Style   : Types (unique symbols) — one class per returned value
+//  Returns : Text, one of four category labels
+//  Arcade  : 1.40  (ArcGIS Online, JS SDK 5.1)
+//
+//  Labels and thresholds are the console pop-up's severity badge
+//  verbatim. Change them in both places or the fill and the badge
+//  will disagree on screen.
+//
+//  Only layer fields are read — no FeatureSetByName — so this is
+//  safe in the visualization profile, which evaluates once per
+//  feature per draw.
+// ══════════════════════════════════════════════════════════════
+
+var pct = DefaultValue($feature.pct_eccns_any_licence, 0);
+
+if (DefaultValue($feature.embargoed, 0) == 1) {
+  return 'EMBARGO';      // #ee5568  crimson      4 destinations
+}
+if (pct >= 60) {
+  return 'HIGH';         // #f5b942  amber      150
+}
+if (pct >= 25) {
+  return 'MODERATE';     // #3a9bd9  azure       43
+}
+return 'LOW';            // #9aa5ad  pale stone   3

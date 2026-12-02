@@ -1,0 +1,44 @@
+// ══════════════════════════════════════════════════════════════
+//  BIS Commerce Control List — country symbology  [POLICY TIER]
+//
+//  Profile : Visualization  (Styles ▸ + Expression)
+//  Style   : Types (unique symbols)
+//  Returns : Text, one of four tier labels
+//  Arcade  : 1.40  (ArcGIS Online, JS SDK 5.1)
+//
+//  Use this instead of the percentage classification when the map
+//  has to be readable. pct_eccns_any_licence puts 149 of the 200
+//  destinations in a single 10-point band, so a choropleth on it
+//  is one colour with a few outliers. Country-group membership is
+//  what actually separates destinations, and it is the distinction
+//  the EAR itself draws.
+//
+//  Classes are mutually exclusive as published: no destination is
+//  in both a D group and A:1 or A:5.
+// ══════════════════════════════════════════════════════════════
+
+// Split rather than substring-match so 'B' cannot match inside
+// another code.
+var groups = Split(DefaultValue($feature.country_groups, ''), '|');
+
+function inAny(codes) {
+  for (var i in codes) {
+    if (Includes(groups, codes[i])) { return true; }
+  }
+  return false;
+}
+
+// Reads the same field as the pop-ups, so the fill and the badge
+// can never disagree.
+if (DefaultValue($feature.embargoed, 0) == 1) {
+  return 'Embargoed destination';                 // #ee5568    4
+}
+if (inAny(['D:1', 'D:2', 'D:3', 'D:4', 'D:5'])) {
+  return 'Country of concern';                    // #f5b942   43
+}
+if (inAny(['A:1', 'A:5'])) {
+  return 'Close partner';                         // #3a9bd9   40
+}
+return 'Standard destination';                    // #9aa5ad  113
+5fae7e
+90.16

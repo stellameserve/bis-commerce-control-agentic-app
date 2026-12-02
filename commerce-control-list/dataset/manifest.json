@@ -1,0 +1,62 @@
+{
+  "generated_utc": "2026-09-28",
+  "ecfr_title_15_issue_date": "2026-09-24",
+  "sources": {
+    "commerce_control_list": {
+      "citation": "15 CFR part 774, Supplement No. 1",
+      "url": "https://www.ecfr.gov/current/title-15/subtitle-B/chapter-VII/subchapter-C/part-774/appendix-Supplement%20No.%201%20to%20Part%20774",
+      "bis_interactive": "https://www.bis.gov/regulations/ear/interactive-commerce-control-list"
+    },
+    "commerce_country_chart": {
+      "citation": "15 CFR part 738, Supplement No. 1",
+      "url": "https://www.bis.gov/regulations/ear/738",
+      "local_export": "09_28_2026_country_chart_export.csv"
+    },
+    "country_groups": {
+      "citation": "15 CFR part 740, Supplement No. 1",
+      "url": "https://www.ecfr.gov/current/title-15/part-740"
+    },
+    "license_exceptions": {
+      "citation": "15 CFR part 740",
+      "url": "https://www.ecfr.gov/current/title-15/part-740"
+    },
+    "country_geometry": {
+      "service": "Esri Living Atlas WOR_Boundaries_2024",
+      "country_layer": "https://services.arcgis.com/P3ePLMYs2RVChkJx/arcgis/rest/services/WOR_Boundaries_2024/FeatureServer/1",
+      "admin_layer": "https://services.arcgis.com/P3ePLMYs2RVChkJx/arcgis/rest/services/WOR_Boundaries_2024/FeatureServer/2",
+      "join_field": "ISO_3DIGIT",
+      "max_allowable_offset_degrees": 0.01,
+      "min_part_degrees": 0.02
+    }
+  },
+  "join_key": "control_code, e.g. NS2 = 'NS Column 2' in an ECCN entry = the 'NS 2' column of the Commerce Country Chart",
+  "row_counts": {
+    "acronyms.csv": 87,
+    "destinations.csv": 200,
+    "country_chart_cells.csv": 3200,
+    "country_groups.csv": 2800,
+    "eccns.csv": 638,
+    "eccn_controls.csv": 1584,
+    "eccn_license_exceptions.csv": 1186,
+    "eccn_country_determinations.csv": 127600,
+    "eccn_country_license_requirements.csv": 132455
+  },
+  "coverage": {
+    "eccn_entries": 638,
+    "destinations": 200,
+    "entries_with_a_country_chart_column": 563,
+    "entries_with_controls_but_no_chart_column": 32,
+    "entries_with_no_controls": 43,
+    "destinations_without_geometry": [
+      "ESH"
+    ]
+  },
+  "caveats": [
+    "Every ECCN appears against every destination in eccn_country_determinations.csv, including entries that list no controls. Read the determination column before reading anything into a row.",
+    "Country-chart footnote numbers are carried through, but the footnote text lives in Supplement No. 1 to Part 738 and is not machine-readable from the eCFR API.",
+    "License Exceptions, de minimis, end-use and end-user controls (parts 744, 746, 764) are not applied. license_required means the Country Chart requires a license before exceptions are considered.",
+    "Taiwan, Macau and Kosovo are drawn from WOR_Admin. The China and Serbia polygons are not erased, so those areas are covered twice; see geometry_note.",
+    "Western Sahara has no polygon in this service and is emitted with null geometry rather than dropped.",
+    "XKX (Kosovo) is a user-assigned code, not ISO 3166-1."
+  ]
+}
