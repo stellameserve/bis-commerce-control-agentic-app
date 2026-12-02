@@ -1,0 +1,88 @@
+kind,code,name,ear_reference,property
+country_chart_column,CB1,Chemical and biological weapons column 1,"15 CFR part 738, Supplement No. 1",cb_1
+country_chart_column,CB2,Chemical and biological weapons column 2,"15 CFR part 738, Supplement No. 1",cb_2
+country_chart_column,CB3,Chemical and biological weapons column 3,"15 CFR part 738, Supplement No. 1",cb_3
+country_chart_column,NP1,Nuclear nonproliferation column 1,"15 CFR part 738, Supplement No. 1",np_1
+country_chart_column,NP2,Nuclear nonproliferation column 2,"15 CFR part 738, Supplement No. 1",np_2
+country_chart_column,NS1,National security column 1,"15 CFR part 738, Supplement No. 1",ns_1
+country_chart_column,NS2,National security column 2,"15 CFR part 738, Supplement No. 1",ns_2
+country_chart_column,MT1,Missile technology column 1,"15 CFR part 738, Supplement No. 1",mt_1
+country_chart_column,RS1,Regional stability column 1,"15 CFR part 738, Supplement No. 1",rs_1
+country_chart_column,RS2,Regional stability column 2,"15 CFR part 738, Supplement No. 1",rs_2
+country_chart_column,FC1,Firearms convention column 1,"15 CFR part 738, Supplement No. 1",fc_1
+country_chart_column,CC1,Crime control column 1,"15 CFR part 738, Supplement No. 1",cc_1
+country_chart_column,CC2,Crime control column 2,"15 CFR part 738, Supplement No. 1",cc_2
+country_chart_column,CC3,Crime control column 3,"15 CFR part 738, Supplement No. 1",cc_3
+country_chart_column,AT1,Anti-terrorism column 1,"15 CFR part 738, Supplement No. 1",at_1
+country_chart_column,AT2,Anti-terrorism column 2,"15 CFR part 738, Supplement No. 1",at_2
+reason_for_control,AT,Anti-terrorism,"15 CFR 742.8, 742.9, 742.19",
+reason_for_control,CB,Chemical and biological weapons,15 CFR 742.2,
+reason_for_control,CC,Crime control,15 CFR 742.7,
+reason_for_control,CW,Chemical Weapons Convention,15 CFR 742.18,
+reason_for_control,EI,Encryption items,15 CFR 742.15,
+reason_for_control,FC,Firearms convention,15 CFR 742.17,
+reason_for_control,MT,Missile technology,15 CFR 742.5,
+reason_for_control,NP,Nuclear nonproliferation,15 CFR 742.3,
+reason_for_control,NS,National security,15 CFR 742.4,
+reason_for_control,RS,Regional stability,15 CFR 742.6,
+reason_for_control,SI,Significant items,15 CFR 742.14,
+reason_for_control,SL,Surreptitious listening,15 CFR 742.13,
+reason_for_control,SS,Short supply,15 CFR part 754,
+reason_for_control,UN,United Nations embargo,15 CFR 746.1(b),
+license_exception,ACA,Notified Advanced Computing and Advanced Computing Authorized,15 CFR 740.8,
+license_exception,ACE,Authorized Cybersecurity Exports,15 CFR 740.22,
+license_exception,ACM,Advanced Compute Manufacturing,15 CFR 740.28,
+license_exception,AGR,Agricultural commodities,15 CFR 740.18,
+license_exception,AIA,Artificial Intelligence Authorization,15 CFR 740.27,
+license_exception,APP,Computers,15 CFR 740.7,
+license_exception,APR,Additional permissive reexports,15 CFR 740.16,
+license_exception,AVS,"Aircraft, vessels and spacecraft",15 CFR 740.15,
+license_exception,BAG,Baggage,15 CFR 740.14,
+license_exception,CCD,Consumer Communications Devices,15 CFR 740.19,
+license_exception,ENC,"Encryption commodities, software, and technology",15 CFR 740.17,
+license_exception,GBS,Shipments to Country Group B countries,15 CFR 740.4,
+license_exception,GFT,Gift parcels and humanitarian donations,15 CFR 740.12,
+license_exception,GOV,"Governments, international organizations, international inspections under the Chemical Weapons Convention, and the International Space Station",15 CFR 740.11,
+license_exception,HBM,High Bandwidth Memory,15 CFR 740.25,
+license_exception,IEC,Implemented Export Control,15 CFR 740.24,
+license_exception,LPP,Low Processing Performance,15 CFR 740.29,
+license_exception,LVS,Shipments of limited value,15 CFR 740.3,
+license_exception,MED,Medical Devices,15 CFR 740.23,
+license_exception,NAC,Notified Advanced Computing and Advanced Computing Authorized,15 CFR 740.8,
+license_exception,RFF,Restricted Fabrication “Facility”,15 CFR 740.26,
+license_exception,RPL,Servicing and replacement of parts and equipment,15 CFR 740.10,
+license_exception,SCP,Support for the Cuban People,15 CFR 740.21,
+license_exception,SPP,Syria Peace and Prosperity,15 CFR 740.5,
+license_exception,STA,Strategic Trade Authorization,15 CFR 740.20,
+license_exception,TMP,"Temporary imports, exports, reexports, and transfers (in-country)",15 CFR 740.9,
+license_exception,TSR,Technology and software under restriction,15 CFR 740.6,
+license_exception,TSU,Technology and software—unrestricted,15 CFR 740.13,
+country_group,A:1,Wassenaar participating states,"15 CFR part 740, Supplement No. 1",cg_a_1
+country_group,A:2,Missile technology control regime,"15 CFR part 740, Supplement No. 1",cg_a_2
+country_group,A:3,Australia group,"15 CFR part 740, Supplement No. 1",cg_a_3
+country_group,A:4,Nuclear suppliers group,"15 CFR part 740, Supplement No. 1",cg_a_4
+country_group,A:5,Close allies and partners,"15 CFR part 740, Supplement No. 1",cg_a_5
+country_group,A:6,Additional partners subject to targeted controls,"15 CFR part 740, Supplement No. 1",cg_a_6
+country_group,B,Countries eligible for License Exception GBS,"15 CFR part 740, Supplement No. 1",cg_b
+country_group,D:1,National Security,"15 CFR part 740, Supplement No. 1",cg_d_1
+country_group,D:2,Nuclear,"15 CFR part 740, Supplement No. 1",cg_d_2
+country_group,D:3,Chemical & Biological,"15 CFR part 740, Supplement No. 1",cg_d_3
+country_group,D:4,Missile Technology,"15 CFR part 740, Supplement No. 1",cg_d_4
+country_group,D:5,U.S. Arms Embargoed Countries,"15 CFR part 740, Supplement No. 1",cg_d_5
+country_group,E:1,Terrorist supporting countries,"15 CFR part 740, Supplement No. 1",cg_e_1
+country_group,E:2,Unilateral embargo,"15 CFR part 740, Supplement No. 1",cg_e_2
+ccl_category,0,"Nuclear Materials, Facilities, and Equipment, Firearms, Ammunition [and Miscellaneous Items]","15 CFR part 774, Supplement No. 1",
+ccl_category,1,"Special Materials and Related Equipment, Chemicals, “Microorganisms,” and “Toxins”","15 CFR part 774, Supplement No. 1",
+ccl_category,2,Materials Processing,"15 CFR part 774, Supplement No. 1",
+ccl_category,3,Electronics,"15 CFR part 774, Supplement No. 1",
+ccl_category,4,Computers,"15 CFR part 774, Supplement No. 1",
+ccl_category,5,Telecommunications and “Information Security”,"15 CFR part 774, Supplement No. 1",
+ccl_category,6,Sensors and Lasers,"15 CFR part 774, Supplement No. 1",
+ccl_category,7,Navigation and Avionics,"15 CFR part 774, Supplement No. 1",
+ccl_category,8,Marine,"15 CFR part 774, Supplement No. 1",
+ccl_category,9,Aerospace and Propulsion,"15 CFR part 774, Supplement No. 1",
+ccl_product_group,A,"“End Items”, “Equipment”, “Accessories”, “Attachments”, “Parts”, “Components” and “Systems”","15 CFR part 774, Supplement No. 1",
+ccl_product_group,B,"“Test”, “Inspection” and “Production Equipment”","15 CFR part 774, Supplement No. 1",
+ccl_product_group,C,“Materials”,"15 CFR part 774, Supplement No. 1",
+ccl_product_group,D,“Software”,"15 CFR part 774, Supplement No. 1",
+ccl_product_group,E,“Technology”,"15 CFR part 774, Supplement No. 1",

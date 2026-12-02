@@ -1,0 +1,1585 @@
+eccn,control_seq,reason_code,reason_name,control_text,country_chart_text,control_code,chart_reason_code,chart_column,uses_country_chart,applies_to_entire_entry
+0A501,1,NS,National security,NS applies to entire entry except 0A501.y,NS Column 1.,NS1,NS,1,True,True
+0A501,2,RS,Regional stability,RS applies to entire entry except 0A501.y,RS Column 1.,RS1,RS,1,True,True
+0A501,3,FC,Firearms convention,FC applies to entire entry except 0A501.y,FC Column 1.,FC1,FC,1,True,True
+0A501,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1 of the EAR for UN controls.,,,,False,True
+0A501,5,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+0A502,1,NS,National security,NS applies to shotguns with a barrel length less than 18 inches (45.72 cm),NS Column 1.,NS1,NS,1,True,False
+0A502,2,RS,Regional stability,RS applies to shotguns with a barrel length less than 18 inches (45.72 cm),RS Column 1.,RS1,RS,1,True,False
+0A502,3,FC,Firearms convention,FC applies to entire entry,FC Column 1.,FC1,FC,1,True,True
+0A502,4,CC,Crime control,"CC applies to shotguns with a barrel length less than 24 in. (60.96 cm) and paragraphs .c, .d, and .e controlled by this entry regardless of end user",CC Column 1.,CC1,CC,1,True,False
+0A502,5,CC,Crime control,"CC applies to shotguns with a barrel length greater than or equal to 24 in. (60.96 cm), regardless of end user",CC Column 2.,CC2,CC,2,True,False
+0A502,6,CC,Crime control,CC applies to shotguns with a barrel length greater than or equal to 24 in. (60.96 cm) if for sale or resale to police or law enforcement,CC Column 3.,CC3,CC,3,True,False
+0A502,7,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) of the EAR for UN controls.,,,,False,True
+0A502,8,AT,Anti-terrorism,AT applies to shotguns with a barrel length less than 18 inches (45.72 cm),AT Column 1.,AT1,AT,1,True,False
+0A503,1,CC,Crime control,CC applies to entire entry,"A license is required for ALL destinations, except Canada, regardless of end use. Accordingly, a column specific to this control does not appear on the Commerce Country Chart. (See part 742 of the EAR for additional information)",,,,False,True
+0A503,2,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) of the EAR for UN controls,,,,False,True
+0A504,1,RS,Regional stability,RS applies to paragraph .i,RS Column 1.,RS1,RS,1,True,False
+0A504,2,FC,Firearms convention,"FC applies to paragraphs .a, .b, .c, .d, .e, .g, and .i of this entry",FC Column 1.,FC1,FC,1,True,False
+0A504,3,CC,Crime control,CC applies to entire entry,CC Column 1.,CC1,CC,1,True,True
+0A504,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) of the EAR for UN controls.,,,,False,True
+0A505,1,NS,National security,NS applies to 0A505.a and .x,NS Column 1.,NS1,NS,1,True,False
+0A505,2,RS,Regional stability,RS applies to 0A505.a and .x,RS Column 1.,RS1,RS,1,True,False
+0A505,3,FC,Firearms convention,FC applies to entire entry except 0A505.d,FC Column 1.,FC1,FC,1,True,True
+0A505,4,CC,Crime control,CC applies to 0A505.b,CC Column 1.,CC1,CC,1,True,False
+0A505,5,UN,United Nations embargo,UN applies to entire entry,See § 746.1 of the EAR for UN controls.,,,,False,True
+0A505,6,AT,Anti-terrorism,"AT applies to 0A505.a, .d, and .x",AT Column 1.,AT1,AT,1,True,False
+0A505,7,AT,Anti-terrorism,AT applies to 0A505.c,A license is required for items controlled by paragraph .c of this entry to North Korea for anti-terrorism reasons. The Commerce Country Chart is not designed to determine AT licensing requirements for this entry. See § 742.19 of the EAR for additional information.,,,,False,False
+0A506,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+0A506,2,RS,Regional stability,RS applies to entire entry,RS Column 1.,RS1,RS,1,True,True
+0A506,3,FC,Firearms convention,FC applies to entire entry,FC Column 1.,FC1,FC,1,True,True
+0A506,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1 of the EAR for UN controls.,,,,False,True
+0A506,5,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+0A507,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+0A507,2,RS,Regional stability,RS applies to entire entry,RS Column 1.,RS1,RS,1,True,True
+0A507,3,FC,Firearms convention,FC applies to entire entry,FC Column 1.,FC1,FC,1,True,True
+0A507,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1 of the EAR for UN controls.,,,,False,True
+0A507,5,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+0A508,1,NS,National security,NS applies to semi-automatic shotguns with a barrel length less than 18 inches (45.72 cm),NS Column 1.,NS1,NS,1,True,False
+0A508,2,RS,Regional stability,RS applies to semi-automatic shotguns with a barrel length less than 18 inches (45.72 cm),RS Column 1.,RS1,RS,1,True,False
+0A508,3,FC,Firearms convention,FC applies to entire entry,FC Column 1.,FC1,FC,1,True,True
+0A508,4,CC,Crime control,CC applies to shotguns with a barrel length less than 24 in. (60.96 cm) and shotgun “components” controlled by this entry regardless of end user,CC Column 1.,CC1,CC,1,True,False
+0A508,5,CC,Crime control,"CC applies to shotguns with a barrel length greater than or equal to 24 in. (60.96 cm), regardless of end user",CC Column 2.,CC2,CC,2,True,False
+0A508,6,CC,Crime control,CC applies to shotguns with a barrel length greater than or equal to 24 in. (60.96 cm) if for sale or resale to police or law enforcement,CC Column 3.,CC3,CC,3,True,False
+0A508,7,UN,United Nations embargo,UN applies to entire entry,See § 746.1 of the EAR for UN controls.,,,,False,True
+0A508,8,AT,Anti-terrorism,AT applies to semi-automatic shotguns with a barrel length less than 18 inches (45.72 cm),AT Column 1.,AT1,AT,1,True,False
+0A509,1,NS,National security,"NS applies to entire entry except 0A509.a for items for ECCN 0A502 or ECCN 0A508, and 0A509.d",NS Column 1.,NS1,NS,1,True,True
+0A509,2,RS,Regional stability,"RS applies to entire entry except 0A509.a for items for ECCN 0A502 or ECCN 0A508, and 0A509.d",RS Column 1.,RS1,RS,1,True,True
+0A509,3,FC,Firearms convention,FC applies to entire entry,FC Column 1.,FC1,FC,1,True,True
+0A509,4,CC,Crime control,"CC applies to 0A509.a for items for ECCN 0A502 or ECCN 0A508, and 0A509.d",CC Column 1.,CC1,CC,1,True,False
+0A509,5,UN,United Nations embargo,UN applies to entire entry,See § 746.1 of the EAR for UN controls.,,,,False,True
+0A509,6,AT,Anti-terrorism,"AT applies to entire entry except 0A509.a for items for ECCN 0A502 or ECCN 0A508, and 0A509.d",AT Column 1.,AT1,AT,1,True,True
+0A521,1,,,"0A521 commodities are subject to RS1 controls with no license exception eligibility other than License Exception GOV for U.S. Government personnel and agencies under § 740.11(b)(2)(ii) of the EAR, or an item-specific license exception identified in Supplement No. 5 to part 774 particular to an item covered under ECCN 0A521. The list of commodities determined to be classified under ECCN 0A521 controls is published in Supplement No. 5 to part 774. The license requirements and licensing policy relating to ECCN 0A521 are set forth in § 742.6(a)(8) of the EAR.",RS Column 1,RS1,RS,1,True,False
+0A602,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+0A602,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+0A602,3,UN,United Nations embargo,UN applies to entire entry,See § 746.1 of the EAR for UN controls,,,,False,True
+0A602,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+0A604,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+0A604,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+0A604,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+0A604,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls,,,,False,True
+0A606,1,NS,National security,"NS applies to entire entry, except 0A606.b and .y",NS Column 1,NS1,NS,1,True,True
+0A606,2,NS,National security,NS applies to 0A606.b,NS Column 2,NS2,NS,2,True,False
+0A606,3,RS,Regional stability,"RS applies to entire entry, except 0A606.b and .y",RS Column 1,RS1,RS,1,True,True
+0A606,4,RS,Regional stability,RS applies to 0A606.b,RS Column 2,RS2,RS,2,True,False
+0A606,5,RS,Regional stability,RS applies to 0A606.y,"China, Russia, or Venezuela (see § 742.6(a)(7))",,,,False,False
+0A606,6,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+0A606,7,UN,United Nations embargo,"UN applies to entire entry, except 0A606.y",See § 746.1(b) for UN controls,,,,False,True
+0A614,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+0A614,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+0A614,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+0A614,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls,,,,False,True
+0A617,1,NS,National security,"NS applies to entire entry, except 0A617.y",NS Column 1,NS1,NS,1,True,True
+0A617,2,RS,Regional stability,"RS applies to entire entry, except 0A617.y",RS Column 1,RS1,RS,1,True,True
+0A617,3,RS,Regional stability,RS applies to 0A617.y,"China, Russia, or Venezuela (see § 742.6(a)(7))",,,,False,False
+0A617,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+0A617,5,UN,United Nations embargo,"UN applies to entire entry, except 0A617.y.",See § 764.1(b) for UN controls,,,,False,True
+0A919,1,RS,Regional stability,RS applies to entire entry,"RS Column 1, See § 742.6(a)(3) for license requirements.",RS1,RS,1,True,True
+0A919,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+0A977,1,CC,Crime control,CC applies to entire entry,CC Column 1.,CC1,CC,1,True,True
+0A978,1,CC,Crime control,CC applies to entire entry,CC Column 1,CC1,CC,1,True,True
+0A979,1,CC,Crime control,CC applies to entire entry,CC Column 1,CC1,CC,1,True,True
+0A980,1,SS,Short supply,SS applies to entire entry. For licensing requirements (and possible License Exceptions) proceed directly to part 754 of the EAR. The Commerce Country Chart is not designed to determine licensing requirements for items controlled for SS reasons,,,,,False,True
+0A981,1,CC,Crime control,"CC applies to entire entry. A license is required for ALL destinations regardless of end-use. Accordingly, a column specific to this control does not appear on the Commerce Country Chart. (See § 742.7 of the EAR for additional information.)",,,,,False,True
+0A982,1,CC,Crime control,"CC applies to entire entry. A license is required for ALL destinations, except Canada, regardless of end-use. Accordingly, a column specific to this control does not appear on the Commerce Country Chart. (See part 742 of the EAR for additional information.)",,,,,False,True
+0A983,1,CC,Crime control,"CC applies to entire entry. A license is required for ALL destinations, regardless of end-use. Accordingly, a column specific to this control does not appear on the Commerce Country Chart. (See part 742 of the EAR for additional information.)",,,,,False,True
+0A998,1,,,Russian industry sector sanction applies to entire entry,See § 746.8 for specific license requirements and license review policy.,,,,False,True
+0A999,1,AT,Anti-terrorism,AT applies to entire entry. A license is required for items controlled by this entry to North Korea for anti-terrorism reasons. The Commerce Country Chart is not designed to determine AT licensing requirements for this entry. See § 742.19 of the EAR for additional information.,,,,,False,True
+0B501,1,NS,National security,NS applies to entire entry except equipment for ECCN 0A501.y,NS Column 1,NS1,NS,1,True,True
+0B501,2,RS,Regional stability,RS applies to entire entry except equipment for ECCN 0A501.y,RS Column 1,RS1,RS,1,True,True
+0B501,3,UN,United Nations embargo,UN applies to entire entry,See § 746.1 of the EAR for UN controls,,,,False,True
+0B501,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+0B505,1,NS,National security,NS applies to paragraphs .a and .x,NS Column 1,NS1,NS,1,True,False
+0B505,2,RS,Regional stability,RS applies to paragraphs .a and .x,RS Column 1,RS1,RS,1,True,False
+0B505,3,UN,United Nations embargo,UN applies to entire entry,See § 746.1 of the EAR for UN controls,,,,False,True
+0B505,4,AT,Anti-terrorism,"AT applies to paragraphs .a, .d, and .x",AT Column 1,AT1,AT,1,True,False
+0B505,5,AT,Anti-terrorism,AT applies to paragraph .c,A license is required for export or reexport of these items to North Korea for anti-terrorism reasons,,,,False,False
+0B521,1,,,"0B521 commodities are subject to RS1 controls with no license exception eligibility other than License Exception GOV for U.S. Government personnel and agencies under § 740.11(b)(2)(ii) of the EAR, or an item-specific license exception identified in Supplement No. 5 to part 774 particular to an item covered under ECCN 0B521. The list of commodities determined to be classified under ECCN 0B521 controls is published in Supplement No. 5 to part 774. The license requirements and licensing policy relating to ECCN 0B521 are set forth in § 742.6(a)(8) of the EAR.",RS Column 1,RS1,RS,1,True,False
+0B602,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+0B602,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+0B602,3,UN,United Nations embargo,UN applies to entire entry,See § 746.1 of the EAR for UN controls,,,,False,True
+0B602,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+0B604,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+0B604,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+0B604,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+0B604,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls,,,,False,True
+0B606,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+0B606,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+0B606,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+0B606,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls,,,,False,True
+0B614,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+0B614,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+0B614,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+0B614,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls,,,,False,True
+0B617,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+0B617,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+0B617,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+0B617,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls,,,,False,True
+0B999,1,AT,Anti-terrorism,AT applies to entire entry.,A license is required for items controlled by this entry to North Korea for anti-terrorism reasons. The Commerce Country Chart is not designed to determine AT license requirements for this entry. See § 742.19 of the EAR for additional information.,,,,False,True
+0B999,2,RS,Regional stability,RS applies to entire entry.,A license is required for items controlled by this entry for export or reexport to Iraq or transfer within Iraq for regional stability reasons. The Commerce Country Chart is not designed to determine RS license requirements for this entry. See §§ 742.6 and 746.3 of the EAR for additional information.,,,,False,True
+0C521,1,,,"0C521 materials are subject to RS1 controls with no license exception eligibility other than License Exception GOV for U.S. Government personnel and agencies under § 740.11(b)(2)(ii) of the EAR, or an item-specific license exception identified in Supplement No. 5 to part 774 particular to an item covered under ECCN 0C521. The list of materials determined to be classified under ECCN 0C521 controls is published in Supplement No. 5 to part 774. The license requirements and licensing policy relating to ECCN 0C521 are set forth in § 742.6(a)(8) of the EAR.",RS Column 1,RS1,RS,1,True,False
+0C606,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+0C606,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+0C606,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+0C606,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls,,,,False,True
+0C617,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+0C617,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+0C617,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+0C617,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls,,,,False,True
+0D001,1,,,“Software” for items described in 0A002 is “subject to the ITAR” (see 22 CFR parts 120 through 130).,,,,,False,False
+0D501,1,NS,National security,NS applies to entire entry except “software” for commodities in ECCN 0A501.y or equipment in ECCN 0B501 for commodities in ECCN 0A501.y,NS Column 1.,NS1,NS,1,True,True
+0D501,2,RS,Regional stability,RS applies to entire entry except “software” for commodities in ECCN 0A501.y or equipment in ECCN 0B501 for commodities in ECCN 0A501.y,RS Column 1.,RS1,RS,1,True,True
+0D501,3,UN,United Nations embargo,UN applies to entire entry,See § 746.1 of the EAR for UN controls.,,,,False,True
+0D501,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+0D505,1,NS,National security,NS applies to “software” for commodities in ECCN 0A505.a and .x and equipment in ECCN 0B505.a .and .x,NS Column 1.,NS1,NS,1,True,False
+0D505,2,RS,Regional stability,RS applies to “software” for commodities in ECCN 0A505.a and .x and equipment in ECCN 0B505.a and .x,RS Column 1.,RS1,RS,1,True,False
+0D505,3,UN,United Nations embargo,UN applies to entire entry,See § 746.1 of the EAR for UN controls.,,,,False,True
+0D505,4,AT,Anti-terrorism,"AT applies to “software” for commodities in ECCN 0A505.a, .d, or .x and equipment in ECCN 0B505.a, .d, or .x",AT Column 1.,AT1,AT,1,True,False
+0D521,1,,,"0D521 software is subject to RS1 controls with no license exception eligibility other than License Exception GOV for U.S. Government personnel and agencies under § 740.11(b)(2)(ii) of the EAR, or an item-specific license exception identified in Supplement No. 5 to part 774 particular to an item covered under ECCN 0D521. The list of software determined to be classified under ECCN 0D521 controls is published in Supplement No. 5 to part 774. The license requirements and licensing policy relating to ECCN 0D521 are set forth in § 742.6(a)(8) of the EAR.",RS Column 1,RS1,RS,1,True,False
+0D602,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+0D602,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+0D602,3,UN,United Nations embargo,UN applies to entire entry,See § 746.1 of the EAR for UN controls,,,,False,True
+0D602,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+0D604,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+0D604,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+0D604,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+0D604,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls,,,,False,True
+0D606,1,NS,National security,"NS applies to entire entry, except 0D606.y",NS Column 1.,NS1,NS,1,True,True
+0D606,2,RS,Regional stability,"RS applies to entire entry, except 0D606.y",RS Column 1.,RS1,RS,1,True,True
+0D606,3,RS,Regional stability,RS applies to 0D606.y,"China, Russia, or Venezuela (see § 742.6(a)(7)).",,,,False,False
+0D606,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+0D606,5,UN,United Nations embargo,"UN applies to entire entry, except 0D606.y",See § 746.1(b) for UN controls.,,,,False,True
+0D614,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+0D614,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+0D614,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+0D614,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls,,,,False,True
+0D617,1,NS,National security,"NS applies to entire entry, except 0D617.y",NS Column 1.,NS1,NS,1,True,True
+0D617,2,RS,Regional stability,"RS applies to entire entry, except 0D617.y",RS Column 1.,RS1,RS,1,True,True
+0D617,3,RS,Regional stability,RS applies to 0D617.y,"China, Russia, or Venezuela (see § 742.6(a)(7)).",,,,False,False
+0D617,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+0D617,5,UN,United Nations embargo,"UN applies to entire entry, except 0D617.y",See § 746.1(b) for UN controls.,,,,False,True
+0D977,1,CC,Crime control,CC applies to entire entry,CC Column 1.,CC1,CC,1,True,True
+0D999,1,AT,Anti-terrorism,AT applies to entire entry,A license is required for items controlled by this entry to North Korea for anti-terrorism reasons. The Commerce Country Chart is not designed to determine AT license requirements for this entry. See § 742.19 of the EAR for additional information.,,,,False,True
+0D999,2,RS,Regional stability,RS applies to entire entry.,A license is required for items controlled by this entry for export or reexport to Iraq or transfer within Iraq for regional stability reasons. The Commerce Country Chart is not designed to determine RS license requirements for this entry. See §§ 742.6 and 746.3 of the EAR for additional information.,,,,False,True
+0E001,1,,,"“Technology” for items described in 0A002 and 0D001 (applies to “software” in 0D001 for items described in 0A002 only) is subject to the export licensing authority of the U.S. Department of State, Directorate of Defense Trade Controls (see 22 CFR part 121).",,,,,False,False
+0E501,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+0E501,2,RS,Regional stability,RS applies to entire entry,RS Column 1.,RS1,RS,1,True,True
+0E501,3,UN,United Nations embargo,UN applies to entire entry,See § 746.1 of the EAR for UN controls.,,,,False,True
+0E501,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+0E502,1,CC,Crime control,CC applies to entire entry,CC Column 1.,CC1,CC,1,True,True
+0E502,2,UN,United Nations embargo,UN applies to entire entry,See § 746.1 of the EAR for UN controls.,,,,False,True
+0E504,1,RS,Regional stability,RS applies to entire entry,RS Column 1.,RS1,RS,1,True,True
+0E504,2,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) of the EAR for UN controls.,,,,False,True
+0E504,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+0E505,1,NS,National security,"NS applies to “technology” for “development,” “production,” operation, installation, maintenance, repair, overhaul, or refurbishing commodities in 0A505.a and .x; for “equipment” for those commodities in 0B505; and for “software” for that “equipment” and those commodities in 0D505",NS Column 1.,NS1,NS,1,True,False
+0E505,2,RS,Regional stability,"RS applies to “technology” for “development,” “production,” operation, installation, maintenance, repair, overhaul, or refurbishing commodities in 0A505.a and .x; for “equipment” for those commodities in 0B505 and for “software” for those commodities and that equipment in 0D505",RS Column 1.,RS1,RS,1,True,False
+0E505,3,UN,United Nations embargo,UN applies to entire entry,See § 746.1 of the EAR for UN controls.,,,,False,True
+0E505,4,CC,Crime control,CC applies to “technology” for the “development” or “production” of commodities in 0A505.b,CC Column 1.,CC1,CC,1,True,False
+0E505,5,AT,Anti-terrorism,"AT applies to “technology” for “development,” “production,” operation, installation, maintenance, repair, overhaul, or refurbishing commodities in 0A505.a, .d, and .x",AT Column 1.,AT1,AT,1,True,False
+0E521,1,,,"0E521 technology is subject to RS1 controls with no license exception eligibility other than License Exception GOV for U.S. Government personnel and agencies under § 740.11(b)(2)(ii) of the EAR, or an item-specific license exception identified in Supplement No. 5 to part 774 particular to an item covered under ECCN 0E521. The list of technologies determined to be classified under ECCN 0E521 controls is published in Supplement No. 5 to part 774. The license requirements and licensing policy relating to ECCN 0E521 are set forth in § 742.6(a)(8) of the EAR.",RS Column 1,RS1,RS,1,True,False
+0E602,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+0E602,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+0E602,3,UN,United Nations embargo,UN applies to entire entry,See § 746.1 of the EAR for UN controls,,,,False,True
+0E602,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+0E604,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+0E604,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+0E604,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+0E604,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls,,,,False,True
+0E606,1,NS,National security,"NS applies to entire entry, except 0E606.y",NS Column 1.,NS1,NS,1,True,True
+0E606,2,RS,Regional stability,"RS applies to entire entry, except 0E606.y",RS Column 1.,RS1,RS,1,True,True
+0E606,3,RS,Regional stability,RS applies to 0E606.y,"China, Russia, or Venezuela (see § 742.6(a)(7)).",,,,False,False
+0E606,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+0E606,5,UN,United Nations embargo,"UN applies to entire entry, except 0E606.y",See § 746.1(b) for UN controls.,,,,False,True
+0E614,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+0E614,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+0E614,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+0E614,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls,,,,False,True
+0E617,1,NS,National security,"NS applies to entire entry, except 0E617.y",NS Column 1.,NS1,NS,1,True,True
+0E617,2,RS,Regional stability,"RS applies to entire entry, except 0E617.y",RS Column 1.,RS1,RS,1,True,True
+0E617,3,RS,Regional stability,RS applies to 0E617.y,"China, Russia, or Venezuela (see § 742.6(a)(7)).",,,,False,False
+0E617,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+0E617,5,UN,United Nations embargo,"UN applies to entire entry, except 0E617.y",See § 746.1(b) for UN controls.,,,,False,True
+0E977,1,CC,Crime control,CC applies to entire entry,CC Column 1.,CC1,CC,1,True,True
+1A001,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+1A001,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1A002,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+1A002,2,NP,Nuclear nonproliferation,NP applies to 1A002.b.1 in the form of tubes with an inside diameter between 75 mm and 400 mm,NP Column 1,NP1,NP,1,True,False
+1A002,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1A003,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+1A003,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1A004,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+1A004,2,CB,Chemical and biological weapons,"CB applies to chemical detection systems and dedicated detectors therefor, in 1A004.c, that also have the technical characteristic",CB Column 2,CB2,CB,2,True,False
+1A004,3,RS,Regional stability,RS apply to 1A004.d,RS Column 2,RS2,RS,2,True,False
+1A004,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1A005,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+1A005,2,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls,,,,False,True
+1A005,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1A006,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+1A006,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1A007,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+1A007,2,NP,Nuclear nonproliferation,"NP applies to 1A007.b, as well as 1A007.a when the detonator firing set meets or exceeds the parameters of 3A229",NP Column 1,NP1,NP,1,True,False
+1A007,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1A008,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+1A008,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1A008,3,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls.,,,,False,True
+1A101,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+1A101,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1A202,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+1A202,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1A225,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+1A225,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1A226,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+1A226,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1A227,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+1A227,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1A231,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+1A231,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1A290,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 2,NP2,NP,2,True,True
+1A290,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1A607,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+1A607,2,RS,Regional stability,RS applies to entire entry,RS Column 1.,RS1,RS,1,True,True
+1A607,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+1A607,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls.,,,,False,True
+1A613,1,NS,National security,NS applies to entire entry except 1A613.y,NS Column 1.,NS1,NS,1,True,True
+1A613,2,RS,Regional stability,RS applies to entire entry except 1A613.y,RS Column 1.,RS1,RS,1,True,True
+1A613,3,RS,Regional stability,RS applies 1A613.y,"China, Russia, or Venezuela (see § 742.6(a)(7)).",,,,False,False
+1A613,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+1A613,5,UN,United Nations embargo,"UN applies to entire entry, except 1A613.y",See § 746.1(b) for UN controls.,,,,False,True
+1A984,1,CC,Crime control,CC applies to entire entry,CC Column 1,CC1,CC,1,True,True
+1A985,1,CC,Crime control,CC applies to entire entry,CC Column 1,CC1,CC,1,True,True
+1A995,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1A999,1,AT,Anti-terrorism,AT applies to entire entry. A license is required for items controlled by this entry to North Korea for anti-terrorism reasons. The Commerce Country Chart is not designed to determine AT licensing requirements for this entry. See § 742.19 of the EAR for additional information.,,,,,False,True
+1B001,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+1B001,2,MT,Missile technology,"MT applies to entire entry, except 1B001.d.4, e and f. Note: MT applies to equipment in 1B001.d that meet or exceed the parameters of 1B101",MT Column 1,MT1,MT,1,True,True
+1B001,3,NP,Nuclear nonproliferation,NP applies to filament winding machines described in 1B001.a that are capable of winding cylindrical rotors having a diameter between 75 mm (3 in) and 400 mm (16 in) and lengths of 600 mm (24 in) or greater; AND coordinating and programming controls and precision mandrels for these filament winding machines,NP Column 1.,NP1,NP,1,True,False
+1B001,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+1B002,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+1B002,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1B003,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+1B003,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1B018,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+1B018,2,MT,Missile technology,MT applies to equipment for the “production” of rocket propellants,MT Column 1.,MT1,MT,1,True,False
+1B018,3,RS,Regional stability,RS applies to 1B018.a,RS Column 2.,RS2,RS,2,True,False
+1B018,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+1B018,5,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls.,,,,False,True
+1B101,1,MT,Missile technology,MT applies to entire entry,MT Column 1.,MT1,MT,1,True,True
+1B101,2,NP,Nuclear nonproliferation,NP applies to filament winding machines described in 1B101.a that are capable of winding cylindrical rotors having a diameter between 75 mm (3 in.) and 400 mm (16 in.) and lengths of 600 mm (24 in.) or greater AND to coordinating and programming controls and precision mandrels for these filament winding machines,NP Column 1.,NP1,NP,1,True,False
+1B101,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+1B102,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+1B102,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1B115,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+1B115,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1B116,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+1B116,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1B117,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+1B117,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1B118,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+1B118,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1B119,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+1B119,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1B201,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+1B201,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1B225,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+1B225,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1B226,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+1B226,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1B228,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+1B228,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1B230,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+1B230,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1B231,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1.,NP1,NP,1,True,True
+1B231,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+1B232,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+1B232,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1B233,1,NP,Nuclear nonproliferation,NP applies to 1B233.b,NP Column 1,NP1,NP,1,True,False
+1B233,2,AT,Anti-terrorism,AT applies to 1B233.b,AT Column 1,AT1,AT,1,True,False
+1B234,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+1B234,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1B607,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+1B607,2,RS,Regional stability,RS applies to entire entry,RS Column 1.,RS1,RS,1,True,True
+1B607,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+1B607,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls.,,,,False,True
+1B608,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+1B608,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+1B608,3,MT,Missile technology,MT applies to equipment “specially designed” for MT-controlled commodities in ECCN 1C608 or MT articles in USML Category V,MT Column 1,MT1,MT,1,True,False
+1B608,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1B608,5,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls,,,,False,True
+1B613,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+1B613,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+1B613,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1B613,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls,,,,False,True
+1B999,1,RS,Regional stability,RS applies to entire entry,A license is required for items controlled by this entry for export or reexport to Iraq or Pakistan or transfer within Iraq or Pakistan for regional stability reasons. The Commerce Country Chart is not designed to determine RS license requirements for this entry. See §§ 742.6 and 746.3 of the EAR for additional information.,,,,False,True
+1B999,2,AT,Anti-terrorism,AT applies to entire entry,A license is required for items controlled by this entry to North Korea for anti-terrorism reasons. The Commerce Country Chart is not designed to determine AT license requirements for this entry. See § 742.19 of the EAR for additional information.,,,,False,True
+1C001,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+1C001,2,MT,Missile technology,MT applies to items that meet or exceed the parameters of ECCN 1C101,MT Column 1,MT1,MT,1,True,False
+1C001,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C002,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+1C002,2,NP,Nuclear nonproliferation,NP applies to 1C002.b.3 or b.4 if they exceed the parameters stated in 1C202,NP Column 1,NP1,NP,1,True,False
+1C002,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C003,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+1C003,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C004,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+1C004,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C005,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+1C005,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C006,1,NS,National security,NS applies to entire entry,NS Column 2.,NS2,NS,2,True,True
+1C006,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+1C007,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+1C007,2,MT,Missile technology,MT applies to items in 1C007.c when the dielectric constant is less than 6 at any frequency from 100 MHz to 100 GHz for use in “missile” radomes,MT Column 1,MT1,MT,1,True,False
+1C007,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C008,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+1C008,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C009,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+1C009,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C010,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+1C010,2,NP,Nuclear nonproliferation,"NP applies to 1C010.a (aramid “fibrous or filamentary materials”, b (carbon “fibrous and filamentary materials”), and e.1 for “fibrous and filamentary materials” that meet or exceed the control criteria of ECCN 1C210",NP Column 1,NP1,NP,1,True,False
+1C010,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C011,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+1C011,2,MT,Missile technology,MT applies to 1C011.a and .b for items that meet or exceed the parameters in 1C111.,MT Column 1,MT1,MT,1,True,False
+1C011,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C101,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+1C101,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C107,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+1C107,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C111,1,MT,Missile technology,MT applies to entire entry,MT Column 1.,MT1,MT,1,True,True
+1C111,2,NP,Nuclear nonproliferation,NP applies to 1C111.a.3.f only,NP Column 1.,NP1,NP,1,True,False
+1C111,3,RS,Regional stability,RS applies to 1C111.d.3 only,RS Column 1.,RS1,RS,1,True,False
+1C111,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+1C116,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+1C116,2,NP,Nuclear nonproliferation,NP applies to items that meet or exceed the parameters of 1C216,NP Column 1,NP1,NP,1,True,False
+1C116,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C117,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+1C117,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C118,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+1C118,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C202,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+1C202,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C210,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+1C210,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C216,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1.,NP1,NP,1,True,True
+1C216,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+1C225,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+1C225,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C226,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+1C226,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C227,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+1C227,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C228,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+1C228,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C229,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+1C229,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C230,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+1C230,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C231,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+1C231,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C232,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+1C232,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C233,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+1C233,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C234,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+1C234,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C235,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1.,NP1,NP,1,True,True
+1C235,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+1C236,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+1C236,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C237,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+1C237,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C239,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+1C239,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C240,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+1C240,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C241,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+1C241,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C298,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 2.,NP2,NP,2,True,True
+1C350,1,CB,Chemical and biological weapons,CB applies to entire entry CB Column 2.,,CB2,CB,2,True,True
+1C350,2,CW,Chemical Weapons Convention,"CW applies to 1C350.b and .c. The Commerce Country Chart is not designed to determine licensing requirements for items controlled for CW reasons. A license is required, for CW reasons, to export or reexport Schedule 2 chemicals and mixtures identified in 1C350.b to States not Party to the CWC (destinations not listed in Supplement No. 2 to part 745 of the EAR). A license is required, for CW reasons, to export Schedule 3 chemicals and mixtures identified in 1C350.c to States not Party to the CWC, unless an End-Use Certificate issued by the government of the importing country has been obtained by the exporter prior to export. A license is required, for CW reasons, to reexport Schedule 3 chemicals and mixtures identified in 1C350.c from a State not Party to the CWC to any other State not Party to the CWC. (See § 742.18 of the EAR for license requirements and policies for toxic and precursor chemicals controlled for CW reasons. See § 745.2 of the EAR for End-Use Certificate requirements that apply to exports of Schedule 3 chemicals to countries not listed in Supplement No. 2 to part 745 of the EAR.)",,,,,False,False
+1C350,3,AT,Anti-terrorism,"AT applies to entire entry. The Commerce Country Chart is not designed to determine licensing requirements for items controlled for AT reasons in 1C350. A license is required, for AT reasons, to export or reexport items controlled by 1C350 to a country in Country Group E:1 of Supplement No. 1 to part 740 of the EAR. (See part 742 of the EAR for additional information on the AT controls that apply to Iran, North Korea, and Syria. See part 746 of the EAR for additional information on sanctions that apply to Iran, North Korea, and Syria.)",,,,,False,True
+1C351,1,CB,Chemical and biological weapons,CB applies to items controlled by 1C351.d.15 and .16,CB Column 1.,CB1,CB,1,True,False
+1C351,2,CB,Chemical and biological weapons,CB applies to entire entry,CB Column 2.,CB2,CB,2,True,True
+1C351,3,AT,Anti-terrorism,AT applies to entire entry,Column 1.,,,,False,True
+1C353,1,CB,Chemical and biological weapons,CB applies to genetic elements of items controlled by 1C351.d.15 and .16,CB Column 1.,CB1,CB,1,True,False
+1C353,2,CB,Chemical and biological weapons,CB applies to entire entry,CB Column 2.,CB2,CB,2,True,True
+1C353,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+1C354,1,CB,Chemical and biological weapons,CB applies to entire entry,CB Column 2,CB2,CB,2,True,True
+1C354,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C355,1,CW,Chemical Weapons Convention,"CW applies to entire entry. The Commerce Country Chart is not designed to determine licensing requirements for items controlled for CW reasons. A license is required to export or reexport CWC Schedule 2 chemicals and mixtures identified in 1C355.a to States not Party to the CWC (destinations not listed in Supplement No. 2 to part 745 of the EAR). A license is required to export CWC Schedule 3 chemicals and mixtures identified in 1C355.b to States not Party to the CWC, unless an End Use Certificate issued by the government of the importing country is obtained by the exporter, prior to export. A license is required to reexport CWC Schedule 3 chemicals and mixtures identified in 1C355.b from a State not Party to the CWC to any other State not Party to the CWC. (See § 742.18 of the EAR for license requirements and policies for toxic and precursor chemicals controlled for CW reasons.)",,,,,False,True
+1C355,2,AT,Anti-terrorism,"AT applies to entire entry. The Commerce Country Chart is not designed to determine licensing requirements for items controlled for AT reasons in 1C350. A license is required, for AT reasons, to export or reexport items controlled by 1C350 to a country in Country Group E:1 of Supplement No. 1 to part 740 of the EAR. (See part 742 of the EAR for additional information on the AT controls that apply to Iran, North Korea, and Syria. See part 746 of the EAR for additional information on sanctions that apply to Iran, North Korea, and Syria.)",,,,,False,True
+1C395,1,CB,Chemical and biological weapons,"CB applies to entire entry. The Commerce Country Chart is not designed to determine licensing requirements for items controlled for CB reasons in 1C395. A license is required, for CB reasons, to export or reexport mixtures controlled by 1C395.a and test kits controlled by 1C395.b to States not Party to the CWC (destinations not listed in Supplement No. 2 to part 745 of the EAR).",,,,,False,True
+1C395,2,CW,Chemical Weapons Convention,"CW applies to entire entry. The Commerce Country Chart is not designed to determine licensing requirements for items controlled for CW reasons. A license is required for CW reasons, as follows, to States not Party to the CWC (destinations not listed in Supplement No. 2 to part 745 of the EAR): (1) Exports and reexports of mixtures controlled by 1C395.a, (2) exports and reexports of test kits controlled by 1C395.b that contain CWC Schedule 2 chemicals controlled by ECCN 1C350, (3) exports of test kits controlled by 1C395.b that contain CWC Schedule 3 chemicals controlled by ECCN 1C350, except that a license is not required, for CW reasons, to export test kits containing CWC Schedule 3 chemicals if an End-Use Certificate issued by the government of the importing country is obtained by the exporter prior to export, and (4) reexports from States not Party to the CWC of test kits controlled by 1C395.b that contain CWC Schedule 3 chemicals. (See § 742.18 of the EAR for license requirements and policies for toxic and precursor chemicals controlled for CW reasons.)",,,,,False,True
+1C395,3,AT,Anti-terrorism,"AT applies to entire entry. The Commerce Country Chart is not designed to determine licensing requirements for items controlled for AT reasons in 1C395. A license is required, for AT reasons, to export or reexport items controlled by 1C395 to a country in Country Group E:1 of Supplement No. 1 to part 740 of the EAR. (See part 742 of the EAR for additional information on the AT controls that apply to Iran, North Korea, Sudan, and Syria. See part 746 of the EAR for additional information on sanctions that apply to Iran, North Korea, and Syria.)",,,,,False,True
+1C607,1,NS,National security,"NS applies to entire entry, except 1C607.a.10, .a.11, .a.12, and .a.14",NS Column 1.,NS1,NS,1,True,True
+1C607,2,RS,Regional stability,RS applies to entire entry,RS Column 1.,RS1,RS,1,True,True
+1C607,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+1C607,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls.,,,,False,True
+1C608,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+1C608,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+1C608,3,MT,Missile technology,MT applies to 1C608.m,MT Column 1,MT1,MT,1,True,False
+1C608,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C608,5,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) of the EAR for UN controls,,,,False,True
+1C980,1,SS,Short supply,SS applies to entire entry. For licensing requirements (and possible License Exceptions) proceed directly to part 754 of the EAR. The Commerce Country Chart is not designed to determine licensing requirements for items controlled for SS reasons,,,,,False,True
+1C982,1,SS,Short supply,SS applies to entire entry. For licensing requirements (and possible License Exceptions) proceed directly to part 754 of the EAR. The Commerce Country Chart is not designed to determine licensing requirements for items controlled for SS reasons,,,,,False,True
+1C983,1,SS,Short supply,SS applies to entire entry. For licensing requirements (and possible License Exceptions) proceed directly to part 754 of the EAR. The Commerce Country Chart is not designed to determine licensing requirements for items controlled for SS reasons.,,,,,False,True
+1C984,1,SS,Short supply,SS applies to entire entry. For licensing requirements (and possible License Exceptions) proceed directly to part 754 of the EAR. The Commerce Country Chart is not designed to determine licensing requirements for items controlled for SS reasons,,,,,False,True
+1C988,1,SS,Short supply,SS applies to entire entry. For licensing requirements (and possible License Exceptions) proceed directly to part 754 of the EAR. The Commerce Country Chart is not designed to determine licensing requirements for items controlled for SS reasons,,,,,False,True
+1C990,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C991,1,CB,Chemical and biological weapons,CB applies to 1C991.c,CB Column 3.,CB3,CB,3,True,False
+1C991,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+1C992,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+1C992,2,RS,Regional stability,RS applies to entire entry,A license is required for items controlled by this entry for export or reexport to Iraq and transfer within Iraq for regional stability reasons. The Commerce Country Chart is not designed to determine RS license requirements for this entry. See §§ 742.6 and 746.3 of the EAR for additional information.,,,,False,True
+1C992,3,,,Russian industry sector sanctions apply to entire entry,See § 746.8 for specific license requirements and license review policy.,,,,False,True
+1C995,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+1C995,2,RS,Regional stability,RS applies to entire entry.,A license is required for items controlled by this entry for export or reexport to Iraq or transfer within Iraq for regional stability reasons. The Commerce Country Chart is not designed to determine RS license requirements for this entry. See §§ 742.6 and 746.3 of the EAR for additional information.,,,,False,True
+1C996,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1C997,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+1C997,2,RS,Regional stability,RS applies to entire entry.,A license is required for items controlled by this entry for export or reexport to Iraq or transfer within Iraq for regional stability reasons. The Commerce Country Chart is not designed to determine RS license requirements for this entry. See §§ 742.6 and 746.3 of the EAR for additional information.,,,,False,True
+1C998,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+1C999,1,AT,Anti-terrorism,AT applies to entire entry,A license is required for items controlled by this entry to North Korea for anti-terrorism reasons. The Commerce Country Chart is not designed to determine AT license requirements for this entry. See § 742.19 of the EAR for additional information.,,,,False,True
+1C999,2,RS,Regional stability,RS applies to entire entry.,A license is required for items controlled by this entry for export or reexport to Iraq or transfer within Iraq for regional stability reasons. The Commerce Country Chart is not designed to determine RS license requirements for this entry. See §§ 742.6 and 746.3 of the EAR for additional information.,,,,False,True
+1D001,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+1D001,2,MT,Missile technology,"MT applies to “software” for the “development,” “production,” operation, or maintenance of items controlled by 1B001 for MT reasons",MT Column 1,MT1,MT,1,True,False
+1D001,3,NP,Nuclear nonproliferation,"NP applies to “software” for the “development”, “production” or “use” of items controlled by 1B001 for NP reasons",NP Column 1,NP1,NP,1,True,False
+1D001,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1D002,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+1D002,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1D003,1,NS,National security,NS applies to entire entry,NS Column 2.,NS2,NS,2,True,True
+1D003,2,RS,Regional stability,RS applies to software for equipment controlled by 1A004.d,RS Column 2.,RS2,RS,2,True,False
+1D003,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+1D018,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+1D018,2,MT,Missile technology,"MT applies to “software” for the “development”, “production”, operation, or maintenance of items controlled by 1B018 for MT reasons",,,,,False,False
+1D018,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+1D018,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls.,,,,False,True
+1D101,1,MT,Missile technology,MT applies to entire entry,MT Column 1.,MT1,MT,1,True,True
+1D101,2,NP,Nuclear nonproliferation,NP applies to “software” for the “use” of items controlled by 1B101.a,NP Column 1.,NP1,NP,1,True,False
+1D101,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+1D103,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+1D103,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1D201,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+1D201,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1D390,1,CB,Chemical and biological weapons,CB applies to entire entry,CB Column 2,CB2,CB,2,True,True
+1D390,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1D607,1,NS,National security,"NS applies to entire entry, except “software” for 1C607.a.10, .a.11, .a.12, and .a.14",NS Column 1.,NS1,NS,1,True,True
+1D607,2,RS,Regional stability,RS applies to entire entry,RS Column 1.,RS1,RS,1,True,True
+1D607,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+1D607,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls.,,,,False,True
+1D608,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+1D608,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+1D608,3,MT,Missile technology,MT applies to “software” “specially designed” for the “use” of 1B608 equipment in the “production” and handling of materials controlled by 1C608.m or MT articles in USML Category V,MT Column 1,MT1,MT,1,True,False
+1D608,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1D608,5,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls,,,,False,True
+1D613,1,NS,National security,NS applies to entire entry except 1D613.y,NS Column 1.,NS1,NS,1,True,True
+1D613,2,RS,Regional stability,RS applies to entire entry except 1D613.y,RS Column 1.,RS1,RS,1,True,True
+1D613,3,RS,Regional stability,RS applies to 1D613.y,"China, Russia, or Venezuela (see § 742.6(a)(7)).",,,,False,False
+1D613,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+1D613,5,UN,United Nations embargo,"UN applies to entire entry, except 1D613.y",See § 746.1(b) for UN controls.,,,,False,True
+1D993,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1D999,1,AT,Anti-terrorism,AT applies to entire entry. A license is required for items controlled by this entry to North Korea for anti-terrorism reasons. The Commerce Country Chart is not designed to determine AT licensing requirements for this entry. See § 742.19 of the EAR for additional information.,,,,,False,True
+1E001,1,NS,National security,"NS applies to “technology” for items controlled by 1A002, 1A003, 1A005, 1A006.b, 1A007, 1B001 to 1B003, 1B018, 1C001 to 1C011, or 1C018",NS Column 1.,NS1,NS,1,True,False
+1E001,2,NS,National security,NS applies to “technology” for items controlled by 1A004,NS Column 2.,NS2,NS,2,True,False
+1E001,3,MT,Missile technology,"MT applies to “technology” for items controlled by 1A101, 1B001, 1B101, 1B102, 1B115 to 1B119, 1C001, 1C007, 1C011, 1C101, 1C102, 1C107, 1C111, 1C116, 1C117, or 1C118 for MT reasons",MT Column 1.,MT1,MT,1,True,False
+1E001,4,NP,Nuclear nonproliferation,"NP applies to “technology” for items controlled by 1A002, 1A007, 1A231, 1B001, 1B101, 1B201, 1B225, 1B226, 1B228 to 1B234, 1C002, 1C010, 1C111, 1C116, 1C202, 1C210, 1C216, 1C225 to 1C237, or 1C239 to 1C241 for NP reasons",NP Column 1.,NP1,NP,1,True,False
+1E001,5,CB,Chemical and biological weapons,CB applies to “technology” for items controlled by 1C351.d.15 and .16 and the 1C353 genetic elements of toxins in ECCN 1C351.d.15 and .16,CB Column 1.,CB1,CB,1,True,False
+1E001,6,CB,Chemical and biological weapons,"CB applies to “technology” for items controlled by 1C351, 1C353, or 1C354; and CB applies to “technology” for materials controlled by 1C350 and for chemical detection systems and dedicated detectors therefor, in 1A004.c, that also have the technical characteristics described in 2B351.a",CB Column 2.,CB2,CB,2,True,False
+1E001,7,RS,Regional stability,RS applies to technology for equipment controlled in 1A004.d,RS Column 2.,RS2,RS,2,True,False
+1E001,8,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+1E002,1,NS,National security,"NS applies to entire entry, except 1E002.g",NS Column 1,NS1,NS,1,True,True
+1E002,2,NS,National security,NS applies to 1E002.g,NS Column 2,NS2,NS,2,True,False
+1E002,3,MT,Missile technology,MT applies to 1E002.e,MT Column 1,MT1,MT,1,True,False
+1E002,4,NP,Nuclear nonproliferation,NP applies to “technology” for items controlled by 1A002 for NP reasons,NP Column 1,NP1,NP,1,True,False
+1E002,5,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1E101,1,MT,Missile technology,"MT applies to “technology” for commodities and software controlled by 1A101, 1A102, 1B001, 1B101, 1B102, 1B115 to 1B119, 1C001, 1C007, 1C011, 1C101, 1C107, 1C111, 1C116, 1C117, 1C118, 1D001, 1D101, or 1D103 for MT reasons",MT Column 1,MT1,MT,1,True,False
+1E101,2,NP,Nuclear nonproliferation,"NP applies to “technology” for items controlled by 1B001, 1B101, 1C111, 1C116, 1D001, or 1D101 for NP reasons",NP Column 1,NP1,NP,1,True,False
+1E101,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1E102,1,MT,Missile technology,MT applies to entire entry,MT Column 1.,MT1,MT,1,True,True
+1E102,2,NP,Nuclear nonproliferation,NP applies to “technology” for items controlled by 1D001 and 1D101 for NP reasons,NP Column 1.,NP1,NP,1,True,False
+1E102,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+1E103,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+1E103,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1E104,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+1E104,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1E201,1,NP,Nuclear nonproliferation,"NP applies to entire entry, for items controlled for NP reasons",NP Column 1,NP1,NP,1,True,True
+1E201,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1E202,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+1E202,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1E203,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+1E203,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1E350,1,CB,Chemical and biological weapons,CB applies to entire entry,CB Column 2,CB2,CB,2,True,True
+1E350,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1E351,1,CB,Chemical and biological weapons,CB applies to “technology” for the disposal of items controlled by 1C351.d.15 and .16 and the 1C353 genetic elements of toxins in ECCN 1C351.d.15 and .16,CB Column 1.,CB1,CB,1,True,False
+1E351,2,CB,Chemical and biological weapons,"CB applies to “technology” for the disposal of items controlled by 1C351, 1C353, or 1C354; and CB applies to “technology” for the disposal of items controlled by 1C350",CB Column 2.,CB2,CB,2,True,False
+1E351,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+1E355,1,CW,Chemical Weapons Convention,"CW applies to entire entry. A license is required for CW reasons to CWC non-States Parties (destinations not listed in Supplement No. 2 to part 745), except for Israel and Taiwan. See § 742.18 of the EAR. The Commerce Country Chart is not designed to determine licensing requirements for items controlled for CW reasons",,,,,False,True
+1E355,2,AT,Anti-terrorism,AT applies to the entire entry,AT Column 1,AT1,AT,1,True,True
+1E607,1,NS,National security,"NS applies to entire entry, except “technology” for 1C607.a.10, .a.11, .a.12, and .a.14 and for 1D607 “software” therefor",NS Column 1.,NS1,NS,1,True,True
+1E607,2,RS,Regional stability,RS applies to entire entry,RS Column 1.,RS1,RS,1,True,True
+1E607,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+1E607,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls.,,,,False,True
+1E608,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+1E608,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+1E608,3,MT,Missile technology,MT applies to “technology” “required” for 1C608.m,MT Column 1,MT1,MT,1,True,False
+1E608,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1E608,5,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls,,,,False,True
+1E613,1,NS,National security,NS applies to entire entry except 1E613.y,NS Column 1.,NS1,NS,1,True,True
+1E613,2,RS,Regional stability,RS applies to entire entry except 1E613.y,RS Column 1.,RS1,RS,1,True,True
+1E613,3,RS,Regional stability,RS applies to 1E613.y,"China, Russia, or Venezuela (see § 742.6(a)(7)).",,,,False,False
+1E613,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+1E613,5,UN,United Nations embargo,"UN applies to entire entry, except 1E613.y",See § 746.1(b) for UN controls.,,,,False,True
+1E994,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+1E998,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+2A001,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+2A001,2,MT,Missile technology,"MT applies to radial ball bearings having all tolerances specified in accordance with ISO 492 Tolerance Class 2 (or ANSI/ABMA Std 20 Tolerance Class ABEC-9, or other national equivalents) or better and having all the following characteristics: an inner ring bore diameter between 12 and 50 mm; an outer ring outside diameter between 25 and 100 mm; and a width between 10 and 20 mm.",MT Column 1,MT1,MT,1,True,False
+2A001,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2A101,1,MT,Missile technology,MT applies to entire entry,MT Column 1.,MT1,MT,1,True,True
+2A101,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+2A225,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+2A225,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2A226,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1.,NP1,NP,1,True,True
+2A226,2,CB,Chemical and biological weapons,CB applies to valves that also meet or exceed the technical parameters in 2B350.g,CB Column 2.,CB2,CB,2,True,False
+2A226,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+2A290,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 2,NP2,NP,2,True,True
+2A290,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2A291,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 2,NP2,NP,2,True,True
+2A291,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2A983,1,RS,Regional stability,RS applies to entire entry,RS Column 2,RS2,RS,2,True,True
+2A983,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2A984,1,RS,Regional stability,RS applies to entire entry,RS Column 2.,RS2,RS,2,True,True
+2A984,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+2A991,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2A992,1,RS,Regional stability,RS applies to entire entry,A license is required for items controlled by this entry for export or reexport to Pakistan or transfer within Pakistan for regional stability reasons. The Commerce Country Chart is not designed to determine RS license requirements for this entry. See § 742.6(a)(12) of the EAR for additional information.,,,,False,True
+2A992,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+2A993,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2A994,1,AT,Anti-terrorism,AT applies to entire entry. A license is required for items controlled by this entry to Iran and North Korea. The Commerce Country Chart is not designed to determine licensing requirements for this entry. See part 746 of the EAR for additional information on Iran. See § 742.19 of the EAR for additional information on North Korea.,,,,,False,True
+2A999,1,AT,Anti-terrorism,AT applies to entire entry. A license is required for items controlled by this entry to North Korea for anti-terrorism reasons. The Commerce Country Chart is not designed to determine AT licensing requirements for this entry. See § 742.19 of the EAR for additional information.,,,,,False,True
+2B001,1,NS,National security,NS applies to entire entry,NS Column 2.,NS2,NS,2,True,True
+2B001,2,NP,Nuclear nonproliferation,"NP applies to 2B001.a, .b, .c, and .d, EXCEPT: (1) turning machines under 2B001.a with a capacity no greater than 35 mm diameter; (2) bar machines (Swissturn), limited to machining only bar feed through, if maximum bar diameter is equal to or less than 42 mm and there is no capability of mounting chucks. (Machines may have drilling and/or milling capabilities for machining “parts” or “components” with diameters less than 42 mm); or (3) milling machines under 2B001.b with x-axis travel greater than two meters and overall positioning accuracy according to ISO 230/2 (2006) on the x-axis more (worse) than 22.5 µm.",NP Column 1.,NP1,NP,1,True,False
+2B001,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+2B002,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+2B002,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2B003,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+2B003,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2B004,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+2B004,2,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+2B004,3,NP,Nuclear nonproliferation,"NP applies to entire entry, except 2B004.b.3 and presses with maximum working pressures below 69 MPa",NP Column 1,NP1,NP,1,True,True
+2B004,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2B005,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+2B005,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2B006,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+2B006,2,NP,Nuclear nonproliferation,"NP applies to those items in 2B006.a, b.1, b.3, and .c (angular displacement measuring instruments) that meet or exceed the technical parameters in 2B206.",NP Column 1,NP1,NP,1,True,False
+2B006,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2B007,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+2B007,2,NP,Nuclear nonproliferation,NP applies to equipment that meets or exceeds the criteria in ECCNs 2B207,NP Column 1,NP1,NP,1,True,False
+2B007,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2B008,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+2B008,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2B009,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+2B009,2,MT,Missile technology,MT applies to: spin-forming machines combining the functions of spin-forming and flow-forming; and flow-forming machines that meet or exceed the parameters of 2B009.a and 2B109,MT Column 1,MT1,MT,1,True,False
+2B009,3,NP,Nuclear nonproliferation,"NP applies to flow-forming machines, and spin-forming machines capable of flow-forming functions, that meet or exceed the parameters of 2B209",NP Column 1,NP1,NP,1,True,False
+2B009,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2B104,1,MT,Missile technology,MT applies to entire entry,MT Column 1.,MT1,MT,1,True,True
+2B104,2,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1.,NP1,NP,1,True,True
+2B104,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+2B105,1,MT,Missile technology,MT applies to entire entry,MT Column 1.,MT1,MT,1,True,True
+2B105,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+2B109,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+2B109,2,NP,Nuclear nonproliferation,NP applies to items controlled by this entry that meet or exceed the technical parameters in 2B209,NP Column 1,NP1,NP,1,True,False
+2B109,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2B116,1,MT,Missile technology,MT applies to entire entry,MT Column 1.,MT1,MT,1,True,True
+2B116,2,NP,Nuclear nonproliferation,"NP applies to electrodynamic vibration test systems in 2B116.a and to all items in 2B116.b, .c, and .d",NP Column 1.,NP1,NP,1,True,False
+2B116,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+2B117,1,MT,Missile technology,MT applies to entire entry,MT Column 1.,MT1,MT,1,True,True
+2B117,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+2B119,1,MT,Missile technology,MT applies to entire entry,MT Column 1.,MT1,MT,1,True,True
+2B119,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+2B120,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+2B120,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2B121,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+2B121,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2B122,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+2B122,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2B201,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+2B201,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2B204,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+2B204,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2B206,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+2B206,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2B207,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+2B207,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2B209,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1.,NP1,NP,1,True,True
+2B209,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+2B225,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+2B225,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2B226,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+2B226,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2B227,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+2B227,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2B228,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1.,NP1,NP,1,True,True
+2B228,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+2B229,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+2B229,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2B230,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+2B230,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2B231,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+2B231,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2B232,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+2B232,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2B233,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+2B233,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2B350,1,CB,Chemical and biological weapons,CB applies to entire entry,CB Column 2,CB2,CB,2,True,True
+2B350,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2B351,1,CB,Chemical and biological weapons,CB applies to entire entry,CB Column 2.,CB2,CB,2,True,True
+2B351,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+2B352,1,CB,Chemical and biological weapons,CB applies to entire entry,CB Column 2.,CB2,CB,2,True,True
+2B352,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+2B910,1,NS,National security,NS applies to entire entry,Worldwide control. See § 742.4(a)(5) and (b)(10) of the EAR.,,,,False,True
+2B910,2,RS,Regional stability,RS applies to entire entry,Worldwide control. See § 742.6(a)(10) and (b)(11) of the EAR.,,,,False,True
+2B910,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+2B991,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2B992,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2B993,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2B996,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2B997,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2B998,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2B999,1,RS,Regional stability,RS applies to entire entry except 2B999.h.2,"A license is required for items controlled by this entry, other than 2B999.h.2, for export or reexport to Pakistan or transfer within Pakistan for regional stability reasons. The Commerce Country Chart is not designed to determine RS license requirements for this entry. See § 742.6(a)(12) of the EAR for additional information.",,,,False,True
+2B999,2,AT,Anti-terrorism,AT applies to entire entry,A license is required for items controlled by this entry to North Korea for anti-terrorism reasons. The Commerce Country Chart is not designed to determine AT licensing requirements for this entry. See § 742.19 of the EAR for additional information.,,,,False,True
+2D001,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+2D001,2,MT,Missile technology,MT applies to “software” for equipment controlled by 2B004 and 2B009 for MT reasons,MT Column 1,MT1,MT,1,True,False
+2D001,3,NP,Nuclear nonproliferation,"NP applies to “specially designed” or modified “software” for equipment controlled by 2B001 for NP reasons, and to “specially designed” “software” for equipment controlled by 2B004, 2B006, 2B007, or 2B009 for NP reasons",NP Column 1,NP1,NP,1,True,False
+2D001,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2D002,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+2D002,2,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1.,NP1,NP,1,True,True
+2D002,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+2D003,1,NS,National security,NS applies to entire entry,NS Column 2.,NS2,NS,2,True,True
+2D003,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+2D101,1,MT,Missile technology,MT applies to entire entry,MT Column 1.,MT1,MT,1,True,True
+2D101,2,NP,Nuclear nonproliferation,"NP applies to “software” “specially designed” for the use” of items controlled by 2B104, 2B109, or 2B116 for NP reasons",NP Column 1.,NP1,NP,1,True,False
+2D101,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+2D201,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+2D201,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2D202,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+2D202,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2D290,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 2,NP2,NP,2,True,True
+2D290,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2D351,1,CB,Chemical and biological weapons,CB applies to entire entry,CB Column 2,CB2,CB,2,True,True
+2D351,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2D352,1,CB,Chemical and biological weapons,CB applies to entire entry,CB Column 2.,CB2,CB,2,True,True
+2D352,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+2D910,1,NS,National security,NS applies to entire entry,Worldwide control. See § 742.4(a)(5) and (b)(10) of the EAR.,,,,False,True
+2D910,2,RS,Regional stability,RS applies to entire entry,Worldwide control. See § 742.6(a)(10) and (b)(11) of the EAR.,,,,False,True
+2D910,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+2D983,1,RS,Regional stability,RS applies to entire entry,RS Column 2,RS2,RS,2,True,True
+2D983,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2D984,1,RS,Regional stability,RS applies to entire entry,RS Column 2.,RS2,RS,2,True,True
+2D984,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+2D991,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2D992,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2D993,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2D994,1,AT,Anti-terrorism,AT applies to entire entry. A license is required for items controlled by this entry to Iran and North Korea for anti-terrorism reasons. The Commerce Country Chart is not designed to determine licensing requirements for this entry. See part 746 of the EAR for additional information on Iran. See § 742.19 of the EAR for additional information on North Korea.,,,,,False,True
+2E001,1,NS,National security,"NS applies to “technology” for items controlled by 2A001, 2B001 to 2B009, 2D001 or 2D002",NS Column 1.,NS1,NS,1,True,False
+2E001,2,MT,Missile technology,"MT applies to “technology” for items controlled by 2B004, 2B009, 2B104, 2B105, 2B109, 2B116, 2B117, 2B119 to 2B122, 2D001, or 2D101 for MT reasons",MT Column 1.,MT1,MT,1,True,False
+2E001,3,NP,Nuclear nonproliferation,"NP applies to “technology” for items controlled by 2A225, 2A226, 2B001, 2B004, 2B006, 2B007, 2B009, 2B104, 2B109, 2B116, 2B201, 2B204, 2B206, 2B207, 2B209, 2B225 to 2B233, 2D001, 2D002, 2D101, 2D201, or 2D202 for NP reasons",NP Column 1.,NP1,NP,1,True,False
+2E001,4,NP,Nuclear nonproliferation,"NP applies to “technology” for items controlled by 2A290, 2A291, or 2D290 for NP reasons",NP Column 2.,NP2,NP,2,True,False
+2E001,5,CB,Chemical and biological weapons,"CB applies to “technology” for equipment controlled by 2B350 to 2B352, valves controlled by 2A226 having the characteristics of those controlled by 2B350.g, and software controlled by 2D351 or 2D352",CB Column 2.,CB2,CB,2,True,False
+2E001,6,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+2E002,1,NS,National security,"NS applies to “technology” for equipment controlled by 2A001, 2B001 to 2B009",NS Column 1,NS1,NS,1,True,False
+2E002,2,MT,Missile technology,"MT applies to “technology” for equipment controlled by 2B004, 2B009, 2B104, 2B105, 2B109, 2B116, 2B117, or 2B119 to 2B122 for MT reasons",MT Column 1,MT1,MT,1,True,False
+2E002,3,NP,Nuclear nonproliferation,"NP applies to “technology” for equipment controlled by 2A225, 2A226, 2B001, 2B004, 2B006, 2B007, 2B009, 2B104, 2B109, 2B116, 2B201, 2B204, 2B206, 2B207, 2B209, 2B225 to 2B233 for NP reasons",NP Column 1,NP1,NP,1,True,False
+2E002,4,NP,Nuclear nonproliferation,NP applies to “technology” for equipment controlled by 2A290 or 2A291 for NP reasons,NP Column 2,NP2,NP,2,True,False
+2E002,5,CB,Chemical and biological weapons,CB applies to “technology” for equipment Controlled by 2B350 to 2B352 and for valves controlled by 2A226 having the characteristics of those controlled by 2B350.g,CB Column 2,CB2,CB,2,True,False
+2E002,6,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2E003,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+2E003,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+2E018,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+2E018,2,MT,Missile technology,MT applies to “technology” for equipment controlled by 2B018 for MT reasons,MT Column 1.,MT1,MT,1,True,False
+2E018,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+2E018,4,UN,United Nations embargo,UN applies to entire entry.,See § 746.1(b) for UN controls.,,,,False,True
+2E101,1,MT,Missile technology,"MT applies to “technology” for items controlled by 2B004, 2B009, 2B104, 2B105, 2B109, 2B116, 2B117, 2B119 to 2B122, 2D001, or 2D101 for MT reasons",MT Column 1,MT1,MT,1,True,False
+2E101,2,NP,Nuclear nonproliferation,"NP applies to “technology” for items controlled by 2B004, 2B009, 2B104, 2B109, 2B116, 2D001, 2D002 or 2D101 for NP reasons",NP Column 1,NP1,NP,1,True,False
+2E101,3,AT,Anti-terrorism,AT applies to entire entry.,AT Column 1,AT1,AT,1,True,True
+2E201,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1.,NP1,NP,1,True,True
+2E201,2,CB,Chemical and biological weapons,CB applies to “technology” for valves controlled by 2A226 that meet or exceed the technical parameters in 2B350.g,CB Column 2.,CB2,CB,2,True,False
+2E201,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+2E290,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 2,NP2,NP,2,True,True
+2E290,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2E301,1,CB,Chemical and biological weapons,CB applies to entire entry,CB Column 2.,CB2,CB,2,True,True
+2E301,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+2E903,1,NS,National security,NS applies to entire entry,Worldwide control. See § 742.4(a)(5) and (b)(10) of the EAR.,,,,False,True
+2E903,2,RS,Regional stability,RS applies to entire entry,Worldwide control. See § 742.6(a)(10) and (b)(11) of the EAR.,,,,False,True
+2E903,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+2E910,1,NS,National security,NS applies to entire entry,Worldwide control. See § 742.4(a)(5) and (b)(10) of the EAR.,,,,False,True
+2E910,2,RS,Regional stability,RS applies to entire entry,Worldwide control. See § 742.6(a)(10) and (b)(11) of the EAR.,,,,False,True
+2E910,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+2E983,1,RS,Regional stability,RS applies to entire entry,RS Column 2,RS2,RS,2,True,True
+2E983,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2E984,1,RS,Regional stability,RS applies to entire entry,RS Column 2.,RS2,RS,2,True,True
+2E984,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+2E991,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2E993,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+2E994,1,AT,Anti-terrorism,AT applies to entire entry. A license is required for items controlled by this entry to Iran and North Korea for anti-terrorism reasons. The Commerce Country Chart is not designed to determine licensing requirements for this entry. See part 746 of the EAR for additional information on Iran. See § 742.19 of the EAR for additional information on North Korea.,,,,,False,True
+3A001,1,NS,National security,"NS applies to “Monolithic Microwave Integrated Circuit” (“MMIC”) amplifiers in 3A001.b.2 and discrete microwave transistors in 3A001.b.3, except those 3A001.b.2 and b.3 items being exported or reexported for use in civil telecommunications applications",NS Column 1.,NS1,NS,1,True,False
+3A001,2,NS,National security,NS applies to entire entry,NS Column 2.,NS2,NS,2,True,True
+3A001,3,RS,Regional stability,"RS applies “Monolithic Microwave Integrated Circuit” (“MMIC”) amplifiers in 3A001.b.2 and discrete microwave transistors in 3A001.b.3, except those 3A001.b.2 and b.3 items being exported or reexported for use in civil telecommunications applications",RS Column 1.,RS1,RS,1,True,False
+3A001,4,RS,Regional stability,"RS applies to 3A001.z.1.a, z.2.a, z.3.a, z.4.a",To or within any destination worldwide. See § 742.6(a)(6)(iii)(A) of the EAR.,,,,False,False
+3A001,5,RS,Regional stability,"RS applies to 3A001.z.1.b, z.2.b, z.3.b, z.4.b","To or within the United Arab Emirates or destinations specified in Country Groups D:1, D:4, and D:5 of supplement no. 1 to part 740 of the EAR, excluding any destination also specified in Country Groups A:5 or A:6. See § 742.6(a)(6)(iii)(B) of the EAR.",,,,False,False
+3A001,6,MT,Missile technology,"MT applies to 3A001.a.1.a when usable in “missiles”; and to 3A001.a.5.a when “designed or modified” for military use, hermetically sealed and rated for operation in the temperature range from below −54 °C to above +125 °C; and 3A001.z.2",MT Column 1.,MT1,MT,1,True,False
+3A001,7,NP,Nuclear nonproliferation,"NP applies to pulse discharge capacitors in 3A001.e.2 and superconducting solenoidal electromagnets in 3A001.e.3 that meet or exceed the technical parameters in 3A201.a and 3A201.b, respectively; and 3A001.z.3",NP Column 1.,NP1,NP,1,True,False
+3A001,8,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3A002,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+3A002,2,MT,Missile technology,MT applies to 3A002.h when the parameters in 3A101.a.2.b are met or exceeded,MT Column 1,MT1,MT,1,True,False
+3A002,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+3A003,1,NS,National security,NS applies to entire entry,NS Column 2.,NS2,NS,2,True,True
+3A003,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3A069,1,NS,National security,NS applies to entire entry,NS Column 2.,NS2,NS,2,True,True
+3A069,2,RS,Regional stability,RS applies to entire entry,To or within Macau or a destination specified in Country Group D:5 of supplement no. 1 to part 740 of the EAR. See § 742.6(a)(12) of the EAR.,,,,False,True
+3A069,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3A090,1,RS,Regional stability,RS applies to 3A090.a,"To or within any destination worldwide, see § 742.6(a)(6)(iii)(A) of the EAR.",,,,False,False
+3A090,2,RS,Regional stability,RS applies to 3A090.b,"To or within the United Arab Emirates or destinations specified in Country Groups D:1, D:4, and D:5 of supplement no. 1 to part 740 of the EAR, excluding any destination also specified in Country Groups A:5 or A:6. See § 742.6(a)(6)(iii)(B) of the EAR.",,,,False,False
+3A090,3,RS,Regional stability,RS applies to 3A090.c,To or within Macau or a destination specified in Country Group D:5 of supplement no. 1 to part 740 of the EAR. See § 742.6(a)(6)(i)(B) of the EAR.,,,,False,False
+3A090,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3A101,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+3A101,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+3A201,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+3A201,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+3A225,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+3A225,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+3A226,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+3A226,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+3A227,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+3A227,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+3A228,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+3A228,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+3A229,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1.,NP1,NP,1,True,True
+3A229,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3A229,3,,,Russian industry sector sanctions apply to entire entry,See § 746.8 for specific license requirements and license review policy.,,,,False,True
+3A230,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+3A230,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+3A231,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1.,NP1,NP,1,True,True
+3A231,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3A231,3,,,Russian industry sector sanctions apply to entire entry,See § 746.8 for specific license requirements and license review policy.,,,,False,True
+3A232,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1.,NP1,NP,1,True,True
+3A232,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3A232,3,,,Russian industry sector sanctions apply to entire entry,See § 746.8 for specific license requirements and license review policy.,,,,False,True
+3A233,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1.,NP1,NP,1,True,True
+3A233,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3A234,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+3A234,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+3A611,1,NS,National security,NS applies to entire entry except 3A611.y,NS Column 1.,NS1,NS,1,True,True
+3A611,2,RS,Regional stability,RS applies to entire entry except 3A611.y,RS Column 1.,RS1,RS,1,True,True
+3A611,3,RS,Regional stability,RS applies to 3A611.y,"China, Russia, or Venezuela (see § 742.6(a)(7))",,,,False,False
+3A611,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3A611,5,UN,United Nations embargo,UN applies to entire entry except 3A611.y,See § 746.1(b) for UN controls.,,,,False,True
+3A901,1,NS,National security,NS applies to entire entry,Worldwide control. See § 742.4(a)(5) and (b)(10) of the EAR.,,,,False,True
+3A901,2,RS,Regional stability,RS applies to entire entry,Worldwide control. See § 742.6(a)(10) and (b)(11) of the EAR.,,,,False,True
+3A901,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3A904,1,NS,National security,NS applies to entire entry,Worldwide control. See § 742.4(a)(5) and (b)(10) of the EAR.,,,,False,True
+3A904,2,RS,Regional stability,RS applies to the entire entry,Worldwide control. See § 742.6(a)(10) and (b)(11) of the EAR.,,,,False,True
+3A904,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3A980,1,CC,Crime control,CC applies to entire entry,CC Column 1,CC1,CC,1,True,True
+3A981,1,CC,Crime control,CC applies to entire entry,CC Column 1,CC1,CC,1,True,True
+3A991,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3A992,1,RS,Regional stability,RS applies to entire entry.,A license is required for items controlled by this entry for export or reexport to Pakistan or transfer within Pakistan for regional stability reasons. The Commerce Country Chart is not designed to determine RS license requirements for this entry. See § 742.6(a)(12) of the EAR for additional information.,,,,False,True
+3A992,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3A999,1,RS,Regional stability,RS applies to entire entry,A license is required for items controlled by this entry for export or reexport to Iraq or Pakistan or transfer within Iraq or Pakistan for regional stability reasons. The Commerce Country Chart is not designed to determine RS license requirements for this entry. See §§ 742.6 and 746.3 of the EAR for additional information.,,,,False,True
+3A999,2,AT,Anti-terrorism,AT applies to entire entry,A license is required for items controlled by this entry to North Korea for anti-terrorism reasons. The Commerce Country Chart is not designed to determine AT licensing requirements for this entry. See § 742.19 of the EAR for additional information.,,,,False,True
+3B001,1,NS,National security,"NS applies to 3B001.c.1.a, 3B001.c.1.c, and 3B001.q",Worldwide control. See § 742.4(a)(5) and (b)(10) of the EAR.,,,,False,False
+3B001,2,RS,Regional stability,"RS applies to 3B001.c.1.a, 3B001.c.1.c, and 3B001.q",Worldwide control. See § 742.6(a)(10) and (b)(11) of the EAR.,,,,False,False
+3B001,3,NS,National security,"NS applies to 3B001.a.1 to a.3, b, e, f.2 to f.4, g to j",NS Column 2.,NS2,NS,2,True,False
+3B001,4,NS,National security,"NS applies to 3B001.a.4, c, d, f.1, f.5, f.6, k to n, p.2, p.4, r",To or within Macau or a destination specified in Country Group D:5 of supplement no. 1 to part 740 of the EAR. See § 742.4(a)(4) of the EAR.,,,,False,False
+3B001,5,RS,Regional stability,"RS applies to 3B001.a.4, c, d, f.1, f.5, f.6, k to n, p.2, p.4, r",To or within Macau or a destination specified in Country Group D:5 of supplement no. 1 to part 740 of the EAR. See § 742.6(a)(6) of the EAR.,,,,False,False
+3B001,6,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3B002,1,NS,National security,NS applies to 3B002.a and b,NS Column 2.,NS2,NS,2,True,False
+3B002,2,NS,National security,NS applies to 3B002.c,To or within Macau or a destination specified in Country Group D:5 of supplement no. 1 to part 740 of the EAR. See § 742.4(a)(4) of the EAR.,,,,False,False
+3B002,3,RS,Regional stability,RS applies to 3B002.c,To or within Macau or a destination specified in Country Group D:5 of supplement no. 1 to part 740 of the EAR. See § 742.6(a)(6) of the EAR.,,,,False,False
+3B002,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3B611,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+3B611,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+3B611,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+3B611,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls,,,,False,True
+3B903,1,NS,National security,NS applies to entire entry,Worldwide control. See § 742.4(a)(5) and (b)(10) of the EAR.,,,,False,True
+3B903,2,RS,Regional stability,RS applies to the entire entry,Worldwide control. See § 742.6(a)(10) and (b)(11) of the EAR.,,,,False,True
+3B903,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3B904,1,NS,National security,NS applies to entire entry,Worldwide control. See § 742.4(a)(5) and (b)(10) of the EAR.,,,,False,True
+3B904,2,RS,Regional stability,RS applies to the entire entry,Worldwide control. See § 742.6(a)(10) and (b)(11) of the EAR.,,,,False,True
+3B904,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3B991,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3B992,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3B993,1,RS,Regional stability,RS applies to entire entry,See § 742.6(a)(11) of the EAR.,,,,False,True
+3B993,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3B994,1,RS,Regional stability,RS applies to entire entry,See § 742.6(a)(11) of the EAR.,,,,False,True
+3B994,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3C001,1,NS,National security,NS applies to entire entry,NS Column 2.,NS2,NS,2,True,True
+3C001,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3C002,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+3C002,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+3C003,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+3C003,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+3C004,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+3C004,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+3C005,1,NS,National security,NS applies to entire entry,NS Column 2.,NS2,NS,2,True,True
+3C005,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3C006,1,NS,National security,NS applies to entire entry,NS Column 2.,NS2,NS,2,True,True
+3C006,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3C907,1,NS,National security,NS applies to entire entry,Worldwide control. See § 742.4(a)(5) and (b)(10) of the EAR.,,,,False,True
+3C907,2,RS,Regional stability,RS applies to the entire entry,Worldwide control. See § 742.6(a)(10) and (b)(11) of the EAR.,,,,False,True
+3C907,3,AT,Anti-terrorism,AT applies to entire entry.,AT Column 1.,AT1,AT,1,True,True
+3C908,1,NS,National security,NS applies to entire entry,Worldwide control. See § 742.4(a)(5) and (b)(10) of the EAR.,,,,False,True
+3C908,2,RS,Regional stability,RS applies to entire entry,Worldwide control. See § 742.6(a)(10) and (b)(11) of the EAR.,,,,False,True
+3C908,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3C909,1,NS,National security,NS applies to entire entry,Worldwide control. See § 742.4(a)(5) and (b)(10) of the EAR.,,,,False,True
+3C909,2,RS,Regional stability,RS applies to the entire entry,Worldwide control. See § 742.6(a)(10) and (b)(11) of the EAR.,,,,False,True
+3C909,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3C992,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+3D001,1,NS,National security,NS applies to “software” for equipment controlled by 3B001.q,Worldwide control. See § 742.4(a)(5) and (b)(10) of the EAR.,,,,False,False
+3D001,2,RS,Regional stability,RS applies to “software” for equipment controlled by 3B001.q,Worldwide control. See § 742.6(a)(10) and (b)(11) of the EAR.,,,,False,False
+3D001,3,NS,National security,"NS applies to “software” for commodities controlled by 3A001.b to 3A001.h, 3A001.z, and 3B (except as specified in the heading)",NS Column 1.,NS1,NS,1,True,False
+3D001,4,RS,Regional stability,"RS applies to “software” for commodities controlled by 3A001.z.1.a, z.2.a, z.3.a, z.4.a and 3A090.a",To or within any destination worldwide. See § 742.6(a)(6)(iii)(A) of the EAR.,,,,False,False
+3D001,5,RS,Regional stability,"RS applies to “software” for commodities controlled by 3A001.z. 1.b, z.2.b, z.3.b, z.4.b and 3A090.b","To or within the United Arab Emirates or destinations specified in Country Groups D:1, D:4, and D:5 of supplement no. 1 to part 740 of the EAR, excluding any destination also specified in Country Groups A:5 or A:6. See § 742.6(a)(6)(iii)(B) of the EAR.",,,,False,False
+3D001,6,RS,Regional stability,RS applies to “software” for commodities controlled by 3A090.c,To or within Macau or a destination specified in Country Group D:5 of supplement no. 1 to part 740 of the EAR. See § 742.6(a)(6)(i) of the EAR.,,,,False,False
+3D001,7,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3D002,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+3D002,2,NS,National security,NS applies to “software” for equipment controlled by 3B001.c.1.a or c.1.c,Worldwide control. See § 742.4(a)(5) and (b)(10) of the EAR.,,,,False,False
+3D002,3,RS,Regional stability,RS applies to “software” for equipment controlled by 3B001.c.1.a or c.1.c,Worldwide control. See § 742.6(a)(10) and (b)(11) of the EAR.,,,,False,False
+3D002,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3D003,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+3D003,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3D004,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+3D004,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+3D005,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+3D005,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+3D006,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+3D006,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+3D101,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+3D101,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+3D201,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+3D201,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+3D202,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+3D202,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+3D611,1,NS,National security,NS applies to entire entry except 3D611.y,NS Column 1.,NS1,NS,1,True,True
+3D611,2,RS,Regional stability,RS applies to entire entry except 3D611.y,RS Column 1.,RS1,RS,1,True,True
+3D611,3,RS,Regional stability,RS applies to 3D611.y,"China, Russia, or Venezuela (see § 742.6(a)(7)).",,,,False,False
+3D611,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3D611,5,UN,United Nations embargo,UN applies to entire entry except 3D611.y,See § 746.1(b) for UN controls.,,,,False,True
+3D901,1,NS,National security,NS applies to entire entry,Worldwide control. See § 742.4(a)(5) and (b)(10) of the EAR.,,,,False,True
+3D901,2,RS,Regional stability,RS applies to entire entry,Worldwide control. See § 742.6(a)(10) and (b)(11) of the EAR.,,,,False,True
+3D901,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3D907,1,NS,National security,NS applies to entire entry,Worldwide control. See § 742.4(a)(5) and (b)(10) of the EAR.,,,,False,True
+3D907,2,RS,Regional stability,RS applies to the entire entry,Worldwide control. See § 742.6(a)(10) and (b)(11) of the EAR.,,,,False,True
+3D907,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3D980,1,CC,Crime control,CC applies to entire entry,CC Column 1,CC1,CC,1,True,True
+3D980,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+3D991,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+3D992,1,NS,National security,NS applies to the entire entry,To or within Macau or a destination specified in Country Group D:5 of supplement no. 1 to part 740 of the EAR. See § 742.4(a)(4) of the EAR.,,,,False,True
+3D992,2,RS,Regional stability,RS applies to the entire entry,To or within Macau or a destination specified in Country Group D:5 of supplement no. 1 to part 740 of the EAR. See § 742.6(a)(6)(i) of the EAR.,,,,False,True
+3D992,3,NS,National security,NS applies to “software” for equipment controlled by 3B001.c.1.a or c.1.c,Worldwide control. See § 742.4(a)(5) and (b)(10) of the EAR.,,,,False,False
+3D992,4,RS,Regional stability,RS applies to “software” for equipment controlled by 3B001.c.1.a or c.1.c,Worldwide control. See § 742.6(a)(10) and (b)(11) of the EAR.,,,,False,False
+3D992,5,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3D993,1,RS,Regional stability,RS applies to entire entry,See § 742.6(a)(11) of the EAR.,,,,False,True
+3D993,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3D994,1,RS,Regional stability,RS applies to entire entry,See § 742.6(a)(11) of the EAR.,,,,False,True
+3D994,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3E001,1,NS,National security,"NS applies to “technology” for commodities controlled by 3A001, 3A002, 3A003, 3B001 (except as noted in the heading), 3B002 (except 3B002.c), or 3C001 to 3C006",NS Column 1.,NS1,NS,1,True,False
+3E001,2,MT,Missile technology,MT applies to “technology” for commodities controlled by 3A001 or 3A101 for MT Reasons,MT Column 1.,MT1,MT,1,True,False
+3E001,3,NP,Nuclear nonproliferation,"NP applies to “technology” for commodities controlled by 3A001, 3A201, or 3A225 to 3A234 for NP reasons",NP Column 1.,NP1,NP,1,True,False
+3E001,4,RS,Regional stability,"RS applies to “technology” for commodities controlled in 3A090, when exported from Macau or a destination specified in Country Group D:5",Worldwide (see § 742.6(a)(6)(ii)).,,,,False,False
+3E001,5,RS,Regional stability,"RS applies to “technology” for commodities controlled by 3A001.z, 3A090 (except for 3A090.c)","To or within destinations specified in Country Groups D:1, D:4, and D:5 of supplement no. 1 to part 740 of the EAR, excluding any destination also specified in Country Groups A:5 or A:6. See § 742.6(a)(6)(iii) of the EAR.",,,,False,False
+3E001,6,RS,Regional stability,RS applies to “technology” for commodities controlled by 3A090.c,To or within Macau or a destination specified in Country Group D:5 of supplement no. 1 to part 740 of the EAR. See § 742.6(a)(6)(i)(B) of the EAR.,,,,False,False
+3E001,7,RS,Regional stability,"RS applies to “technology” for commodities controlled by 3A001.a.15 or b.13, 3A004, 3B003, 3C007, 3C008, or 3C009",RS Column 2.,RS2,RS,2,True,False
+3E001,8,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3E002,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+3E002,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+3E003,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+3E003,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3E004,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+3E004,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3E069,1,NS,National security,NS applies to entire entry,NS Column 2.,NS2,NS,2,True,True
+3E069,2,RS,Regional stability,RS applies to entire entry,To or within Macau or a destination specified in Country Group D:5 of supplement no. 1 to part 740 of the EAR. See § 742.6(a)(13) of the EAR.,,,,False,True
+3E069,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3E101,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+3E101,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+3E102,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+3E102,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+3E201,1,NP,Nuclear nonproliferation,"NP applies to “technology” for equipment controlled by 3A001.e.2, or .e.3, 3A201 or 3A225 to 3A234 for NP reasons",NP Column 1.,NP1,NP,1,True,False
+3E201,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3E202,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+3E202,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+3E611,1,NS,National security,NS applies to entire entry except 3E611.y,NS Column 1.,NS1,NS,1,True,True
+3E611,2,RS,Regional stability,RS applies to entire entry except 3E611.y,RS Column 1.,RS1,RS,1,True,True
+3E611,3,RS,Regional stability,RS applies to 3E611.y,"China, Russia, or Venezuela (see § 742.6(a)(7)).",,,,False,False
+3E611,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3E611,5,UN,United Nations embargo,UN applies to entire entry except 3E611.y,See § 746.1(b) for UN controls.,,,,False,True
+3E901,1,NS,National security,NS applies to entire entry,Worldwide control. See § 742.4(a)(5) and (b)(10) of the EAR.,,,,False,True
+3E901,2,RS,Regional stability,RS applies to the entire entry,Worldwide control. See § 742.6(a)(10) and (b)(11) of the EAR.,,,,False,True
+3E901,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3E905,1,NS,National security,NS applies to entire entry,Worldwide control. See § 742.4(a)(5) and (b)(10) of the EAR.,,,,False,True
+3E905,2,RS,Regional stability,RS applies to the entire entry,Worldwide control. See § 742.6(a)(10) and (b)(11) of the EAR.,,,,False,True
+3E905,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3E980,1,CC,Crime control,CC applies to entire entry,CC Column 1,CC1,CC,1,True,True
+3E980,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+3E991,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+3E992,1,NS,National security,NS applies to the entire entry,To or within Macau or a destination specified in Country Group D:5 of supplement no. 1 to part 740 of the EAR. See § 742.4(a)(4) of the EAR.,,,,False,True
+3E992,2,RS,Regional stability,RS applies to the entire entry,To or within Macau or a destination specified in Country Group D:5 of supplement no. 1 to part 740 of the EAR. See § 742.6(a)(6)(i) of the EAR.,,,,False,True
+3E992,3,NS,National security,NS applies to “software” for equipment controlled by 3B001.c.1.a or c.1.c,Worldwide control. See § 742.4(a)(5) and (b)(10) of the EAR.,,,,False,False
+3E992,4,RS,Regional stability,RS applies to “software” for equipment controlled by 3B001.c.1.a or c.1.c,Worldwide control. See § 742.6(a)(10) and (b)(11) of the EAR.,,,,False,False
+3E992,5,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3E993,1,RS,Regional stability,RS applies to entire entry,See § 742.6(a)(11) of the EAR.,,,,False,True
+3E993,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+3E994,1,RS,Regional stability,RS applies to entire entry,See § 742.6(a)(11) of the EAR.,,,,False,True
+3E994,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+4A001,1,NS,National security,NS applies to entire entry,NS Column 2.,NS2,NS,2,True,True
+4A001,2,MT,Missile technology,MT applies to items in 4A001.a when the parameters in 4A101 are met or exceeded,MT Column 1.,MT1,MT,1,True,False
+4A001,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+4A001,4,NP,Nuclear nonproliferation,"NP applies, unless a License Exception is available. See § 742.3(b) of the EAR for information on applicable licensing review policies",N/A.,,,,False,False
+4A003,1,NS,National security,"NS applies to 4A003.b, .c, and .z.1",NS Column 1.,NS1,NS,1,True,False
+4A003,2,NS,National security,NS applies to 4A003.g and z.2,NS Column 2.,NS2,NS,2,True,False
+4A003,3,RS,Regional stability,"RS applies to 4A003.z.1.a, z.2.a",To or within any destination worldwide. See § 742.6(a)(6)(iii)(A) of the EAR.,,,,False,False
+4A003,4,RS,Regional stability,"RS applies to 4A003.z.1.b, z.2.b","To or within the United Arab Emirates or destinations specified in Country Groups D:1, D:4, and D:5 of supplement no. 1 to part 740 of the EAR, excluding any destination also specified in Country Groups A:5 or A:6. See § 742.6(a)(6)(iii)(B) of the EAR.",,,,False,False
+4A003,5,CC,Crime control,CC applies to “digital computers” for computerized finger-print equipment,CC Column 1.,CC1,CC,1,True,False
+4A003,6,AT,Anti-terrorism,AT applies to entire entry (refer to 4A994 for controls on “digital computers” with an APP >0.0128 but ≤70 WT),AT Column 1.,AT1,AT,1,True,True
+4A004,1,NS,National security,NS applies to entire entry,NS Column 2.,NS2,NS,2,True,True
+4A004,2,RS,Regional stability,RS applies to 4A004.z.1,To or within any destination worldwide. See § 742.6(a)(6)(iii)(A) of the EAR.,,,,False,False
+4A004,3,RS,Regional stability,RS applies to 4A004.z.2,"To or within the United Arab Emirates or destinations specified in Country Groups D:1, D:4, and D:5 of supplement no. 1 to part 740 of the EAR, excluding any destination also specified in Country Groups A:5 or A:6. See § 742.6(a)(6)(iii)(B) of the EAR.",,,,False,False
+4A004,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+4A005,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+4A005,2,RS,Regional stability,RS applies to items controlled by 4A005.z.1,To or within any destination worldwide. See § 742.6(a)(6)(iii)(A) of the EAR.,,,,False,False
+4A005,3,RS,Regional stability,RS applies to items controlled by 4A005.z.2,"To or within the United Arab Emirates or destinations specified in Country Groups D:1, D:4, and D:5 of supplement no. 1 to part 740 of the EAR, excluding any destination also specified in Country Groups A:5 or A:6. See § 742.6(a)(6)(iii)(B) of the EAR.",,,,False,False
+4A005,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+4A090,1,RS,Regional stability,RS applies to 4A090.a,To or within any destination worldwide. See § 742.6(a)(6)(iii)(A) of the EAR.,,,,False,False
+4A090,2,RS,Regional stability,RS applies to 4A090.b,"To or within the United Arab Emirates or destinations specified in Country Groups D:1, D:4, and D:5 of supplement no. 1 to part 740 of the EAR, excluding any destination also specified in Country Groups A:5 or A:6. See § 742.6(a)(6)(iii)(B) of the EAR.",,,,False,False
+4A090,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+4A101,1,MT,Missile technology,MT applies to entire entry,MT Column 1.,MT1,MT,1,True,True
+4A101,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+4A906,1,NS,National security,NS applies to entire entry,Worldwide control. See § 742.4(a)(5) and (b)(10) of the EAR.,,,,False,True
+4A906,2,RS,Regional stability,RS applies to the entire entry,Worldwide control. See § 742.6(a)(10) and (b)(11) of the EAR.,,,,False,True
+4A906,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+4A980,1,CC,Crime control,CC applies to entire entry,CC Column 1,CC1,CC,1,True,True
+4A980,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+4A994,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+4D001,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+4D001,2,RS,Regional stability,"RS applies to “software” for commodities controlled by 4A003.z.1.a, z.2.a, 4A004.z.1, and 4A005.z.1",To or within any destination worldwide. See § 742.6(a)(6)(iii)(A) of the EAR.,,,,False,False
+4D001,3,RS,Regional stability,"RS applies to “software” for commodities controlled by 4A003.z.1.b, z.2.b, 4A004.z.2, and 4A005.z.2","To or within the United Arab Emirates or destinations specified in Country Groups D:1, D:4, and D:5 of supplement no. 1 to part 740 of the EAR, excluding any destination also specified in Country Groups A:5 or A:6. See § 742.6(a)(6)(iii)(B) of the EAR.",,,,False,False
+4D001,4,CC,Crime control,CC applies to “software” for computerized finger-print equipment controlled by 4A003 for CC reasons,CC Column 1.,CC1,CC,1,True,False
+4D001,5,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+4D004,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+4D004,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+4D090,1,RS,Regional stability,RS applies to “software” for commodities controlled by 4A090.a,To or within any destination worldwide. See § 742.6(a)(6)(iii)(A) of the EAR.,,,,False,False
+4D090,2,RS,Regional stability,RS applies to “software” for commodities controlled by 4A090.b,"To or within the United Arab Emirates or destinations specified in Country Groups D:1, D:4, and D:5 of supplement no. 1 to part 740 of the EAR, excluding any destination also specified in Country Groups A:5 or A:6. See § 742.6(a)(6)(iii)(B) of the EAR.",,,,False,False
+4D090,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+4D906,1,NS,National security,NS applies to entire entry,Worldwide control. See § 742.4(a)(5) and (b)(10) of the EAR.,,,,False,True
+4D906,2,RS,Regional stability,RS applies to the entire entry,Worldwide control. See § 742.6(a)(10) and (b)(11) of the EAR.,,,,False,True
+4D906,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+4D980,1,CC,Crime control,CC applies to entire entry,CC Column 1,CC1,CC,1,True,True
+4D980,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+4D993,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+4D994,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+4E001,1,NS,National security,"NS applies to entire entry, except for “technology” for 4A090 or “software” specified by 4D090",NS Column 1.,NS1,NS,1,True,True
+4E001,2,MT,Missile technology,MT applies to “technology” for items controlled by 4A001.a and 4A101 for MT reasons,MT Column 1.,MT1,MT,1,True,False
+4E001,3,RS,Regional stability,"RS applies to “technology” for commodities controlled by 4A003.z.1.a, z.2.a, 4A004.z.1, 4A005.z.1, 4A090.a or “software” specified by 4D001 (for 4A003.z.1.a, z.2.a, 4A004.z.1 and 4A005.z.1), or 4D090.a",To or within any destination worldwide. See § 742.6(a)(6)(iii)(A) of the EAR.,,,,False,False
+4E001,4,RS,Regional stability,"RS applies to “technology” for commodities controlled by 4A003.z.1.b, z.2.b, 4A004.z.2, 4A005.z.2, 4A090.b or “software” specified by 4D001 (for 4A003.z.1.b, z.2.b, 4A004.z.2, and 4A005.z.2), or 4D090.b","To or within the United Arab Emirates or destinations specified in Country Groups D:1, D:4, and D:5 of supplement no. 1 to part 740 of the EAR, excluding any destination also specified in Country Groups A:5 or A:6. See § 742.6(a)(6)(iii)(B) of the EAR.",,,,False,False
+4E001,5,CC,Crime control,CC applies to “technology” for computerized finger-print equipment controlled by 4A003 for CC reasons,CC Column 1.,CC1,CC,1,True,False
+4E001,6,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+4E091,1,RS,Regional stability,RS applies entire entry,To or within any destination worldwide. See § 742.6(a)(13).,,,,False,True
+4E091,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+4E906,1,NS,National security,NS applies to entire entry,Worldwide control. See § 742.4(a)(5) and (b)(10) of the EAR.,,,,False,True
+4E906,2,RS,Regional stability,RS applies to the entire entry,Worldwide control. See § 742.6(a)(10) and (b)(11) of the EAR.,,,,False,True
+4E906,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+4E980,1,CC,Crime control,CC applies to entire entry,CC Column 1,CC1,CC,1,True,True
+4E980,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+4E992,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+4E993,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+5A001,1,NS,National security,"NS applies to 5A001.a, b.5, .e, .f.3 and .h",NS Column 1.,NS1,NS,1,True,False
+5A001,2,NS,National security,"NS applies to 5A001.b (except .b.5), .c, .d, .f (except f.3), .g, and .j",NS Column 2.,NS2,NS,2,True,False
+5A001,3,SL,Surreptitious listening,SL applies to 5A001.f.1,"A license is required for all destinations, as specified in § 742.13 of the EAR. Accordingly, a column specific to this control does not appear on the Commerce Country Chart (Supplement No. 1 to Part 738 of the EAR). Note to SL paragraph: This licensing requirement does not supersede, nor does it implement, construe or limit the scope of any criminal statute, including, but not limited to the Omnibus Safe Streets Act of 1968, as amended.",,,,False,False
+5A001,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+5A101,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+5A101,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+5A980,1,SL,Surreptitious listening,"SL and AT apply to entire entry. A license is required for all destinations, as specified in § 742.13 of the EAR. Accordingly, a column specific to this control does not appear on the Commerce Country Chart (Supplement No. 1 to Part 738 of the EAR).",,,,,False,True
+5A991,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+5B001,1,NS,National security,NS applies to entire entry,NS Column 2.,NS2,NS,2,True,True
+5B001,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+5B991,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+5C991,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+5D001,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+5D001,2,SL,Surreptitious listening,"SL applies to the entire entry as applicable for equipment, functions, features, or characteristics controlled by 5A001.f.1","A license is required for all destinations, as specified in § 742.13 of the EAR. Accordingly, a column specific to this control does not appear on the Commerce Country Chart (Supplement No. 1 to Part 738 of the EAR).",,,,False,True
+5D001,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+5D101,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+5D101,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+5D980,1,SL,Surreptitious listening,"SL and AT apply to entire entry. A license is required for all destinations, as specified in § 742.13 of the EAR. Accordingly, a column specific to this control does not appear on the Commerce Country Chart (Supplement No. 1 to Part 738 of the EAR).",,,,,False,True
+5D991,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+5E001,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+5E001,2,SL,Surreptitious listening,"SL applies to “technology” for the “development” or “production” of equipment, functions or features controlled by 5A001.f.1, or for the “development” or “production” of “software” controlled by ECCN 5D001.a (for 5A001.f.1)","A license is required for all destinations, as specified in § 742.13 of the EAR. Accordingly, a column specific to this control does not appear on the Commerce Country Chart (Supplement No. 1 to Part 738 of the EAR). Note to SL paragraph: This licensing requirement does not supersede, implement, construe or limit the scope of any criminal statute, including, but not limited to, the Omnibus Safe Streets Act of 1968, as amended.",,,,False,False
+5E001,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+5E101,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+5E101,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+5E980,1,SL,Surreptitious listening,"SL and AT apply to entire entry. A license is required for all destinations, as specified in § 742.13 of the EAR. Accordingly, a column specific to this control does not appear on the Commerce Country Chart (Supplement No. 1 to Part 738 of the EAR).",,,,,False,True
+5E991,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+5A002,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+5A002,2,RS,Regional stability,"RS applies to items controlled by 5A002.z.1.a, z.2.a, z.3.a, z.4.a, z.5.a",To or within any destination worldwide. See § 742.6(a)(6)(iii)(A) of the EAR.,,,,False,False
+5A002,3,RS,Regional stability,"RS applies to items controlled by 5A002.z.1.b, z.2.b, z.3.b, z.4.b, z.5.b","To or within the United Arab Emirates or destinations specified in Country Groups D:1, D:4, and D:5 of supplement no. 1 to part 740 of the EAR, excluding any destination also specified in Country Groups A:5 or A:6. See § 742.6(a)(6)(iii)(B) of the EAR.",,,,False,False
+5A002,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+5A002,5,EI,Encryption items,EI applies to entire entry,Refer to § 742.15 of the EAR.,,,,False,True
+5A992,1,RS,Regional stability,RS applies to items controlled by 5A992.z.1,To or within any destination worldwide. See § 742.6(a)(6)(iii)(A) of the EAR.,,,,False,False
+5A992,2,RS,Regional stability,RS applies to items controlled by 5A992.z.2,"To or within the United Arab Emirates or destinations specified in Country Groups D:1, D:4, and D:5 of supplement no. 1 to part 740 of the EAR, excluding any destination also specified in Country Groups A:5 or A:6. See § 742.6(a)(6)(iii)(B) of the EAR.",,,,False,False
+5A992,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+5A003,1,NS,National security,NS applies to entire entry,NS Column 2.,NS2,NS,2,True,True
+5A003,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+5A004,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+5A004,2,RS,Regional stability,"RS applies to items controlled by 5A004.z.1.a, z.2.a",To or within any destination worldwide. See § 742.6(a)(6)(iii)(A) of the EAR.,,,,False,False
+5A004,3,RS,Regional stability,"RS applies to items controlled by 5A004.z.1.b, z.2.b","To or within the United Arab Emirates or destinations specified in Country Groups D:1, D:4, and D:5 of supplement no. 1 to part 740 of the EAR, excluding any destination also specified in Country Groups A:5 or A:6. See § 742.6(a)(6)(iii)(B) of the EAR.",,,,False,False
+5A004,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+5A004,5,EI,Encryption items,EI applies to entire entry,Refer to § 742.15 of the EAR.,,,,False,True
+5B002,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+5B002,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+5D002,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+5D002,2,RS,Regional stability,"RS applies to “software” controlled by 5D002.z.1.a, z.2.a, z.3.a, z.4.a, z.5.a, z.6.a, z.7.a, z.8.a, and z.9.a",To or within any destination worldwide. See § 742.6(a)(6)(iii)(A) of the EAR.,,,,False,False
+5D002,3,RS,Regional stability,"RS applies to “software” controlled by 5D002.z.1.b, z.2.b, z.3.b, z.4.b, z.5.b, z.6.b, z.7.b, z.8.b, and z.9.b","To or within the United Arab Emirates or destinations specified in Country Groups D:1, D:4, and D:5 of supplement no. 1 to part 740 of the EAR, excluding any destination also specified in Country Groups A:5 or A:6. See § 742.6(a)(6)(iii)(B) of the EAR.",,,,False,False
+5D002,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+5D002,5,EI,Encryption items,"EI applies to “software” in 5D002.a.1, a.3, .b, c.1 and c.3, for commodities or “software” controlled for EI reasons in ECCN 5A002, 5A004 or 5D002","Refer to § 742.15 of the EAR. Note: Encryption software is controlled because of its functional capacity, and not because of any informational value of such software; such software is not accorded the same treatment under the EAR as other “software'; and for export licensing purposes, encryption software is treated under the EAR in the same manner as a commodity included in ECCN 5A002.",,,,False,False
+5D992,1,RS,Regional stability,RS applies to “software” controlled by 5D992.z.1,To or within any destination worldwide. See § 742.6(a)(6)(iii)(A) of the EAR.,,,,False,False
+5D992,2,RS,Regional stability,RS applies to “software” controlled by 5D992.z.2,"To or within the United Arab Emirates or destinations specified in Country Groups D:1, D:4, and D:5 of supplement no. 1 to part 740 of the EAR, excluding any destination also specified in Country Groups A:5 or A:6. See § 742.6(a)(6)(iii)(B) of the EAR.",,,,False,False
+5D992,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+5E002,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+5E002,2,RS,Regional stability,"RS applies to “technology” for commodities controlled by 5A002.z.1.a, z.2.a, z.3.a, z.4.a, z.5.a or 5A004.z.1.a, z.2.a or “software” specified by 5D002 (for 5A002.z.1.a, z.2.a, z.3.a, z.4.a, z.5.a or 5A004.z.1.a, z.2.a commodities)",To or within any destination worldwide. See § 742.6(a)(6)(iii)(A) of the EAR.,,,,False,False
+5E002,3,RS,Regional stability,"RS applies to “technology” for commodities controlled by 5A002.z.1.b, z.2.b, z.3.b, z.4.b, z.5.b or 5A004.z.1.b, z.2.b or “software” specified by 5D002 (for 5A002.z.1.b, z.2.b, z.3.b, z.4.b, z.5.b or 5A004.z.1.b, z.2.b commodities)","To or within the United Arab Emirates or destinations specified in Country Groups D:1, D:4, and D:5 of supplement no. 1 to part 740 of the EAR, excluding any destination also specified in Country Groups A:5 or A:6. See § 742.6(a)(6)(iii)(B) of the EAR.",,,,False,False
+5E002,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+5E002,5,EI,Encryption items,"EI applies to “technology” in 5E002.a for commodities or “software” controlled for EI reasons in ECCNs 5A002, 5A004 or 5D002, and to “technology” in 5E002.b",Refer to § 742.15 of the EAR.,,,,False,False
+5E992,1,RS,Regional stability,RS applies to “technology” for commodities controlled by 5A992.z.1 or “software” controlled by 5D992.z.1,To or within any destination worldwide. See § 742.6(a)(6)(iii)(A) of the EAR.,,,,False,False
+5E992,2,RS,Regional stability,RS applies to “technology” for commodities controlled by 5A992.z.2 or “software” controlled by 5D992.z.2,"To or within the United Arab Emirates or destinations specified in Country Groups D:1, D:4, and D:5 of supplement no. 1 to part 740 of the EAR, excluding any destination also specified in Country Groups A:5 or A:6. See § 742.6(a)(6)(iii)(B) of the EAR.",,,,False,False
+5E992,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+6A001,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+6A001,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6A002,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+6A002,2,MT,Missile technology,"MT applies to optical detectors in 6A002.a.1, or a.3 that are “specially designed” or modified to protect “missiles” against nuclear effects (e.g., Electromagnetic Pulse (EMP), X-rays, combined blast and thermal effects), and usable for “missiles”",MT Column 1,MT1,MT,1,True,False
+6A002,3,RS,Regional stability,"RS applies to 6A002.a.1, a.2, a.3 (except a.3.d.2.a and a.3.e for lead selenide based focal plane arrays (FPAs)), .c, and .f.",RS Column 1,RS1,RS,1,True,False
+6A002,4,CC,Crime control,CC applies to police-model infrared viewers in 6A002.c,CC Column 1,CC1,CC,1,True,False
+6A002,5,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6A002,6,UN,United Nations embargo,"UN applies to 6A002.a.1, a.2, a.3 and .c",See § 746.1(b) for UN controls,,,,False,False
+6A003,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+6A003,2,NP,Nuclear nonproliferation,NP applies to cameras controlled by 6A003.a.3 or a.4 and to plug-ins in 6A003.a.6 for cameras controlled by 6A003.a.3 or a.4,NP Column 1,NP1,NP,1,True,False
+6A003,3,RS,Regional stability,"RS applies to 6A003.b.3, 6A003.b.4.a, 6A003.b.4.c and to items controlled in 6A003.b.4.b that have a frame rate greater than 60 Hz or that incorporate a focal plane array with more than 111,000 elements, or to items in 6A003.b.4.b when being exported or reexported to be embedded in a civil product. (But see § 742.6(a)(2)(iii) and (v) for certain exemptions)",RS Column 1,RS1,RS,1,True,False
+6A003,4,RS,Regional stability,"RS applies to items controlled in 6A003.b.4.b that have a frame rate of 60 Hz or less and that incorporate a focal plane array with not more than 111,000 elements if not being exported or reexported to be embedded in a civil product",RS Column 2,RS2,RS,2,True,False
+6A003,5,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6A003,6,UN,United Nations embargo,UN applies to 6A003.b.3 and b.4,See § 746.1(b) for UN controls,,,,False,False
+6A004,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+6A004,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6A005,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+6A005,2,NP,Nuclear nonproliferation,"NP applies to lasers controlled by 6A005.a.2, a.3, a.4, b.2.b, b.3, b.4, b.6.c, c.1.b, c.2.b, d.2, d.3.c, or d.4.c that meet or exceed the technical parameters described in 6A205",NP Column 1,NP1,NP,1,True,False
+6A005,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6A006,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+6A006,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6A007,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+6A007,2,MT,Missile technology,MT applies to 6A007.b and .c when the accuracies in 6A007.b.1 and b.2 are met or exceeded,MT Column 1,MT1,MT,1,True,False
+6A007,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6A008,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+6A008,2,MT,Missile technology,MT applies to items that are designed for airborne applications and that are usable in systems controlled for MT reasons,MT Column 1,MT1,MT,1,True,False
+6A008,3,RS,Regional stability,RS applies to 6A008.j.1,RS Column 1,RS1,RS,1,True,False
+6A008,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6A102,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+6A102,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6A107,1,MT,Missile technology,MT applies to entire entry,MT Column 1.,MT1,MT,1,True,True
+6A107,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+6A108,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+6A108,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6A202,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+6A202,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6A203,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1.,NP1,NP,1,True,True
+6A203,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+6A205,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+6A205,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6A225,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+6A225,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6A226,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+6A226,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6A293,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+6A293,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6A991,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 2.,AT2,AT,2,True,True
+6A991,2,,,Russian industry sector sanctions apply to entire entry,See § 746.8 for specific license requirements and license review policy.,,,,False,True
+6A992,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+6A992,2,RS,Regional stability,RS applies to entire entry. A license is required for items controlled by this entry for export or reexport to Iraq or transfer within Iraq for regional stability reasons. The Commerce Country Chart is not designed to determine RS license requirements for this entry. See §§ 742.6 and 746.3 of the EAR for additional information.,,,,,False,True
+6A993,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+6A994,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6A995,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6A996,1,RS,Regional stability,RS applies to entire entry.,A license is required for items controlled by this entry for export or reexport to Pakistan or transfer within Pakistan for regional stability reasons. The Commerce Country Chart is not designed to determine RS license requirements for this entry. See § 742.6(a)(12) of the EAR for additional information.,,,,False,True
+6A996,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+6A997,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6A998,1,RS,Regional stability,RS applies to 6A998.b,RS Column 1,RS1,RS,1,True,False
+6A998,2,RS,Regional stability,RS applies to 6A998.c,RS Column 2,RS2,RS,2,True,False
+6A998,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6A999,1,RS,Regional stability,RS applies to 6A999.c,RS Column 2.,RS2,RS,2,True,False
+6A999,2,AT,Anti-terrorism,AT applies to entire entry,A license is required for items controlled by this entry to North Korea for anti-terrorism reasons. The Commerce Country Chart is not designed to determine AT licensing requirements for this entry. See § 742.19 of the EAR for additional information.,,,,False,True
+6B002,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+6B002,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6B004,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+6B004,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6B007,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+6B007,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6B008,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+6B008,2,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+6B008,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6B108,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+6B108,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6B619,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+6B619,2,RS,Regional stability,RS applies to entire entry,RS Column 1.,RS1,RS,1,True,True
+6B619,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+6B619,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls.,,,,False,True
+6B995,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6C002,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+6C002,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6C004,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+6C004,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6C005,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+6C005,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6C992,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6C994,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6D001,1,NS,National security,"NS applies to “software” for equipment controlled by 6A004, 6A005, 6A008 or 6B008",NS Column 1.,NS1,NS,1,True,False
+6D001,2,MT,Missile technology,MT applies to “software” for equipment controlled by 6A008 or 6B008 for MT reasons,MT Column 1.,MT1,MT,1,True,False
+6D001,3,RS,Regional stability,RS applies to “software” for equipment controlled by 6A008.j.1,RS Column 1.,RS1,RS,1,True,False
+6D001,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+6D002,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+6D002,2,MT,Missile technology,MT applies to “software” for equipment controlled by 6A008 or 6B008 for MT reasons,MT Column 1.,MT1,MT,1,True,False
+6D002,3,RS,Regional stability,RS applies to “software” for equipment controlled by 6A008.j.1,RS Column 1.,RS1,RS,1,True,False
+6D002,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+6D003,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+6D003,2,RS,Regional stability,RS applies to paragraph c,RS Column 1,RS1,RS,1,True,False
+6D003,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6D102,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+6D102,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6D103,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+6D103,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6D201,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+6D201,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6D619,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+6D619,2,RS,Regional stability,RS applies to entire entry,RS Column 1.,RS1,RS,1,True,True
+6D619,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+6D619,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls.,,,,False,True
+6D991,1,RS,Regional stability,"RS applies to “software” for commodities controlled by 6A002, 6A003, or 6A998.b",RS Column 1,RS1,RS,1,True,False
+6D991,2,RS,Regional stability,RS applies to “software” for commodities controlled by 6A998.c,RS Column 2,RS2,RS,2,True,False
+6D991,3,AT,Anti-terrorism,"AT applies to entire entry, except “software” for commodities controlled by 6A991",AT Column 1,AT1,AT,1,True,True
+6D991,4,AT,Anti-terrorism,AT applies to “software” for commodities controlled by 6A991,AT Column 2,AT2,AT,2,True,False
+6D992,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6D993,1,RS,Regional stability,RS applies to 6D993.c,RS Column 1,RS1,RS,1,True,False
+6D993,2,RS,Regional stability,RS applies to 6D993.b,RS Column 2,RS2,RS,2,True,False
+6D993,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6E001,1,NS,National security,"NS applies to “technology” for items controlled by 6A001 to 6A008, 6B002 to 6B008, 6C002 to 6C005, or 6D001 to 6D003",NS Column 1,NS1,NS,1,True,False
+6E001,2,MT,Missile technology,"MT applies to “technology” for items controlled by 6A002, 6A007, 6A008, 6A102, 6A107, 6A108, 6B008, 6B108, 6D001, 6D002, 6D102 or 6D103 for MT reasons",MT Column 1,MT1,MT,1,True,False
+6E001,3,NP,Nuclear nonproliferation,"NP applies to “technology” for items controlled by 6A003, 6A005, 6A202, 6A203, 6A205, 6A225, 6A226, 6D001, or 6D201 for NP reasons",NP Column 1,NP1,NP,1,True,False
+6E001,4,RS,Regional stability,"RS applies to “technology” for items controlled by 6A002.a.1, .a.2, .a.3, .c, or .f, 6A003.b.3 or .b.4, or 6A008.j.1",RS Column 1,RS1,RS,1,True,False
+6E001,5,CC,Crime control,CC applies to “technology” for equipment controlled by 6A002 for CC reasons,CC Column 1,CC1,CC,1,True,False
+6E001,6,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6E001,7,UN,United Nations embargo,UN applies to “technology” for equipment controlled by 6A002 or 6A003 for UN reasons,See § 746.1(b) for UN controls,,,,False,False
+6E002,1,NS,National security,"NS applies to “technology” for equipment controlled by 6A001 to 6A008, 6B002 to 6B008, or 6C002 to 6C005",NS Column 1,NS1,NS,1,True,False
+6E002,2,MT,Missile technology,"MT applies to “technology” for equipment controlled by 6A002, 6A007, 6A008, 6A102, 6A107, 6A108, 6B008, or 6B108 for MT reasons",MT Column 1,MT1,MT,1,True,False
+6E002,3,NP,Nuclear nonproliferation,"NP applies to “technology” for items controlled by 6A003, 6A005, 6A202, 6A203, 6A205, 6A225 or 6A226 for NP reasons",NP Column 1,NP1,NP,1,True,False
+6E002,4,RS,Regional stability,"RS applies to “technology” for items controlled by 6A002.a.1, .a.2, .a.3, .c, or .f, 6A003.b.3 or .b.4, or 6A008.j.1",RS Column 1,RS1,RS,1,True,False
+6E002,5,CC,Crime control,CC applies to “technology” for equipment controlled by 6A002 for CC reasons,CC Column 1,CC1,CC,1,True,False
+6E002,6,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6E002,7,UN,United Nations embargo,UN applies to “technology” for equipment controlled by 6A002 or 6A003 for UN reasons,See § 746.1(b) for UN controls,,,,False,False
+6E003,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+6E003,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6E101,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+6E101,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6E201,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+6E201,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6E202,1,NP,Nuclear nonproliferation,NP applies to entire entry,NP Column 1,NP1,NP,1,True,True
+6E202,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6E619,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+6E619,2,RS,Regional stability,RS applies to entire entry,RS Column 1.,RS1,RS,1,True,True
+6E619,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+6E619,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls.,,,,False,True
+6E991,1,RS,Regional stability,"RS applies to “technology” for equipment controlled by 6A998.b, 6A998.c and 6A999.c",RS Column 1,RS1,RS,1,True,False
+6E991,2,AT,Anti-terrorism,"AT applies to entire entry, except “technology” for equipment controlled by 6A991",AT Column 1,AT1,AT,1,True,True
+6E991,3,AT,Anti-terrorism,AT applies to “technology” for equipment controlled by 6A991,AT Column 2,AT2,AT,2,True,False
+6E992,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+6E993,1,RS,Regional stability,RS applies to 6E993.e,RS Column 1,RS1,RS,1,True,False
+6E993,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+7A001,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+7A001,2,MT,Missile technology,MT applies to commodities that meet or exceed the parameters of 7A101,MT Column 1.,MT1,MT,1,True,False
+7A001,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+7A002,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+7A002,2,MT,Missile technology,MT applies to commodities that meet or exceed the parameters of 7A102,MT Column 1,MT1,MT,1,True,False
+7A002,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+7A003,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+7A003,2,MT,Missile technology,MT applies to commodities in 7A003.d that meet or exceed the parameters of 7A103,MT Column 1,MT1,MT,1,True,False
+7A003,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+7A004,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+7A004,2,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+7A004,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+7A005,1,NS,National security,NS applies to 7A005.b,NS Column 1,NS1,NS,1,True,False
+7A005,2,MT,Missile technology,MT applies to commodities in 7A005.b that meet or exceed the parameters of 7A105,MT Column 1,MT1,MT,1,True,False
+7A005,3,AT,Anti-terrorism,AT applies to 7A005.b,AT Column 1,AT1,AT,1,True,False
+7A006,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+7A006,2,MT,Missile technology,MT applies to commodities in this entry that meet or exceed the parameters of 7A106,MT Column 1,MT1,MT,1,True,False
+7A006,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+7A008,1,NS,National security,NS applies to entire entry,NS Column 2.,NS2,NS,2,True,True
+7A008,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+7A101,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+7A101,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+7A102,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+7A102,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+7A103,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+7A103,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+7A104,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+7A104,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+7A105,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+7A105,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+7A107,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+7A107,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+7A116,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+7A116,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+7A611,1,NS,National security,NS applies to entire entry except 7A611.y,NS Column 1.,NS1,NS,1,True,True
+7A611,2,MT,Missile technology,MT applies to commodities in 7A611.a that meet or exceed the parameters in 7A103.b or .c,MT Column 1.,MT1,MT,1,True,False
+7A611,3,RS,Regional stability,RS applies to entire entry except 7A611.y,RS Column 1.,RS1,RS,1,True,True
+7A611,4,RS,Regional stability,RS applies to 7A611.y,"China, Russia, or Venezuela (see § 742.6(a)(7)).",,,,False,False
+7A611,5,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+7A611,6,UN,United Nations embargo,UN applies to entire entry except 7A611.y,See § 746.1(b) for UN controls.,,,,False,True
+7A994,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+7B001,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+7B001,2,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+7B001,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+7B002,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+7B002,2,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+7B002,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+7B003,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+7B003,2,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+7B003,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+7B101,1,MT,Missile technology,MT applies to entire entry,MT Column 1.,MT1,MT,1,True,True
+7B101,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+7B102,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+7B102,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+7B611,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+7B611,2,MT,Missile technology,MT applies to 7B611.a commodities “specially designed” for 7A611.a commodities controlled for MT reasons,MT Column 1.,MT1,MT,1,True,False
+7B611,3,RS,Regional stability,RS applies to entire entry,RS Column 1.,RS1,RS,1,True,True
+7B611,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+7B611,5,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls.,,,,False,True
+7B994,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+7D001,1,NS,National security,"NS applies to “software” for equipment controlled by 7A001 to 7A004, 7A006, 7A008, 7B001, 7B002 or 7B003",NS Column 1.,NS1,NS,1,True,False
+7D001,2,MT,Missile technology,MT applies to “software” for equipment controlled for MT reasons. MT does not apply to “software” for equipment controlled by 7A008,MT Column 1.,MT1,MT,1,True,False
+7D001,3,RS,Regional stability,"RS applies to “software” for inertial navigation systems and inertial equipment, and “components” therefor, for “9A991.b aircraft”",RS Column 1.,RS1,RS,1,True,False
+7D001,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+7D002,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+7D002,2,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+7D002,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+7D003,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+7D003,2,MT,Missile technology,MT applies to “software” for equipment controlled for MT reasons. MT does not apply to “software” for equipment controlled by 7A008,MT Column 1.,MT1,MT,1,True,False
+7D003,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+7D004,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+7D004,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+7D005,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+7D005,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+7D101,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+7D101,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+7D102,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+7D102,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+7D611,1,NS,National security,NS applies to entire entry except 7D611.y,NS Column 1.,NS1,NS,1,True,True
+7D611,2,MT,Missile technology,MT applies to 7D611.a “software” “specially designed” for 7A611.a commodities controlled for MT reasons,MT Column 1.,MT1,MT,1,True,False
+7D611,3,RS,Regional stability,RS applies to entire entry except 7D611.y,RS Column 1.,RS1,RS,1,True,True
+7D611,4,RS,Regional stability,RS applies to 7D611.y,"China, Russia, or Venezuela (see § 742.6(a)(7)).",,,,False,False
+7D611,5,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+7D611,6,UN,United Nations embargo,UN applies to entire entry except 7D611.y,See § 746.1(b) for UN controls.,,,,False,True
+7D994,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+7E001,1,NS,National security,"NS applies to “technology” for items controlled by 7A001 to 7A004, 7A006, 7A008, 7B001 to 7B003, 7D001 to 7D005",NS Column 1,NS1,NS,1,True,False
+7E001,2,MT,Missile technology,"MT applies to technology for equipment controlled for MT reasons. MT does not apply to “technology” for equipment controlled by 7A008. MT does apply to “technology” for equipment specified in 7A001, 7A002 or 7A003.d that meets or exceeds parameters of 7A101, 7A102 or 7A103",MT Column 1,MT1,MT,1,True,False
+7E001,3,RS,Regional stability,"RS applies to “technology” for inertial navigation systems or inertial equipment, and “components” therefor, for 9A991.b aircraft",RS Column 1,RS1,RS,1,True,False
+7E001,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+7E002,1,NS,National security,"NS applies to “technology” for equipment controlled by 7A001 to 7A004, 7A006, 7A008 or 7B001 to 7B003",NS Column 1.,NS1,NS,1,True,False
+7E002,2,MT,Missile technology,"MT applies to technology for equipment controlled for MT reasons. MT does not apply to “technology” for equipment controlled by 7A008. MT does apply to “technology” for equipment specified in 7A001, 7A002 or 7A003.d that meets or exceeds parameters of 7A101, 7A102 or 7A103",MT Column 1.,MT1,MT,1,True,False
+7E002,3,RS,Regional stability,"RS applies to “technology” for inertial navigation systems or inertial equipment, and “components” therefor, for 9A991.b aircraft",RS Column 1.,RS1,RS,1,True,False
+7E002,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+7E003,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+7E003,2,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+7E003,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+7E004,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+7E004,2,MT,Missile technology,MT applies to “technology” for equipment or systems controlled for MT reasons,MT Column 1,MT1,MT,1,True,False
+7E004,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+7E101,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+7E101,2,RS,Regional stability,"RS applies to “technology” required for the use of inertial navigation systems, or inertial equipment, or “specially designed” “parts” and “components” therefor, “specially designed” for 9A991.b aircraft",RS Column 1,RS1,RS,1,True,False
+7E101,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+7E102,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+7E102,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+7E611,1,NS,National security,NS applies to entire entry except 7E611.y,NS Column 1.,NS1,NS,1,True,True
+7E611,2,MT,Missile technology,"MT applies to “technology” in 7E611.a if “required” for items controlled for MT reasons in 7A611.a, 7B611.a, or 7D611.a",MT Column 1.,MT1,MT,1,True,False
+7E611,3,RS,Regional stability,RS applies to entire entry except 7E611.y,RS Column 1.,RS1,RS,1,True,True
+7E611,4,RS,Regional stability,RS applies to 7E611.y,"China, Russia, or Venezuela (see § 742.6(a)(7)).",,,,False,False
+7E611,5,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+7E611,6,UN,United Nations embargo,UN applies to entire entry except 7E611.y,See § 746.1(b) for UN controls.,,,,False,True
+7E994,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+8A001,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+8A001,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+8A002,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+8A002,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+8A609,1,NS,National security,"NS applies to entire entry, except 8A609.y",NS Column 1.,NS1,NS,1,True,True
+8A609,2,RS,Regional stability,"RS applies to entire entry, except 8A609.y",RS Column 1.,RS1,RS,1,True,True
+8A609,3,RS,Regional stability,RS applies to 8A609.y,"China, Russia, or Venezuela (see § 742.6(a)(7)).",,,,False,False
+8A609,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+8A609,5,UN,United Nations embargo,"UN applies to entire entry, except 8A609.y",See § 746.1(b) for UN controls.,,,,False,True
+8A620,1,NS,National security,"NS applies to entire entry, except 8A620. b and .y",NS Column 1.,NS1,NS,1,True,True
+8A620,2,RS,Regional stability,"RS applies to entire entry, except 8A620.y",RS Column 1.,RS1,RS,1,True,True
+8A620,3,RS,Regional stability,RS applies to 8A620.y,"China, Russia, or Venezuela (see § 742.6(a)(7)).",,,,False,False
+8A620,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+8A620,5,UN,United Nations embargo,"UN applies to entire entry, except 8A620.y",See § 746.1(b) for UN controls.,,,,False,True
+8A992,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+8A992,2,,,Russian industry sector sanctions apply to entire entry,See § 746.8 for specific license requirements and license review policy.,,,,False,True
+8B001,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+8B001,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+8B609,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+8B609,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+8B609,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+8B609,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls,,,,False,True
+8B620,1,NS,National security,"NS applies to entire entry, except 8B620.b",NS Column 1,NS1,NS,1,True,True
+8B620,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+8B620,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+8B620,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls,,,,False,True
+8C001,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+8C001,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+8C609,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+8C609,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+8C609,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+8C609,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls,,,,False,True
+8D001,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+8D001,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+8D002,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+8D002,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+8D609,1,NS,National security,"NS applies to entire entry, except 8D609.y",NS Column 1.,NS1,NS,1,True,True
+8D609,2,RS,Regional stability,"RS applies to entire entry, except 8D609.y",RS Column 1.,RS1,RS,1,True,True
+8D609,3,RS,Regional stability,RS applies to 8D609.y,"China, Russia, or Venezuela (see § 742.6(a)(7)).",,,,False,False
+8D609,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+8D609,5,UN,United Nations embargo,"UN applies to entire entry, except 8D609.y",See § 746.1(b) for UN controls.,,,,False,True
+8D620,1,NS,National security,"NS applies to entire entry, except 8D620.b and .y",NS Column 1.,NS1,NS,1,True,True
+8D620,2,RS,Regional stability,"RS applies to entire entry, except 8D620.y",RS Column 1.,RS1,RS,1,True,True
+8D620,3,RS,Regional stability,RS applies to 8D620.y,"China, Russia, or Venezuela (see § 742.6(a)(7)).",,,,False,False
+8D620,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+8D620,5,UN,United Nations embargo,"UN applies to entire entry, except 8D620.y",See § 746.1(b) for UN controls.,,,,False,True
+8D992,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+8D999,1,,,Russian industry sector sanctions apply to entire entry,See § 746.8 for specific license requirements and license review policy.,,,,False,True
+8E001,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+8E001,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+8E002,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+8E002,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+8E609,1,NS,National security,"NS applies to entire entry, except 8E609.y",NS Column 1.,NS1,NS,1,True,True
+8E609,2,RS,Regional stability,"RS applies to entire entry, except 8E609.y",RS Column 1.,RS1,RS,1,True,True
+8E609,3,RS,Regional stability,RS applies to 8E609.y,"China, Russia, or Venezuela (see § 742.6(a)(7)).",,,,False,False
+8E609,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+8E609,5,UN,United Nations embargo,"UN applies to entire entry, except 8E609.y",See § 746.1(b) for UN controls.,,,,False,True
+8E620,1,NS,National security,"NS applies to entire entry, except 8E620.b and .y",NS Column 1.,NS1,NS,1,True,True
+8E620,2,RS,Regional stability,"RS applies to entire entry, except 8E620.y",RS Column 1.,RS1,RS,1,True,True
+8E620,3,RS,Regional stability,RS applies to 8E620.y,"China, Russia, or Venezuela (see § 742.6(a)(7)).",,,,False,False
+8E620,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+8E620,5,UN,United Nations embargo,"UN applies to entire entry, except 8E620.y",See § 746.1(b) for UN controls.,,,,False,True
+8E992,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9A001,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+9A001,2,MT,Missile technology,MT applies to only to those engines that meet the characteristics listed in 9A101,MT Column 1,MT1,MT,1,True,False
+9A001,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9A002,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+9A002,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9A003,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+9A003,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9A004,1,NS,National security,"NS applies to 9A004 .g, .r, .u, and .w",NS Column 1.,NS1,NS,1,True,False
+9A004,2,NS,National security,"NS applies to 9A004.s, .v, and .x",NS Column 2.,NS2,NS,2,True,False
+9A004,3,RS,Regional stability,RS applies to 9A004.y,"China, Russia, or Venezuela (see § 742.6(a)(7)).",,,,False,False
+9A004,4,AT,Anti-terrorism,"AT applies to 9A004.g, .s, .u, .v, .w, .x, and .y",AT Column 1.,AT1,AT,1,True,False
+9A012,1,NS,National security,"NS applies to entire entry, except .a.1",NS Column 1.,NS1,NS,1,True,True
+9A012,2,MT,Missile technology,"MT applies to “Unmanned Aerial Vehicles” (“UAVs”) and Remotely Piloted Vehicles (RPVs) that are capable of a maximum range of at least 300 kilometers (km), regardless of payload, and “UAVs” that meet the requirements of 9A120",MT Column 1.,MT1,MT,1,True,False
+9A012,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+9A101,1,MT,Missile technology,MT applies to entire entry,MT Column 1.,MT1,MT,1,True,True
+9A101,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+9A102,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+9A102,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9A106,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+9A106,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9A110,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+9A110,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9A115,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+9A115,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9A120,1,MT,Missile technology,MT applies to entire entry,MT Column 1.,MT1,MT,1,True,True
+9A120,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+9A515,1,NS,National security,"NS applies to entire entry, except .e, .x, and .y",NS Column 1.,NS1,NS,1,True,True
+9A515,2,RS,Regional stability,"RS applies to entire entry, except .e, .x, and .y",RS Column 1.,RS1,RS,1,True,True
+9A515,3,MT,Missile technology,"MT applies to microcircuits in 9A515.d and 9A515.e.2 when “usable in” “missiles” for protecting “missiles” against nuclear effects (e.g., Electromagnetic Pulse (EMP), X-rays, combined blast and thermal effects). MT also applies to 9A515.h when the total impulse capacity is equal to or greater than 8.41 × 105 newton seconds",MT Column 1.,MT1,MT,1,True,False
+9A515,4,NS,National security,NS applies to 9A515.x,NS Column 2.,NS2,NS,2,True,False
+9A515,5,RS,Regional stability,RS applies to 9A515.e and .x,RS Column 2.,RS2,RS,2,True,False
+9A515,6,RS,Regional stability,RS applies to 9A515.y,"China, Russia or Venezuela (see § 742.6(a)(7)).",,,,False,False
+9A515,7,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+9A604,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+9A604,2,RS,Regional stability,RS applies to entire entry,RS Column 1.,RS1,RS,1,True,True
+9A604,3,MT,Missile technology,"MT applies to 9A604.c, .d, and .f",MT Column 1.,MT1,MT,1,True,False
+9A604,4,RS,Regional stability,RS applies to 9A604.y,"China, Russia, or Venezuela (see § 742.6(a)(7)).",,,,False,False
+9A604,5,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+9A604,6,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls.,,,,False,True
+9A610,1,NS,National security,NS applies to entire entry except: 9A610.b; parts and components controlled in 9A610.x if being exported or reexported for use in an aircraft controlled in 9A610.b; and 9A610.y,NS Column 1.,NS1,NS,1,True,True
+9A610,2,RS,Regional stability,RS applies to entire entry except: 9A610.b; parts and components controlled in 9A610.x if being exported or reexported for use in an aircraft controlled in 9A610.b; and 9A610.y,RS Column 1.,RS1,RS,1,True,True
+9A610,3,RS,Regional stability,RS applies to 9A610.y,"China, Russia, or Venezuela (see § 742.6(a)(7)).",,,,False,False
+9A610,4,MT,Missile technology,"MT applies to 9A610.t, .u, .v, and .w and to “Unmanned Aerial Vehicles” (“UAVs”) and Remotely Piloted Vehicles (RPVs) in 9A610.a that are capable of a maximum range of at least 300 kilometers (km), regardless of payload",MT Column 1.,MT1,MT,1,True,False
+9A610,5,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+9A610,6,UN,United Nations embargo,UN applies to entire entry except 9A610.y,See § 746.1(b) for UN controls.,,,,False,True
+9A619,1,NS,National security,NS applies to entire entry except 9A619.y,NS Column 1.,NS1,NS,1,True,True
+9A619,2,RS,Regional stability,RS applies to entire entry except 9A619.y,RS Column 1.,RS1,RS,1,True,True
+9A619,3,RS,Regional stability,RS applies to 9A619.y,"China, Russia, or Venezuela (see § 742.6(a)(7)).",,,,False,False
+9A619,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+9A619,5,UN,United Nations embargo,UN applies to entire entry except 9A619.y,See § 746.1(b) for UN controls.,,,,False,True
+9A620,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+9A620,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+9A620,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9A620,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls,,,,False,True
+9A980,1,CC,Crime control,CC applies to entire entry,CC Column 1,CC1,CC,1,True,True
+9A990,1,AT,Anti-terrorism,AT applies to entire entry except 9A990.a,AT Column 1.,AT1,AT,1,True,True
+9A990,2,AT,Anti-terrorism,AT applies to 9A990.a only,AT Column 2.,AT2,AT,2,True,False
+9A991,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+9A991,2,UN,United Nations embargo,UN applies to 9A991.a,See § 746.1(b) for UN controls.,,,,False,False
+9A992,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9B001,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+9B001,2,MT,Missile technology,MT applies to equipment for engines controlled under 9A001 for MT reasons and for engines controlled under 9A101,MT Column 1.,MT1,MT,1,True,False
+9B001,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+9B002,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+9B002,2,MT,Missile technology,MT applies to equipment for engines controlled under 9A001 for MT reasons and for engines controlled under 9A101,MT Column 1,MT1,MT,1,True,False
+9B002,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9B003,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+9B003,2,MT,Missile technology,MT applies to equipment for engines controlled under 9A001 for MT reasons and for engines controlled under 9A101,MT Column 1,MT1,MT,1,True,False
+9B003,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9B004,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+9B004,2,MT,Missile technology,MT applies to equipment for engines controlled under 9A001 for MT reasons and for engines controlled under 9A101,MT Column 1,MT1,MT,1,True,False
+9B004,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9B005,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+9B005,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9B006,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+9B006,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9B007,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+9B007,2,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+9B007,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9B008,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+9B008,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9B009,1,NS,National security,NS applies to entire entry,NS Column 2,NS2,NS,2,True,True
+9B009,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9B010,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+9B010,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+9B104,1,MT,Missile technology,MT applies to entire entry,MT Column 1.,MT1,MT,1,True,True
+9B104,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+9B105,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+9B105,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9B106,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+9B106,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9B115,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+9B115,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9B116,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+9B116,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9B117,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+9B117,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9B515,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+9B515,2,MT,Missile technology,MT applies to equipment in 9B515.a for the “development” or “production” of commodities in USML Category XV(e)(12) and XV(e)(19) that are MT controlled,MT Column 1.,MT1,MT,1,True,False
+9B515,3,RS,Regional stability,RS applies to entire entry,RS Column 1.,RS1,RS,1,True,True
+9B515,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+9B604,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+9B604,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+9B604,3,MT,Missile technology,"MT applies to 9B604.a and .b and to 9B604.d “specially designed” “production facilities” or production “equipment” for defense articles identified as MTCR Annex items in USML Category IV(d)(1), (h)(1), (h)(4), (h)(6), (h)(7), (h)(8), (h)(9), (h)(11), (h)(20), (h)(21), or (h)(26)",MT Column 1,MT1,MT,1,True,False
+9B604,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9B604,5,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls,,,,False,True
+9B610,1,NS,National security,NS applies to entire entry except 9B610.c,NS Column 1,NS1,NS,1,True,True
+9B610,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+9B610,3,MT,Missile technology,MT applies to 9B610.c,MT Column 1,MT1,MT,1,True,False
+9B610,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9B610,5,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls,,,,False,True
+9B619,1,NS,National security,NS applies to entire entry except 9B619.y,NS Column 1.,NS1,NS,1,True,True
+9B619,2,RS,Regional stability,RS applies to entire entry except 9B619.y,RS Column 1.,RS1,RS,1,True,True
+9B619,3,RS,Regional stability,RS applies to 9B619.y,"China, Russia, or Venezuela (see § 742.6(a)(7)).",,,,False,False
+9B619,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+9B619,5,UN,United Nations embargo,UN applies to entire entry except 9B619.y,See § 746.1(b) for UN controls.,,,,False,True
+9B620,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+9B620,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+9B620,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9B620,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls,,,,False,True
+9B990,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9B991,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9C110,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+9C110,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9C610,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+9C610,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+9C610,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9C610,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls,,,,False,True
+9C619,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+9C619,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+9C619,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9C619,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls,,,,False,True
+9D001,1,NS,National security,"NS applies to “software” for equipment controlled by 9A001 to 9A004, 9A012 (except 9A012.a.1), 9B001 to 9B010, and technology controlled by 9E003",NS Column 1.,NS1,NS,1,True,False
+9D001,2,MT,Missile technology,MT applies to “software” for equipment controlled by 9B116 for MT reasons,MT Column 1.,MT1,MT,1,True,False
+9D001,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+9D002,1,NS,National security,"NS applies to “software” for equipment controlled by 9A001 to 9A004, 9A012 (except 9A012.a.1), 9B001 to 9B010",NS Column 1.,NS1,NS,1,True,False
+9D002,2,MT,Missile technology,MT applies to “software” for equipment controlled by 9B116 for MT reasons,MT Column 1.,MT1,MT,1,True,False
+9D002,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+9D003,1,NS,National security,NS applies to “software” for “use” of “FADEC systems” for equipment controlled by 9A001 to 9A003,NS Column 1.,NS1,NS,1,True,False
+9D003,2,MT,Missile technology,"MT applies to “software” required for the “use” of “FADEC systems” for gas turbine engines controlled by 9A101, or 9A106.",MT Column 1.,MT1,MT,1,True,False
+9D003,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+9D004,1,NS,National security,"NS applies to entire entry, except 9D004.e for 9A012.a.1 items",NS Column 1.,NS1,NS,1,True,True
+9D004,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+9D101,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+9D101,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9D104,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+9D104,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9D515,1,NS,National security,NS applies to entire entry except 9D515.x and y,NS Column 1.,NS1,NS,1,True,True
+9D515,2,RS,Regional stability,RS applies to entire entry except 9D515.x and y,RS Column 1.,RS1,RS,1,True,True
+9D515,3,NS,National security,NS applies to 9D515.x,NS Column 2.,NS2,NS,2,True,False
+9D515,4,RS,Regional stability,RS applies to 9D515.x,RS Column 2.,RS2,RS,2,True,False
+9D515,5,RS,Regional stability,"RS applies to 9D515.y, except to Russia for use in, with, or for the International Space Station (ISS), including launch to the ISS","China, Russia, or Venezuela (see § 742.6(a)(7)).",,,,False,False
+9D515,6,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+9D604,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+9D604,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+9D604,3,MT,Missile technology,"MT applies to “software,” as described in paragraph .a of this entry, for commodities controlled for MT reasons in ECCN 9A604.c or .d, or ECCN 9B604",MT Column 1,MT1,MT,1,True,False
+9D604,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9D604,5,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls,,,,False,True
+9D610,1,NS,National security,NS applies to entire entry except 9D610.y,NS Column 1.,NS1,NS,1,True,True
+9D610,2,MT,Missile technology,"MT applies to software “specially designed” for the operation, installation, maintenance, repair, overhaul, or refurbishing of commodities controlled for MT reasons in 9A610 or 9B610",MT Column 1.,MT1,MT,1,True,False
+9D610,3,RS,Regional stability,RS applies to entire entry except 9D610.y,RS Column 1.,RS1,RS,1,True,True
+9D610,4,RS,Regional stability,RS applies to 9D610.y,"China, Russia, or Venezuela (see § 742.6(a)(7)).",,,,False,False
+9D610,5,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+9D610,6,UN,United Nations embargo,UN applies to entire entry except 9D610.y,See § 746.1(b) for UN controls.,,,,False,True
+9D619,1,NS,National security,NS applies to entire entry except 9D619.y,NS Column 1.,NS1,NS,1,True,True
+9D619,2,RS,Regional stability,RS applies to entire entry except 9D619.y,RS Column 1.,RS1,RS,1,True,True
+9D619,3,RS,Regional stability,RS applies to 9D619.y,"China, Russia, or Venezuela (see § 742.6(a)(7)).",,,,False,False
+9D619,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+9D619,5,UN,United Nations embargo,UN applies to entire entry except 9D619.y,See § 746.1(b) for UN controls.,,,,False,True
+9D620,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+9D620,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+9D620,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9D620,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls,,,,False,True
+9D990,1,AT,Anti-terrorism,AT applies to “software” for equipment under 9A990 except 9A990.a,AT Column 1,AT1,AT,1,True,False
+9D990,2,AT,Anti-terrorism,AT applies to “software” for equipment under 9A990.a only,AT Column 2,AT2,AT,2,True,False
+9D991,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9E001,1,NS,National security,"NS applies to “technology” for items controlled by 9A004, 9A012 (except for 9A012.a.1), 9B001 to 9B010, 9D001 to 9D004 for NS reasons",NS Column 1.,NS1,NS,1,True,False
+9E001,2,MT,Missile technology,"MT applies to “technology” for items controlled by 9A012, 9B001, 9B002, 9B003, 9B004, 9B005, 9B007, 9B104, 9B105, 9B106, 9B115, 9B116, 9B117, 9D001, 9D002, 9D003, or 9D004 for MT reasons",MT Column 1.,MT1,MT,1,True,False
+9E001,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+9E002,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+9E002,2,MT,Missile technology,"MT applies to “technology” for equipment controlled by 9B001, 9B002, 9B003, 9B004, 9B005, 9B007, 9B104, 9B105, 9B106, 9B115 or 9B116 for MT reasons",MT Column 1,MT1,MT,1,True,False
+9E002,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9E003,1,NS,National security,NS applies to entire entry,NS Column 1.,NS1,NS,1,True,True
+9E003,2,SI,Significant items,"SI applies to 9E003.a.1 through a.8, .h, .i, and .l",See § 742.14 of the EAR for additional information.,,,,False,False
+9E003,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+9E101,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+9E101,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9E102,1,MT,Missile technology,MT applies to entire entry,MT Column 1,MT1,MT,1,True,True
+9E102,2,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9E515,1,NS,National security,NS applies to entire entry except 9E515.x and .y,NS Column 1.,NS1,NS,1,True,True
+9E515,2,RS,Regional stability,RS applies to entire entry except 9E515.x and .y,RS Column 1.,RS1,RS,1,True,True
+9E515,3,MT,Missile technology,"MT applies to technology for items in 9A515.d, .e.2, .h, and 9B515.a controlled for MT reasons",MT Column 1.,MT1,MT,1,True,False
+9E515,4,NS,National security,NS applies to 9E515.x,NS Column 2.,NS2,NS,2,True,False
+9E515,5,RS,Regional stability,RS applies to 9E515.x,RS Column 2.,RS2,RS,2,True,False
+9E515,6,RS,Regional stability,"RS applies to 9E515.y, except to Russia for use in, with, or for the International Space Station (ISS), including launch to the ISS","China, Russia, or Venezuela (see § 742.6(a)(7)).",,,,False,False
+9E515,7,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+9E604,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+9E604,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+9E604,3,MT,Missile technology,"MT applies to “technology,” as described in paragraph .a of this entry, for commodities and “software” controlled for MT reasons in ECCN 9A604, 9B604 or 9D604",MT Column 1,MT1,MT,1,True,False
+9E604,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9E604,5,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls,,,,False,True
+9E610,1,NS,National security,NS applies to entire entry except 9E610.y,NS Column 1.,NS1,NS,1,True,True
+9E610,2,RS,Regional stability,RS applies to entire entry except 9E610.y,RS Column 1.,RS1,RS,1,True,True
+9E610,3,RS,Regional stability,RS applies to 9E610.y,"China, Russia, or Venezuela (see § 742.6(a)(7)).",,,,False,False
+9E610,4,MT,Missile technology,"MT applies to “technology” “required” for the “development,” “production,” operation, installation, maintenance, repair, overhaul, or refurbishing of commodities or software controlled for MT reasons in 9A610, 9B610, or 9D610 for MT reasons",MT Column 1.,MT1,MT,1,True,False
+9E610,5,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+9E610,6,UN,United Nations embargo,UN applies to entire entry except 9E610.y,See § 746.1(b) for UN controls.,,,,False,True
+9E619,1,NS,National security,NS applies to entire entry except 9E619.y,NS Column 1.,NS1,NS,1,True,True
+9E619,2,RS,Regional stability,RS applies to entire entry except 9E619.y,RS Column 1.,RS1,RS,1,True,True
+9E619,3,RS,Regional stability,RS applies to 9E619.y,"China, Russia, or Venezuela (see § 742.6(a)(7)).",,,,False,False
+9E619,4,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True
+9E619,5,UN,United Nations embargo,UN applies to entire entry except 9E619.y,See § 746.1(b) for UN controls.,,,,False,True
+9E620,1,NS,National security,NS applies to entire entry,NS Column 1,NS1,NS,1,True,True
+9E620,2,RS,Regional stability,RS applies to entire entry,RS Column 1,RS1,RS,1,True,True
+9E620,3,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9E620,4,UN,United Nations embargo,UN applies to entire entry,See § 746.1(b) for UN controls,,,,False,True
+9E990,1,AT,Anti-terrorism,AT applies to “technology” for equipment under 9A990 and 9B990 except 9A990.a,AT Column 1,AT1,AT,1,True,False
+9E990,2,AT,Anti-terrorism,AT applies to “technology” for equipment under 9A990.a only,AT Column 2,AT2,AT,2,True,False
+9E991,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1,AT1,AT,1,True,True
+9E993,1,AT,Anti-terrorism,AT applies to entire entry,AT Column 1.,AT1,AT,1,True,True

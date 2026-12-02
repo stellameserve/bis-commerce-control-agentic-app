@@ -1,0 +1,79 @@
+// ══════════════════════════════════════════════════════════════
+//  BIS Commerce Control List — embargoed destination count
+//
+//  Profile : Dashboard data  (Data sources ▸ + Data expression)
+//  Returns : FeatureSet, one row per embargoed destination
+//  Arcade  : 1.40  (ArcGIS Online, JS SDK 5.1)
+//
+//  Not Advanced formatting. That box is the indicator formatting
+//  profile, Core bundle only, and reports 'FeatureSet' is not
+//  defined. Formatting lives in indicator_embargoed_count.arcade.
+//
+//  Indicator: statistic Count → 4. Reference value, or a second
+//  indicator, can read total_destinations for "4 of 200".
+//  The same expression drives a list of the four destinations.
+//
+//  Map extent does NOT reach this expression. The Dashboard data
+//  profile exposes no profile variables, so there is no $map and
+//  no extent to read, and an element fed by a data expression is
+//  not re-queried when the map moves. For an extent-aware count,
+//  point the indicator straight at the country_chart layer in the
+//  web map, filter embargoed is 1, statistic Count, and turn on
+//  the map element's "Filter by map extent" action instead.
+// ══════════════════════════════════════════════════════════════
+
+// Hosted item BIS_Commerce_Control_List_Country_Chart, layer 0.
+var ITEM_ID = 'PUT_ITEM_ID_HERE';
+var LAYER_ID = 0;
+
+var FIELDS = ['iso3', 'country_name', 'continent',
+              'embargoed', 'embargo_note',
+              'n_eccns_embargo', 'n_eccns_total'];
+
+var layer = FeatureSetByPortalItem(
+  Portal('https://www.arcgis.com'), ITEM_ID, LAYER_ID, FIELDS, false);
+
+var allDestinations = Count(layer);
+var embargoed = OrderBy(Filter(layer, 'embargoed = 1'), 'country_name ASC');
+var n = Count(embargoed);
+
+var out = {
+  objectIdField: 'objectid',
+  fields: [
+    { name: 'objectid',           alias: 'OBJECTID',                type: 'esriFieldTypeOID' },
+    { name: 'iso3',               alias: 'ISO3',                    type: 'esriFieldTypeString', length: 3 },
+    { name: 'country_name',       alias: 'Destination',             type: 'esriFieldTypeString', length: 100 },
+    { name: 'continent',          alias: 'Continent',               type: 'esriFieldTypeString', length: 50 },
+    { name: 'embargo_note',       alias: 'Embargo citation',        type: 'esriFieldTypeString', length: 255 },
+    { name: 'n_eccns_embargo',    alias: 'ECCNs under the embargo', type: 'esriFieldTypeInteger' },
+    { name: 'n_eccns_total',      alias: 'ECCN entries evaluated',  type: 'esriFieldTypeInteger' },
+    { name: 'embargoed_count',    alias: 'Embargoed destinations',  type: 'esriFieldTypeInteger' },
+    { name: 'total_destinations', alias: 'Destinations',            type: 'esriFieldTypeInteger' },
+    { name: 'pct_embargoed',      alias: 'Percent embargoed',       type: 'esriFieldTypeDouble' }
+  ],
+  geometryType: '',
+  features: []
+};
+
+var pct = IIf(allDestinations == 0, 0, Round(100 * n / allDestinations, 1));
+
+var i = 0;
+for (var c in embargoed) {
+  i++;
+  Push(out.features, {
+    attributes: {
+      objectid:           i,
+      iso3:               c.iso3,
+      country_name:       c.country_name,
+      continent:          DefaultValue(c.continent, ''),
+      embargo_note:       DefaultValue(c.embargo_note, ''),
+      n_eccns_embargo:    DefaultValue(c.n_eccns_embargo, 0),
+      n_eccns_total:      DefaultValue(c.n_eccns_total, 0),
+      embargoed_count:    n,
+      total_destinations: allDestinations,
+      pct_embargoed:      pct
+    }
+  });
+}
+
+return FeatureSet(Text(out));

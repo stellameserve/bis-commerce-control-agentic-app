@@ -1,0 +1,1187 @@
+eccn,license_exception_code,license_exception_name,ear_reference,eligibility
+0A501,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0A501,LVS,Shipments of limited value,15 CFR 740.3,"$500 for 0A501.c, .d, and .x."
+0A502,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0A502,LVS,Shipments of limited value,15 CFR 740.3,"$500 for 0A502.c, and .d."
+0A503,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0A503,LVS,Shipments of limited value,15 CFR 740.3,N/A
+0A504,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0A504,LVS,Shipments of limited value,15 CFR 740.3,$500 for 0A504.g.
+0A505,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0A505,LVS,Shipments of limited value,15 CFR 740.3,"$500 for items in 0A505.x, except $3,000 for items in 0A505.x that, immediately prior to March 9, 2020, were classified under 0A018.b. (i.e., “Specially designed” components and parts for ammunition, except cartridge cases, powder bags, bullets, jackets, cores, shells, projectiles, boosters, fuses and components, primers, and other detonating devices and ammunition belting and linking machines (all of which are “subject to the ITAR”). (See 22 CFR parts 120 through 130))."
+0A506,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0A506,LVS,Shipments of limited value,15 CFR 740.3,N/A
+0A507,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0A507,LVS,Shipments of limited value,15 CFR 740.3,N/A
+0A508,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0A508,LVS,Shipments of limited value,15 CFR 740.3,N/A
+0A509,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0A509,LVS,Shipments of limited value,15 CFR 740.3,"$500 for 0A509.a, $500 for 0A509.b, .c, and .d if the ultimate destination is Canada"
+0A602,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0A602,LVS,Shipments of limited value,15 CFR 740.3,$500
+0A602,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 0A602.
+0A604,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0A604,LVS,Shipments of limited value,15 CFR 740.3,N/A
+0A604,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in this ECCN 0A604.
+0A606,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0A606,LVS,Shipments of limited value,15 CFR 740.3,$1500
+0A606,STA,Strategic Trade Authorization,15 CFR 740.20,"(1) Paragraph (c)(1) of License Exception STA (§ 740.20(c)(1) of the EAR) may not be used for any item in 0A606.a, unless determined by BIS to be eligible for License Exception STA in accordance with § 740.20(g) (License Exception STA eligibility requests for 9x515 and “600 series” items). (2) Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 0A606."
+0A614,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0A614,LVS,Shipments of limited value,15 CFR 740.3,$1500
+0A614,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2)) of the EAR may not be used for any item in 0A614.
+0A617,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0A617,LVS,Shipments of limited value,15 CFR 740.3,$1500
+0A617,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 0A617.
+0A919,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0A919,LVS,Shipments of limited value,15 CFR 740.3,N/A
+0A977,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0A977,LVS,Shipments of limited value,15 CFR 740.3,N/A
+0A977,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used for 0A977.
+0A978,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0A978,LVS,Shipments of limited value,15 CFR 740.3,N/A
+0A979,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0A979,LVS,Shipments of limited value,15 CFR 740.3,N/A
+0A981,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0A981,LVS,Shipments of limited value,15 CFR 740.3,N/A
+0A982,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0A982,LVS,Shipments of limited value,15 CFR 740.3,N/A
+0A983,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0A983,LVS,Shipments of limited value,15 CFR 740.3,N/A
+0A998,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0A998,LVS,Shipments of limited value,15 CFR 740.3,N/A
+0A999,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0A999,LVS,Shipments of limited value,15 CFR 740.3,N/A
+0B501,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0B501,LVS,Shipments of limited value,15 CFR 740.3,$3000
+0B501,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used to ship any item in this entry.
+0B505,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0B505,LVS,Shipments of limited value,15 CFR 740.3,$3000
+0B505,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 0B505.
+0B602,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0B602,LVS,Shipments of limited value,15 CFR 740.3,$3000
+0B602,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 0B602.
+0B604,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0B604,LVS,Shipments of limited value,15 CFR 740.3,$1500
+0B604,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in this ECCN 0B604.
+0B606,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0B606,LVS,Shipments of limited value,15 CFR 740.3,$1500
+0B606,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 0B606.
+0B614,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0B614,LVS,Shipments of limited value,15 CFR 740.3,$1500
+0B614,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 0B614.
+0B617,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0B617,LVS,Shipments of limited value,15 CFR 740.3,$1500
+0B617,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 0B617.
+0B999,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0B999,LVS,Shipments of limited value,15 CFR 740.3,N/A
+0C606,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0C606,LVS,Shipments of limited value,15 CFR 740.3,$1500
+0C606,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 0C606.
+0C617,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0C617,LVS,Shipments of limited value,15 CFR 740.3,$1500
+0C617,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 0C617.
+0D001,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+0D501,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+0D505,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+0D602,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 0D602.
+0D602,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+0D604,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in this ECCN 0D604.
+0D604,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+0D606,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any software in 0D606.
+0D606,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+0D614,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any “software” in 0D614.
+0D614,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+0D617,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any “software” in 0D617.
+0D617,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+0D977,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0D977,LVS,Shipments of limited value,15 CFR 740.3,N/A
+0D977,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used for 0D977.
+0D999,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+0E001,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+0E501,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+0E502,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+0E504,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+0E505,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+0E602,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 0E602.
+0E602,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+0E604,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in this ECCN 0E604.
+0E604,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+0E606,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any technology in 0D606.
+0E606,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+0E614,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any technology in 0E614.
+0E614,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+0E617,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any technology in 0E617.
+0E617,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+0E977,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+0E977,LVS,Shipments of limited value,15 CFR 740.3,N/A
+0E977,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used for 0E977.
+0E982,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+1A001,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1A001,LVS,Shipments of limited value,15 CFR 740.3,$5000
+1A002,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1A002,LVS,Shipments of limited value,15 CFR 740.3,"$1,500; N/A for NP; N/A for “composite” structures or laminates controlled by 1A002.a, having an organic “matrix” and made from materials controlled by 1C010.c or 1C010.d."
+1A002,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship any item in this entry to any of the destinations listed in Country Group A:6 (See Supplement No. 1 to part 740 of the EAR).
+1A003,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1A003,LVS,Shipments of limited value,15 CFR 740.3,$200
+1A004,GBS,Shipments to Country Group B countries,15 CFR 740.4,"Yes for 1A004.a, .b, and .c.2."
+1A004,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1A005,GBS,Shipments to Country Group B countries,15 CFR 740.4,"Yes, except UN"
+1A005,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1A006,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1A006,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1A007,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1A007,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1A008,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1A008,LVS,Shipments of limited value,15 CFR 740.3,"$3,000 for .a through .c; $6,000 for .d."
+1A101,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1A101,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1A202,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1A202,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1A225,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1A225,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1A226,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1A226,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1A227,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1A227,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1A231,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1A231,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1A290,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1A290,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1A607,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1A607,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1A607,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 1A607.
+1A613,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1A613,LVS,Shipments of limited value,15 CFR 740.3,$1500
+1A613,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 1A613.
+1A984,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1A984,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1A985,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1A985,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1A995,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1A995,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1A999,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1A999,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1B001,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1B001,LVS,Shipments of limited value,15 CFR 740.3,N/A for MT and for 1B001.a; $5000 for all other items
+1B002,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1B002,LVS,Shipments of limited value,15 CFR 740.3,$5000
+1B003,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1B003,LVS,Shipments of limited value,15 CFR 740.3,$5000
+1B018,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1B018,LVS,Shipments of limited value,15 CFR 740.3,$3000 for 1B018.a for countries WITHOUT an “X” in RS Column 2 on the Country Chart contained in Supplement No. 1 to part 738 of the EAR;
+1B101,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1B101,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1B102,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1B102,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1B115,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1B115,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1B116,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1B116,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1B117,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1B117,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1B118,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1B118,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1B119,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1B119,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1B201,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1B201,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1B225,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1B225,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1B226,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1B226,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1B228,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1B228,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1B230,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1B230,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1B231,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1B231,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1B232,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1B232,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1B233,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1B233,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1B234,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1B234,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1B607,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1B607,LVS,Shipments of limited value,15 CFR 740.3,$1500
+1B607,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 1B607.
+1B608,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1B608,LVS,Shipments of limited value,15 CFR 740.3,$1500
+1B608,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 1B608.
+1B613,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1B613,LVS,Shipments of limited value,15 CFR 740.3,$1500
+1B613,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 1B613.
+1B999,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1B999,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C001,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C001,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C001,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship any item in this entry to any of the destinations listed in Country Group A:6 (See Supplement No.1 to part 740 of the EAR).
+1C002,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C002,LVS,Shipments of limited value,15 CFR 740.3,$3000; N/A for NP
+1C003,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C003,LVS,Shipments of limited value,15 CFR 740.3,$3000
+1C004,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C004,LVS,Shipments of limited value,15 CFR 740.3,$3000
+1C005,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C005,LVS,Shipments of limited value,15 CFR 740.3,$1500
+1C006,GBS,Shipments to Country Group B countries,15 CFR 740.4,Yes for 1C006.d
+1C006,LVS,Shipments of limited value,15 CFR 740.3,$3000
+1C007,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C007,LVS,Shipments of limited value,15 CFR 740.3,"$5,000, except N/A for MT and for 1C007.e"
+1C007,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship any item in 1C007.c entry to any of the destinations listed in Country Group A:6 (See Supplement No.1 to part 740 of the EAR).
+1C008,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C008,LVS,Shipments of limited value,15 CFR 740.3,$200
+1C009,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C009,LVS,Shipments of limited value,15 CFR 740.3,$5000
+1C010,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C010,LVS,Shipments of limited value,15 CFR 740.3,"$1500, N/A for NP"
+1C010,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship any item in 1C010.c to any of the destinations listed in Country Group A:6 (See Supplement No.1 to part 740 of the EAR).
+1C011,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C011,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C101,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C101,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C107,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C107,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C111,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C111,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C116,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C116,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C117,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C117,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C118,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C118,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C202,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C202,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C210,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C210,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C216,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C216,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C225,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C225,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C226,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C226,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C227,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C227,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C228,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C228,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C229,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C229,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C230,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C230,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C231,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C231,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C232,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C232,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C233,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C233,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C234,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C234,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C235,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C235,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C236,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C236,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C237,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C237,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C239,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C239,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C240,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C240,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C241,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C241,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C298,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C298,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C350,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C350,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C351,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C351,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C353,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C353,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C354,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C354,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C355,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C355,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C395,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C395,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C607,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C607,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C607,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 1C607.
+1C608,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C608,LVS,Shipments of limited value,15 CFR 740.3,"$1,500"
+1C608,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 1C608.
+1C990,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C990,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C991,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C991,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C992,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C992,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C995,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C995,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C996,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C996,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C997,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C997,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C998,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C998,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1C999,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+1C999,LVS,Shipments of limited value,15 CFR 740.3,N/A
+1D001,TSR,Technology and software under restriction,15 CFR 740.6,"Yes, except N/A for MT"
+1D002,STA,Strategic Trade Authorization,15 CFR 740.20,"License Exception STA may not be used to ship or transmit “software” for the “development” of organic “matrix”, metal “matrix” or carbon “matrix” laminates or “composites” specified in ECCN 1A002 to any of the destinations listed in Country Group A:6 (See Supplement No. 1 to part 740 of the EAR)."
+1D002,TSR,Technology and software under restriction,15 CFR 740.6,Yes
+1D003,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+1D018,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+1D101,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+1D103,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+1D201,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+1D390,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+1D607,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 1D607.
+1D607,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+1D608,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 1D608.
+1D608,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+1D613,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any “software” in 1D613.
+1D613,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+1D993,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+1D999,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+1E001,STA,Strategic Trade Authorization,15 CFR 740.20,"License Exception STA may not be used to ship or transmit “technology” according to the General Technology Note for the “development” or “production” of equipment and materials specified by ECCNs 1A002, 1C001, 1C007.c, 1C010.c or d or 1C012 to any of the destinations listed in Country Group A:6 (See Supplement No. 1 to part 740 of the EAR)."
+1E001,TSR,Technology and software under restriction,15 CFR 740.6,"Yes, except for the following:"
+1E002,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship or transmit any item in 1E002.e or .f to any of the destinations listed in Country Group A:6 (See Supplement No. 1 to part 740 of the EAR).
+1E002,TSR,Technology and software under restriction,15 CFR 740.6,"Yes, except for 1E002.e and .f."
+1E101,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+1E102,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+1E103,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+1E104,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+1E201,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+1E202,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+1E203,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+1E350,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+1E351,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+1E355,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+1E607,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 1E607.
+1E607,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+1E608,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 1E608.
+1E608,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+1E613,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any “technology” in 1E613.
+1E613,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+1E994,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+1E998,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+2A001,GBS,Shipments to Country Group B countries,15 CFR 740.4,"Yes, for 2A001.a,"
+2A001,LVS,Shipments of limited value,15 CFR 740.3,"$3000, N/A for MT"
+2A101,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2A101,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2A225,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2A225,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2A226,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2A226,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2A290,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2A290,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2A291,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2A291,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2A983,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2A983,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2A984,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2A984,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2A991,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2A991,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2A992,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2A992,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2A993,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2A993,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2A994,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2A994,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2A999,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2A999,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B001,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B001,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B002,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B002,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B003,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B003,LVS,Shipments of limited value,15 CFR 740.3,"$5,000"
+2B004,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B004,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B005,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B005,LVS,Shipments of limited value,15 CFR 740.3,$1000
+2B006,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B006,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B007,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B007,LVS,Shipments of limited value,15 CFR 740.3,"$5,000, except 2B007.b and .c"
+2B008,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B008,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B009,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B009,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B104,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B104,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B105,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B105,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B109,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B109,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B116,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B116,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B117,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B117,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B119,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B119,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B120,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B120,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B121,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B121,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B122,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B122,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B201,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B201,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B204,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B204,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B206,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B206,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B207,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B207,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B209,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B209,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B225,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B225,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B226,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B226,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B227,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B227,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B228,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B228,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B229,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B229,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B230,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B230,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B231,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B231,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B232,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B232,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B233,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B233,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B350,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B350,LVS,Shipments of limited value,15 CFR 740.3,"$2,000 for all Country Group B destinations, except those also listed under Country Group D:3 (see Supplement No. 1 to part 740 of the EAR)."
+2B351,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B351,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B352,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B352,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B910,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B910,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B910,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship any item in this ECCN to any of the destinations listed in Country Group A:5 or A:6 (See Supplement No.1 to part 740 of the EAR).
+2B991,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B991,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B992,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B992,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B993,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B993,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B996,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B996,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B997,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B997,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B998,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B998,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2B999,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+2B999,LVS,Shipments of limited value,15 CFR 740.3,N/A
+2D001,STA,Strategic Trade Authorization,15 CFR 740.20,"License Exception STA may not be used to ship or transmit “software”, other than that specified by ECCN 2D002, “specially designed” for the “development” or “production” of equipment as follows: ECCN 2B001 entire entry; or “Numerically controlled” or manual machine tools as specified in 2B003 to any of the destinations listed in Country Group A:6 (See Supplement No. 1 to part 740 of the EAR)."
+2D001,TSR,Technology and software under restriction,15 CFR 740.6,"Yes, except N/A for MT"
+2D002,TSR,Technology and software under restriction,15 CFR 740.6,Yes
+2D003,TSR,Technology and software under restriction,15 CFR 740.6,Yes.
+2D101,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+2D201,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+2D202,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+2D290,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+2D351,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+2D352,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+2D910,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship any item in this ECCN to any of the destinations listed in Country Group A:5 or A:6 (See Supplement No. 1 to part 740 of the EAR).
+2D910,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+2D983,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+2D984,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+2D991,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+2D992,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+2D993,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+2D994,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+2E001,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship or transmit “technology” according to the General Technology Note for the “development” of “software” specified in the License Exception STA paragraph in the License Exception section of ECCN 2D001 or for the “development” of equipment as follows: ECCN 2B001 entire entry; or “Numerically controlled” or manual machine tools as specified in 2B003 to any of the destinations listed in Country Group A:6 (See Supplement No. 1 to part 740 of the EAR).
+2E001,TSR,Technology and software under restriction,15 CFR 740.6,"Yes, except N/A for MT"
+2E002,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship or transmit “technology” according to the General Technology Note for the “production” of equipment as follows: ECCN 2B001 entire entry; or “Numerically controlled” or manual machine tools as specified in 2B003 to any of the destinations listed in Country Group A:6 (See Supplement No. 1 to part 740 of the EAR).
+2E002,TSR,Technology and software under restriction,15 CFR 740.6,"Yes, except N/A for MT"
+2E003,TSR,Technology and software under restriction,15 CFR 740.6,"Yes, except 2E003.b, .e and .f"
+2E018,TSR,Technology and software under restriction,15 CFR 740.6,Yes.
+2E101,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+2E201,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+2E290,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+2E301,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+2E903,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship any item in this ECCN to any of the destinations listed in Country Group A:5 or A:6 (See Supplement No.1 to part 740 of the EAR).
+2E903,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+2E910,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship any item in this ECCN to any of the destinations listed in Country Group A:5 or A:6 (See Supplement No.1 to part 740 of the EAR).
+2E910,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+2E983,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+2E984,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+2E991,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+2E993,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+2E994,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+3A001,ACM,Advanced Compute Manufacturing,15 CFR 740.28,Yes for 3A001.z
+3A001,AIA,Artificial Intelligence Authorization,15 CFR 740.27,"Yes for 3A001.z.1.a, z.2.a, z.3.a, z.4.a"
+3A001,GBS,Shipments to Country Group B countries,15 CFR 740.4,"Yes for 3A001.a.1.b, a.2 to a.14 (except .a.5.a when controlled for MT), b.2 (exported or reexported for use in civil telecommunications applications), b.8 (except for “vacuum electronic devices” exceeding 18 GHz), b.9., b.10, .g, .h, .i, and z.1.b (exported or reexported for use in civil telecommunications applications)."
+3A001,LPP,Low Processing Performance,15 CFR 740.29,"Yes for 3A001.z.1.a, z.2.a, z.3.a, z.4.a"
+3A001,LVS,Shipments of limited value,15 CFR 740.3,"N/A for MT, NP; N/A for “Monolithic Microwave Integrated Circuit” (“MMIC”) amplifiers in 3A001.b.2, discrete microwave transistors in 3A001.b.3, except those that are being exported or reexported for use in civil telecommunications applications; N/A for and 3A001.z."
+3A001,NAC/ACA,,,"Yes, for 3A001.z."
+3A001,STA,Strategic Trade Authorization,15 CFR 740.20,"License Exception STA may not be used to ship any item in 3A001.b.2 or b.3, except those that are being exported or reexported for use in civil telecommunications applications, or 3A001.z to any of the destinations listed in Country Group A:5 or A:6 (See Supplement No. 1 to part 740 of the EAR)."
+3A002,GBS,Shipments to Country Group B countries,15 CFR 740.4,"Yes, for 3A002.h (unless controlled for MT)"
+3A002,LVS,Shipments of limited value,15 CFR 740.3,"$3000: 3A002.a, .e, .f, and .g"
+3A002,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship any item in 3A002.g.1 to any of the destinations listed in Country Group A:6 (See Supplement No. 1 to part 740 of the EAR).
+3A003,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3A003,LVS,Shipments of limited value,15 CFR 740.3,N/A
+3A069,GBS,Shipments to Country Group B countries,15 CFR 740.4,"Yes, except N/A for destinations subject to the RS control in 3A999."
+3A069,LVS,Shipments of limited value,15 CFR 740.3,N/A
+3A090,ACM,Advanced Compute Manufacturing,15 CFR 740.28,Yes
+3A090,AIA,Artificial Intelligence Authorization,15 CFR 740.27,"Yes, for 3A090.a."
+3A090,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3A090,LPP,Low Processing Performance,15 CFR 740.29,"Yes, for 3A090.a."
+3A090,LVS,Shipments of limited value,15 CFR 740.3,N/A
+3A090,NAC/ACA,,,"Yes, for 3A090.a, if the item is not designed or marketed for use in datacenters and has a 'total processing performance' of 4800 or more; yes, for 3A090.b, if the item is designed or marketed for use in datacenters. N/A for 3A090.c."
+3A101,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3A101,LVS,Shipments of limited value,15 CFR 740.3,N/A
+3A201,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3A201,LVS,Shipments of limited value,15 CFR 740.3,N/A
+3A225,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3A225,LVS,Shipments of limited value,15 CFR 740.3,N/A
+3A226,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3A226,LVS,Shipments of limited value,15 CFR 740.3,N/A
+3A227,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3A227,LVS,Shipments of limited value,15 CFR 740.3,N/A
+3A228,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3A228,LVS,Shipments of limited value,15 CFR 740.3,N/A
+3A229,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3A229,LVS,Shipments of limited value,15 CFR 740.3,N/A
+3A230,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3A230,LVS,Shipments of limited value,15 CFR 740.3,N/A
+3A231,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3A231,LVS,Shipments of limited value,15 CFR 740.3,N/A
+3A232,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3A232,LVS,Shipments of limited value,15 CFR 740.3,N/A
+3A233,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3A233,LVS,Shipments of limited value,15 CFR 740.3,N/A
+3A234,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3A234,LVS,Shipments of limited value,15 CFR 740.3,N/A
+3A611,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3A611,LVS,Shipments of limited value,15 CFR 740.3,"$1,500 for 3A611.a, .d through .h and .x; N/A for ECCN 3A611.c."
+3A611,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 3A611.
+3A901,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3A901,LVS,Shipments of limited value,15 CFR 740.3,N/A
+3A901,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship any item in this ECCN to any of the destinations listed in Country Group A:5 or A:6 (See Supplement No.1 to part 740 of the EAR).
+3A904,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3A904,LVS,Shipments of limited value,15 CFR 740.3,N/A
+3A904,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship any item in this ECCN to any of the destinations listed in Country Group A:5 or A:6 (See Supplement No. 1 to part 740 of the EAR).
+3A980,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3A980,LVS,Shipments of limited value,15 CFR 740.3,N/A
+3A981,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3A981,LVS,Shipments of limited value,15 CFR 740.3,N/A
+3A991,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3A991,LVS,Shipments of limited value,15 CFR 740.3,N/A
+3A992,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3A992,LVS,Shipments of limited value,15 CFR 740.3,N/A
+3A999,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3A999,LVS,Shipments of limited value,15 CFR 740.3,N/A
+3B001,GBS,Shipments to Country Group B countries,15 CFR 740.4,"Yes, except a.3 (molecular beam epitaxial growth equipment using gas sources), c.1.a (Equipment designed or modified for isotropic dry etching), c.1.c (Equipment designed or modified for anisotropic dry etching), .e (automatic loading multi-chamber central wafer handling systems only if connected to equipment controlled by 3B001.a.3, or .f), .f (lithography equipment) and .q (“EUV” masks and reticles designed for integrated circuits, not specified by 3B001.g, and having a mask “substrate blank” specified by 3B001.j)."
+3B001,LVS,Shipments of limited value,15 CFR 740.3,"$500, except semiconductor manufacturing equipment specified in 3B001.a.4, c, d, f.1, f.5, f.6, k to n, p.2, p.4, r."
+3B001,STA,Strategic Trade Authorization,15 CFR 740.20,"License Exception STA may not be used to ship 3B001.c.1.a, c.1.c, and .q to any of the destinations listed in Country Group A:5 or A:6 (See supplement no. 1 to part 740 of the EAR)."
+3B002,GBS,Shipments to Country Group B countries,15 CFR 740.4,Yes
+3B002,LVS,Shipments of limited value,15 CFR 740.3,"$500, except semiconductor manufacturing equipment specified in 3B002.c."
+3B611,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3B611,LVS,Shipments of limited value,15 CFR 740.3,$1500.
+3B611,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 3B611.
+3B903,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3B903,LVS,Shipments of limited value,15 CFR 740.3,N/A
+3B903,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship any item in this ECCN to any of the destinations listed in Country Group A:5 or A:6 (See Supplement No. 1 to part 740 of the EAR).
+3B904,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3B904,LVS,Shipments of limited value,15 CFR 740.3,N/A
+3B904,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship any item in this ECCN to any of the destinations listed in Country Group A:5 or A:6 (See Supplement No. 1 to part 740 of the EAR).
+3B991,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3B991,LVS,Shipments of limited value,15 CFR 740.3,N/A
+3B992,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3B992,LVS,Shipments of limited value,15 CFR 740.3,N/A
+3B993,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3B993,LVS,Shipments of limited value,15 CFR 740.3,N/A
+3B994,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3B994,LVS,Shipments of limited value,15 CFR 740.3,N/A
+3B994,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship or transmit commodities specified in this ECCN to any of the destinations listed in Country Group A:5 or A:6 (See supplement no.1 to part 740 of the EAR).
+3C001,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3C001,LVS,Shipments of limited value,15 CFR 740.3,"$3,000"
+3C002,GBS,Shipments to Country Group B countries,15 CFR 740.4,Yes for 3C002.a provided that they are not also controlled by 3C002.b through .e.
+3C002,LVS,Shipments of limited value,15 CFR 740.3,"$3,000"
+3C003,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3C003,LVS,Shipments of limited value,15 CFR 740.3,$3000
+3C004,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3C004,LVS,Shipments of limited value,15 CFR 740.3,$3000
+3C005,GBS,Shipments to Country Group B countries,15 CFR 740.4,Yes
+3C005,LVS,Shipments of limited value,15 CFR 740.3,"$3,000"
+3C006,GBS,Shipments to Country Group B countries,15 CFR 740.4,Yes
+3C006,LVS,Shipments of limited value,15 CFR 740.3,"$3,000"
+3C907,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3C907,LVS,Shipments of limited value,15 CFR 740.3,N/A
+3C907,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship any item in this ECCN to any of the destinations listed in Country Group A:5 or A:6 (See Supplement No.1 to part 740 of the EAR).
+3C908,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3C908,LVS,Shipments of limited value,15 CFR 740.3,N/A
+3C908,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship any item in this ECCN to any of the destinations listed in Country Group A:5 or A:6 (See Supplement No. 1 to part 740 of the EAR).
+3C909,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3C909,LVS,Shipments of limited value,15 CFR 740.3,N/A
+3C909,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship any item in this ECCN to any of the destinations listed in Country Group A:5 or A:6 (See Supplement No.1 to part 740 of the EAR).
+3C992,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+3C992,LVS,Shipments of limited value,15 CFR 740.3,N/A
+3D001,ACM,Advanced Compute Manufacturing,15 CFR 740.28,Yes for “software” for commodities controlled by 3A001.z
+3D001,AIA,Artificial Intelligence Authorization,15 CFR 740.27,"Yes for “software” for commodities controlled by 3A001.z.1.a, z.2.a, z.3.a, z.4.a, and 3A090.a"
+3D001,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship or transmit “software” “specially designed” for the “development” or “production” of equipment specified by 3A090.a or 3B001. q to any of the destinations listed in Country Group A:5 or A:6 (See Supplement No.1 to part 740 of the EAR); and 3A090.b or 3A002.g.1 to any of the destinations listed in Country Group A:6.
+3D001,TSR,Technology and software under restriction,15 CFR 740.6,"Yes, except for “software” “specially designed” for the “development” or “production” of Traveling Wave Tube Amplifiers described in 3A001.b.8 having operating frequencies exceeding 18 GHz; or commodities specified in 3A090."
+3D002,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship or transmit “software” “specially designed” for the “use” of equipment specified by 3B001.c.1.a or c.1.b to any of the destinations listed in Country Group A:5 or A:6 (See supplement no.1 to part 740 of the EAR)
+3D002,TSR,Technology and software under restriction,15 CFR 740.6,"Yes, except N/A for RS."
+3D003,TSR,Technology and software under restriction,15 CFR 740.6,Yes
+3D004,TSR,Technology and software under restriction,15 CFR 740.6,Yes
+3D005,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship or transmit “software” to any of the destinations listed in Country Group A:6 (See Supplement No.1 to part 740 of the EAR).
+3D005,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+3D006,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+3D101,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+3D201,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+3D202,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+3D611,STA,Strategic Trade Authorization,15 CFR 740.20,1. Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any “software” in 3D611.
+3D611,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+3D901,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship any item in this ECCN to any of the destinations listed in Country Group A:5 or A:6 (See Supplement No.1 to part 740 of the EAR).
+3D901,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+3D907,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship any item in this ECCN to any of the destinations listed in Country Group A:5 or A:6 (See Supplement No.1 to part 740 of the EAR).
+3D907,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+3D980,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+3D991,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+3D992,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship or transmit “software” specified in this ECCN to any of the destinations listed in Country Group A:5 or A:6 (See supplement no.1 to part 740 of the EAR).
+3D992,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+3D993,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship or transmit “software” specified in this ECCN to any of the destinations listed in Country Group A:5 or A:6 (see supplement no.1 to part 740 of the EAR).
+3D993,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+3D994,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship or transmit “software” specified in this ECCN to any of the destinations listed in Country Group A:5 or A:6 (see supplement no. 1 to part 740 of the EAR).
+3D994,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+3E001,STA,Strategic Trade Authorization,15 CFR 740.20,"License Exception STA may not be used to ship or transmit “technology” according to the General Technology Note for the “development” or “production” of equipment specified by ECCNs 3A002.g.1 or 3B001.a.2 to any of the destinations listed in Country Group A:6 (see supplement no.1 to part 740 of the EAR). License Exception STA may not be used to ship or transmit “technology” according to the General Technology Note for the “development” or “production” of components specified by ECCN 3A001.b.2, b.3, commodities specified in 3A090, to any of the destinations listed in Country Group A:5 or A:6 (see supplement no. 1 to part 740 of the EAR)."
+3E001,TSR,Technology and software under restriction,15 CFR 740.6,"Yes, except N/A for MT, and “technology” for the “development” or “production” of: (a) vacuum electronic device amplifiers described in 3A001.b.8, having operating frequencies exceeding 19 GHz; (b) solar cells, coverglass-interconnect-cells or covered-interconnect-cells (CIC) “assemblies,” solar arrays and/or solar panels described in 3A001.e.4; (c) “Monolithic Microwave Integrated Circuit” (“MMIC”) amplifiers in 3A001.b.2; (d) discrete microwave transistors in 3A001.b.3; and (e) commodities described in 3A090."
+3E002,TSR,Technology and software under restriction,15 CFR 740.6,Yes
+3E003,TSR,Technology and software under restriction,15 CFR 740.6,"Yes, except .f and .g"
+3E004,TSR,Technology and software under restriction,15 CFR 740.6,Yes
+3E069,TSR,Technology and software under restriction,15 CFR 740.6,"Yes, except N/A for Macau, destinations in Country Group D:5, or destinations subject to the RS control in 3A999."
+3E101,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+3E102,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+3E201,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+3E202,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+3E611,STA,Strategic Trade Authorization,15 CFR 740.20,1. Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any “technology” in 3E611.
+3E611,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+3E901,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship any item in this ECCN to any of the destinations listed in Country Group A:5 or A:6 (See Supplement No.1 to part 740 of the EAR).
+3E901,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+3E905,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship any item in this ECCN to any of the destinations listed in Country Group A:5 or A:6 (See Supplement No.1 to part 740 of the EAR).
+3E905,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+3E980,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+3E991,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+3E992,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship or transmit “technology” specified in this ECCN to any of the destinations listed in Country Group A:5 or A:6 (see supplement no. 1 to part 740 of the EAR).
+3E992,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+3E993,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship or transmit “technology” specified in this ECCN to any of the destinations listed in Country Group A:5 or A:6 (see supplement no. 1 to part 740 of the EAR).
+3E993,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+3E994,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship or transmit “technology” specified in this ECCN to any of the destinations listed in Country Group A:5 or A:6 (see supplement no. 1 to part 740 of the EAR).
+3E994,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+4A001,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+4A001,LVS,Shipments of limited value,15 CFR 740.3,$5000 for 4A001.a; N/A for MT.
+4A001,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship any commodity in 4A001.a.2 to any of the destinations listed in Country Group A:6 (See Supplement No.1 to part 740 of the EAR).
+4A003,ACM,Advanced Compute Manufacturing,15 CFR 740.28,Yes for 4A003.z
+4A003,AIA,Artificial Intelligence Authorization,15 CFR 740.27,"Yes for 4A003.z.1.a, z.2.a"
+4A003,APP,Computers,15 CFR 740.7,"Yes, for computers controlled by 4A003.b, and “electronic assemblies” controlled by 4A003.c, to the exclusion of other technical parameters. See § 740.7 of the EAR."
+4A003,GBS,Shipments to Country Group B countries,15 CFR 740.4,"Yes, for 4A003.g and “specially designed” “parts” and “components” therefor, exported separately or as part of a system."
+4A003,LPP,Low Processing Performance,15 CFR 740.29,"Yes for 4A003.z.1.a, z.2.a"
+4A003,LVS,Shipments of limited value,15 CFR 740.3,"$5000; N/A for 4A003.b, c, and z."
+4A003,NAC/ACA,,,"Yes, for 4A003.z."
+4A004,AIA,Artificial Intelligence Authorization,15 CFR 740.27,Yes for 4A004.z.1
+4A004,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+4A004,LPP,Low Processing Performance,15 CFR 740.29,Yes for 4A004.z.1
+4A004,LVS,Shipments of limited value,15 CFR 740.3,"$5000, N/A for 4A004.z"
+4A004,NAC/ACA,,,"Yes, for 4A004.z."
+4A005,ACM,Advanced Compute Manufacturing,15 CFR 740.28,Yes for 4A005.z
+4A005,AIA,Artificial Intelligence Authorization,15 CFR 740.27,Yes for 4A005.z.1
+4A005,APP,Computers,15 CFR 740.7,N/A
+4A005,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+4A005,LPP,Low Processing Performance,15 CFR 740.29,Yes for 4A005.z.1
+4A005,LVS,Shipments of limited value,15 CFR 740.3,N/A
+4A005,NAC/ACA,,,"Yes, for 4A005.z."
+4A005,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship items specified by ECCN 4A005.
+4A090,ACM,Advanced Compute Manufacturing,15 CFR 740.28,Yes
+4A090,AIA,Artificial Intelligence Authorization,15 CFR 740.27,Yes for 4A090.a
+4A090,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+4A090,LPP,Low Processing Performance,15 CFR 740.29,Yes for 4A090.a
+4A090,LVS,Shipments of limited value,15 CFR 740.3,N/A
+4A090,NAC/ACA,,,Yes
+4A101,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+4A101,LVS,Shipments of limited value,15 CFR 740.3,N/A
+4A906,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+4A906,LVS,Shipments of limited value,15 CFR 740.3,N/A
+4A906,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship any item in this ECCN to any of the destinations listed in Country Group A:5 or A:6 (See Supplement No.1 to part 740 of the EAR).
+4A980,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+4A980,LVS,Shipments of limited value,15 CFR 740.3,N/A
+4A994,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+4A994,LVS,Shipments of limited value,15 CFR 740.3,N/A
+4D001,ACM,Advanced Compute Manufacturing,15 CFR 740.28,Yes for “software” for commodities controlled by 4A003.z
+4D001,AIA,Artificial Intelligence Authorization,15 CFR 740.27,"Yes for “software” for commodities controlled by 4A003.z.1.a, z.2.a, 4A004.z.1, and 4A005.z.1"
+4D001,APP,Computers,15 CFR 740.7,Yes to specific countries (see § 740.7 of the EAR for eligibility criteria).
+4D001,STA,Strategic Trade Authorization,15 CFR 740.20,"License Exception STA may not be used to ship or transmit “software” “specially designed” or modified for the “development” or “production” of equipment specified by ECCN 4A001.a.2 or for the “development” or “production” of “digital computers” having an 'Adjusted Peak Performance' ('APP') exceeding 29 Weighted TeraFLOPS (WT) to any of the destinations listed in Country Group A:6 (See Supplement No.1 to part 740 of the EAR); may not be used to ship or transmit “software” specified in 4D001.a “specially designed” for the “development” or “production” of equipment specified by ECCN 4A005; and may not be used to ship or transmit “software” for commodities controlled by 4A003.z.1.a, z.2.a, 4A004.z.1, and 4A005.z.1 to any of the destinations listed in Country Group A:5 or A:6."
+4D001,TSR,Technology and software under restriction,15 CFR 740.6,"Yes, except for “software” for the following:"
+4D004,APP,Computers,15 CFR 740.7,N/A
+4D004,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship or transmit “software” specified by ECCN 4D004.
+4D004,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+4D090,ACM,Advanced Compute Manufacturing,15 CFR 740.28,Yes
+4D090,AIA,Artificial Intelligence Authorization,15 CFR 740.27,Yes for commodities controlled by 4A090.a
+4D090,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+4D906,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship any item in this ECCN to any of the destinations listed in Country Group A:5 or A:6 (See Supplement No.1 to part 740 of the EAR).
+4D906,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+4D980,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+4D993,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+4D994,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+4E001,ACM,Advanced Compute Manufacturing,15 CFR 740.28,"Yes for “technology” for commodities controlled by 4A003.z, 4A004.z, 4A005.z, 4A090 or “software” specified by 4D001 (for 4A003.z, 4A004.z and 4A005.z), or 4D090."
+4E001,AIA,Artificial Intelligence Authorization,15 CFR 740.27,"Yes for “technology” for commodities controlled by 4A003.z.1.a, z.2.a, 4A004.z.1, 4A005.z.1, 4A090.a or “software” specified by 4D001 (for 4A003.z.1.a, z.2.a, 4A004.z.1 and 4A005.z.1), or 4D090.a"
+4E001,APP,Computers,15 CFR 740.7,"Yes, to specific countries (see § 740.7 of the EAR for eligibility criteria)."
+4E001,STA,Strategic Trade Authorization,15 CFR 740.20,"License Exception STA may not be used to ship or transmit “technology” according to the General Technology Note for the “development” or “production” of any of the following equipment or “software”: a. Equipment specified by ECCN 4A001.a.2; b. “Digital computers” having an 'Adjusted Peak Performance' ('APP') exceeding 70 Weighted TeraFLOPS (WT); c. “software” specified in the License Exception STA paragraph found in the License Exception section of ECCN 4D001; or “technology” for commodities controlled by 4A003.z.1.b, z.2.b, 4A004.z.2, 4A005.z.2, 4A090.b or “software” specified by 4D001 (for 4A003.z.1.b, z.2.b, 4A004.z.2, and 4A005.z.2), or 4D090.b to any of the destinations listed in Country Group A:6 (See Supplement No. 1 to part 740 of the EAR). License Exception STA may not be used to ship or transmit “technology” for commodities controlled by 4A003.z.1.a, z.2.a, 4A004.z.1, 4A005.z.1, 4A090.a or “software” specified by 4D001 (for 4A003.z.1.a, z.2.a, 4A004.z.1 and 4A005.z.1), or 4D090.a to any of the destinations listed in Country Group A:5 or A:6 (See Supplement No. 1 to part 740 of the EAR)."
+4E001,TSR,Technology and software under restriction,15 CFR 740.6,"Yes, except for the following:"
+4E091,ACM,Advanced Compute Manufacturing,15 CFR 740.28,No
+4E091,AIA,Artificial Intelligence Authorization,15 CFR 740.27,Yes
+4E091,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship or transmit “technology” specified by ECCN 4E091 to any of the destinations listed in Country Group A:5 or A:6 (See Supplement No.1 to part 740 of the EAR).
+4E091,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+4E906,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship any item in this ECCN to any of the destinations listed in Country Group A:5 or A:6 (See Supplement No.1 to part 740 of the EAR).
+4E906,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+4E980,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+4E992,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+4E993,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+5A001,GBS,Shipments to Country Group B countries,15 CFR 740.4,"Yes, except 5A001.a, b.5, e, and h."
+5A001,LVS,Shipments of limited value,15 CFR 740.3,"N/A for 5A001.a, b.5, .e, f.3 and .h; $5000 for 5A001.b.1, .b.2, .b.3, .b.6, .d, f.2, f.4, and .g; $3000 for 5A001.c."
+5A001,STA,Strategic Trade Authorization,15 CFR 740.20,"License Exception STA may not be used to ship any commodity in 5A001.j to any of the destinations listed in Country Group A:5 or A:6 (See Supplement No. 1 to part 740 of the EAR), or any commodity in 5A001.b.3, .b.5 or .h to any of the destinations listed in Country Group A:6 (See Supplement No.1 to part 740 of the EAR)."
+5A101,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+5A101,LVS,Shipments of limited value,15 CFR 740.3,N/A
+5A980,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+5A980,LVS,Shipments of limited value,15 CFR 740.3,N/A
+5A991,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+5A991,LVS,Shipments of limited value,15 CFR 740.3,N/A
+5B001,GBS,Shipments to Country Group B countries,15 CFR 740.4,"Yes, except N/A for 5B001.a (for 5A001.j)"
+5B001,LVS,Shipments of limited value,15 CFR 740.3,"$5000, except N/A for 5B001.a (for 5A001.j)"
+5B001,STA,Strategic Trade Authorization,15 CFR 740.20,"License Exception STA may not be used to ship 5B001.a equipment and “specially designed” components or “accessories” therefor, “specially designed” for the “development” or “production” of equipment, functions or features specified by in ECCN 5A001.b.3, .b.5 or .h to any of the destinations listed in Country Group A:6 (See Supplement No.1 to part 740 of the EAR) and 5A001.j to any of the destinations listed in Country Group A:5 or A:6."
+5B991,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+5B991,LVS,Shipments of limited value,15 CFR 740.3,N/A
+5C991,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+5C991,LVS,Shipments of limited value,15 CFR 740.3,N/A
+5D001,STA,Strategic Trade Authorization,15 CFR 740.20,"License Exception STA may not be used to ship or transmit 5D001.a “software” “specially designed” for the “development” or “production” of equipment, functions or features, specified by ECCN 5D001.a (for 5A001.j) and 5D001.c (for 5A001.j or 5B001.a (for 5A001.j)) to any of the destinations listed in Country Group A:5 or A:6 (See Supplement No.1 to part 740 of the EAR); 5A001.b.3, .b.5 or .h; and for 5D001.b. for “software” “specially designed” or modified to support “technology” specified by the STA paragraph in the License Exception section of ECCN 5E001 to any of the destinations listed in Country Group A:6."
+5D001,TSR,Technology and software under restriction,15 CFR 740.6,"Yes, except for exports and reexports to destinations outside of those countries listed in Country Group A:5 (See Supplement No. 1 to part 740 of the EAR) of “software” controlled by 5D001.a and “specially designed” for items controlled by 5A001.b.5 and 5A001.h, and N/A for “software” classified under ECCN 5D001.a (for 5A001.j) or 5D001.c (for 5A001.j or 5B001.a (for 5A001.j))."
+5D101,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+5D980,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+5D991,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+5E001,STA,Strategic Trade Authorization,15 CFR 740.20,"License Exception STA may not be used to ship or transmit “technology” according to the General Technology Note for the “development” or “production” of equipment, functions or features specified by 5A001.b.3, .b.5 or .h; or for “software” in 5D001.a or .c, that is specified in the STA paragraph in the License Exception section of ECCN 5D001 to any of the destinations listed in Country Group A:6 (See Supplement No.1 to part 740 of the EAR); or “technology” specified in 5E001.a according to the General Technology Note for the “development” or “production” of equipment, functions or features specified by 5A001.j, 5B001.a (for 5A001.j), 5D001.a (for 5A001.j), 5D001.c (for 5A001.j or 5B001.a) to any destinations listed in Country Group A:5 or A:6."
+5E001,TSR,Technology and software under restriction,15 CFR 740.6,"Yes, except for exports or reexports to destinations outside of those countries listed in Country Group A:5 (See Supplement No. 1 to part 740 of the EAR) of “technology” controlled by 5E001 for the “development” or “production” of the following:"
+5E101,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+5E980,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+5E991,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+5A002,ACM,Advanced Compute Manufacturing,15 CFR 740.28,Yes for 5A002.z
+5A002,AIA,Artificial Intelligence Authorization,15 CFR 740.27,"Yes 5A002.z.1.a, z.2.a, z.3.a, z.4.a, z.5.a"
+5A002,ENC,"Encryption commodities, software, and technology",15 CFR 740.17,"Yes for certain EI controlled commodities, see § 740.17 of the EAR for eligibility."
+5A002,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+5A002,LPP,Low Processing Performance,15 CFR 740.29,"Yes for 5A002.z.1.a, z.2.a, z.3.a, z.4.a, z.5.a"
+5A002,LVS,Shipments of limited value,15 CFR 740.3,"Yes: $500 for “components,”"
+5A002,NAC/ACA,,,"Yes, for 5A002.z.1.b, z.2.b"
+5A992,ACM,Advanced Compute Manufacturing,15 CFR 740.28,Yes for 5A992.z
+5A992,AIA,Artificial Intelligence Authorization,15 CFR 740.27,Yes for 5A992.z.1
+5A992,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+5A992,LPP,Low Processing Performance,15 CFR 740.29,Yes for 5A992.z.1
+5A992,LVS,Shipments of limited value,15 CFR 740.3,N/A
+5A992,NAC/ACA,,,"Yes, for 5A992.z.2; N/A for all other 5A992 commodities."
+5A003,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+5A003,LVS,Shipments of limited value,15 CFR 740.3,Yes: $500 for “components.”
+5A004,ACM,Advanced Compute Manufacturing,15 CFR 740.28,Yes for 5A004.z
+5A004,AIA,Artificial Intelligence Authorization,15 CFR 740.27,"Yes for 5A004.z.1.a, z.2.a"
+5A004,ENC,"Encryption commodities, software, and technology",15 CFR 740.17,Yes for certain EI controlled commodities. See § 740.17 of the EAR for eligibility.
+5A004,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+5A004,LPP,Low Processing Performance,15 CFR 740.29,"Yes for 5A004.z.1.a, z.2.a"
+5A004,LVS,Shipments of limited value,15 CFR 740.3,Yes: $500 for “components”; N/A for 5A004.z. N/A for systems and equipment.
+5A004,NAC/ACA,,,"Yes, for 5A004.z.1.b, z.2.b"
+5B002,ENC,"Encryption commodities, software, and technology",15 CFR 740.17,"Yes for certain EI controlled equipment, see § 740.17 of the EAR for eligibility."
+5B002,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+5B002,LVS,Shipments of limited value,15 CFR 740.3,N/A
+5D002,ACM,Advanced Compute Manufacturing,15 CFR 740.28,Yes for 5D002.z
+5D002,AIA,Artificial Intelligence Authorization,15 CFR 740.27,"Yes for 5D002.z.1.a, z.2.a, z.3.a, z.4.a, z.5.a, z.6.a, z.7.a, z.8.a, and z.9.a"
+5D002,ENC,"Encryption commodities, software, and technology",15 CFR 740.17,Yes for certain EI controlled software. See § 740.17 of the EAR for eligibility.
+5D002,NAC/ACA,,,"Yes, for 5D002.z."
+5D002,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+5D992,ACM,Advanced Compute Manufacturing,15 CFR 740.28,Yes for 5D992.z
+5D992,AIA,Artificial Intelligence Authorization,15 CFR 740.27,Yes for 5D992.z.1
+5D992,NAC/ACA,,,"Yes, for 5D992.z."
+5D992,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+5E002,ACM,Advanced Compute Manufacturing,15 CFR 740.28,Yes for “technology” for commodities controlled by 5A002.z or 5A004.z or “software” specified by 5D002 (for 5A002.z or 5A004.z commodities
+5E002,AIA,Artificial Intelligence Authorization,15 CFR 740.27,"Yes for “technology” for commodities controlled by 5A002.z.1.a, z.2.a, z.3.a, z.4.a, z.5.a or 5A004.z.1.a, z.2.a or “software” specified by 5D002 (for 5A002.z.1.a, z.2.a, z.3.a, z.4.a, z.5.a or 5A004.z.1.a, z.2.a commodities)"
+5E002,ENC,"Encryption commodities, software, and technology",15 CFR 740.17,Yes for certain EI controlled technology. See § 740.17 of the EAR for eligibility.
+5E002,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+5E992,ACM,Advanced Compute Manufacturing,15 CFR 740.28,Yes for “technology” for commodities controlled by 5A992.z or “software” controlled by 5D992.z
+5E992,AIA,Artificial Intelligence Authorization,15 CFR 740.27,Yes for “technology” for commodities controlled by 5A992.z.1 or “software” controlled by 5D992.z.1
+5E992,NAC/ACA,,,N/A
+5E992,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+6A001,GBS,Shipments to Country Group B countries,15 CFR 740.4,Yes for 6A001.a.1.b.4.
+6A001,LVS,Shipments of limited value,15 CFR 740.3,"$3000; N/A for 6A001.a.1.b.1 object detection and location systems having a transmitting frequency below 5 kHz or a sound pressure level exceeding 210 dB (reference 1 µPa at 1 m) for equipment with an operating frequency in the band from 2 kHz to 30 kHz inclusive; 6A001.a.1.e, 6A001.a.2.a.1, a.2.a.2, 6A001.a.2.a.3, a.2.a.5, a.2.a.6, 6A001.a.2.b; processing equipment controlled by 6A001.a.2.c, and “specially designed” for real-time application with towed acoustic hydrophone arrays; a.2.e.1, a.2.e.2; and bottom or bay cable systems controlled by 6A001.a.2.f and having processing equipment “specially designed” for real-time application with bottom or bay cable systems."
+6A001,STA,Strategic Trade Authorization,15 CFR 740.20,"License Exception STA may not be used to ship commodities in 6A001.a.1.b, 6A001.a.1.e or 6A001.a.2 (except .a.2.a.4) to any of the destinations listed in Country Group A:6 (See Supplement No.1 to part 740 of the EAR)."
+6A002,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+6A002,LVS,Shipments of limited value,15 CFR 740.3,$500 for 6A002.f.
+6A003,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+6A003,LVS,Shipments of limited value,15 CFR 740.3,"$1500, except N/A for 6A003.a.3 through a.6, b.1, b.3 and b.4."
+6A003,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship any commodity in 6A003.b.3 or b.4 to any of the destinations listed in Country Group A:6 (See Supplement No.1 to part 740 of the EAR).
+6A004,GBS,Shipments to Country Group B countries,15 CFR 740.4,"Yes for 6A004.a.1, a.2, a.4, .b, d.2, and .f."
+6A004,LVS,Shipments of limited value,15 CFR 740.3,$3000
+6A004,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA may not be used to ship any commodity in 6A004.c or .d to any of the destinations listed in Country Group A:6 (See Supplement No. 1 to part 740 of the EAR).
+6A005,GBS,Shipments to Country Group B countries,15 CFR 740.4,"Neodymium-doped (other than glass) “lasers” controlled by 6A005.b.6.d.2 (except 6A005.b.6.d.2.b) that have an output wavelength exceeding 1,000 nm, but not exceeding 1,100 nm, and an average or CW output power not exceeding 2 kW, and operate in a pulse-excited, non- “Q-switched” multiple-transverse mode, or in a continuously excited, multiple-transverse mode; Dye and Liquid Lasers controlled by 6A005.c.1, c.2 and c.3, except for a pulsed single longitudinal mode oscillator having an average output power exceeding 1 W and a repetition rate exceeding 1 kHz if the “pulse duration” is less than 100 ns; CO “lasers” controlled by 6A005.d.2 having a CW maximum rated single or multimode output power not exceeding 10 kW; CO2 or CO/CO2 “lasers” controlled by 6A005.d.3 having an output wavelength in the range from 9,000 to 11,000 nm and having a pulsed output not exceeding 2 J per pulse and a maximum rated average single or multimode output power not exceeding 5 kW; and CO2 “lasers” controlled by 6A005.d.3 that operate in CW multiple-transverse mode, and having a CW output power not exceeding 15 kW."
+6A005,LVS,Shipments of limited value,15 CFR 740.3,N/A for NP items
+6A006,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+6A006,LVS,Shipments of limited value,15 CFR 740.3,"$1500, N/A for 6A006.a.1; “Magnetometers” and subsystems defined in 6A006.a.2 using optically pumped or nuclear precession (proton/Overhauser) having a 'sensitivity' lower (better) than 2 pT (rms) per square root Hz; and 6A006.d, and 6A006.e."
+6A006,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship any commodity in: 6A006.a.1; or 6A006.a.2; or 6A006.c.1 “Magnetic gradiometers” using multiple “magnetometers” specified by 6A006.a.1 or 6.A006.a.2; or 6A006.d or .e (only for underwater receivers incorporating magnetometers specified in 6A006.a.1 or 6A006.a.2) to any of the destinations listed in Country Group A:6 (See Supplement No.1 to part 740 of the EAR).
+6A007,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+6A007,LVS,Shipments of limited value,15 CFR 740.3,$3000; N/A for MT
+6A008,GBS,Shipments to Country Group B countries,15 CFR 740.4,"Yes, for 6A008.b, .c, and l.1 only"
+6A008,LVS,Shipments of limited value,15 CFR 740.3,$5000; N/A for MT and for 6A008.j.1.
+6A008,STA,Strategic Trade Authorization,15 CFR 740.20,"License Exception STA may not be used to ship any commodity in 6A008.d, 6A008.h or 6A008.k to any of the destinations listed in Country Group A:6 (See Supplement No. 1 to part 740 of the EAR)."
+6A102,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+6A102,LVS,Shipments of limited value,15 CFR 740.3,N/A
+6A107,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+6A107,LVS,Shipments of limited value,15 CFR 740.3,N/A
+6A108,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+6A108,LVS,Shipments of limited value,15 CFR 740.3,N/A
+6A202,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+6A202,LVS,Shipments of limited value,15 CFR 740.3,N/A
+6A203,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+6A203,LVS,Shipments of limited value,15 CFR 740.3,N/A
+6A205,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+6A205,LVS,Shipments of limited value,15 CFR 740.3,N/A
+6A225,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+6A225,LVS,Shipments of limited value,15 CFR 740.3,N/A
+6A226,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+6A226,LVS,Shipments of limited value,15 CFR 740.3,N/A
+6A293,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+6A293,LVS,Shipments of limited value,15 CFR 740.3,N/A
+6A293,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA (§ 740.20 of the EAR) may not be used for ECCN 6A293.
+6A991,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+6A991,LVS,Shipments of limited value,15 CFR 740.3,N/A
+6A992,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+6A992,LVS,Shipments of limited value,15 CFR 740.3,N/A
+6A993,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+6A993,LVS,Shipments of limited value,15 CFR 740.3,N/A
+6A994,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+6A994,LVS,Shipments of limited value,15 CFR 740.3,N/A
+6A995,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+6A995,LVS,Shipments of limited value,15 CFR 740.3,N/A
+6A996,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+6A996,LVS,Shipments of limited value,15 CFR 740.3,N/A
+6A997,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+6A997,LVS,Shipments of limited value,15 CFR 740.3,N/A
+6A998,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+6A998,LVS,Shipments of limited value,15 CFR 740.3,N/A
+6A999,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+6A999,LVS,Shipments of limited value,15 CFR 740.3,N/A
+6B002,GBS,Shipments to Country Group B countries,15 CFR 740.4,Yes
+6B002,LVS,Shipments of limited value,15 CFR 740.3,"$5,000"
+6B004,GBS,Shipments to Country Group B countries,15 CFR 740.4,Yes for 6B004.b
+6B004,LVS,Shipments of limited value,15 CFR 740.3,$5000
+6B007,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+6B007,LVS,Shipments of limited value,15 CFR 740.3,$5000
+6B008,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+6B008,LVS,Shipments of limited value,15 CFR 740.3,N/A
+6B008,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship any commodity in this entry to any of the destinations listed in Country Group A:6 (See Supplement No. 1 to part 740 of the EAR).
+6B108,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+6B108,LVS,Shipments of limited value,15 CFR 740.3,N/A
+6B619,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+6B619,LVS,Shipments of limited value,15 CFR 740.3,$1500
+6B619,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 6B619.
+6B995,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+6B995,LVS,Shipments of limited value,15 CFR 740.3,N/A
+6C002,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+6C002,LVS,Shipments of limited value,15 CFR 740.3,$3000
+6C004,GBS,Shipments to Country Group B countries,15 CFR 740.4,Yes for 6C004.a and .e
+6C004,LVS,Shipments of limited value,15 CFR 740.3,$1500
+6C005,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+6C005,LVS,Shipments of limited value,15 CFR 740.3,$1500
+6C992,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+6C992,LVS,Shipments of limited value,15 CFR 740.3,N/A
+6C994,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+6C994,LVS,Shipments of limited value,15 CFR 740.3,N/A
+6D001,STA,Strategic Trade Authorization,15 CFR 740.20,"License Exception STA may not be used to ship or transmit “software” “specially designed” for the “development” or “production” of equipment specified by ECCNs 6A004.c, 6A004.d, 6A008.d, 6A008.h, 6A008.k, or 6B008 to any of the destinations listed in Country Group A:6 (See Supplement No. 1 to part 740 of the EAR)"
+6D001,TSR,Technology and software under restriction,15 CFR 740.6,"Yes, except for the following:"
+6D002,TSR,Technology and software under restriction,15 CFR 740.6,"Yes, except N/A for the following: (1) Items controlled for MT reasons; (2) “Software” “specially designed” for the “use” of “space qualified” “laser” radar or Light Detection and Ranging (LIDAR) equipment defined in 6A008.j.1; or (3) “Software” “specially designed” for the “use” of commodities controlled by 6A002.b."
+6D003,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship or transmit software in 6D003.a to any of the destinations listed in Country Group A:6 (See Supplement No.1 to part 740 of the EAR).
+6D003,TSR,Technology and software under restriction,15 CFR 740.6,"Yes, except for 6D003.c and exports or reexports to destinations outside of those countries listed in Country Group A:5 (See Supplement No. 1 to part 740 of the EAR) of “software” for items controlled by 6D003.a."
+6D102,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+6D103,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+6D201,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+6D619,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 6D619.
+6D619,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+6D991,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+6D992,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+6D993,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+6E001,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship or transmit any technology in this entry to any of the destinations listed in Country Group A:6 (See Supplement No.1 to part 740 of the EAR).
+6E001,TSR,Technology and software under restriction,15 CFR 740.6,"Yes, except for the following: (1) Items controlled for MT reasons; (2) “Technology” for commodities controlled by 6A002, 6A004.e or 6A008.j.1; (3) “Technology” for 6A003 cameras, unless for “technology” for the integration of 6A003 cameras into camera systems “specially designed” for civil automotive applications; (4) “Technology” for “software” “specially designed” for “space qualified” “laser” radar or Light Detection and Ranging (LIDAR) equipment defined in 6A008.j.1 and controlled by 6D001 or 6D002; or (5) Exports or reexports to destinations outside of those countries listed in Country Group A:5 (See Supplement No. 1 to part 740 of the EAR) of “technology” for the “development” of the following: (a) Items controlled by 6A001.a.1.b, 6A001.a.1.e, 6A001.a.2.a.1, 6A001.a.2.a.2, 6A001.a.2.a.3, 6A001.a.2.a.5, 6A001.a.2.a.6, 6A001.a.2.b, 6A001.a.2.d, 6A001.a.2.e., 6A004.c, 6A004.d, 6A006.a.2, 6A006.c.1, 6A006.d, 6A006.e, 6A008.d, 6A008.h, 6A008.k, 6B008, or 6D003.a; (b) Equipment controlled by 6A001.a.2.c or 6A001.a.2.f when “specially designed” for real time applications; or (c) “Software” controlled by 6D001 and “specially designed” for the “development” or “production” of equipment controlled by 6B008, or 6D003.a."
+6E002,STA,Strategic Trade Authorization,15 CFR 740.20,"License Exception STA may not be used to ship or transmit “technology” according to the General Technology Note for the “production” of equipment specified in the STA exclusion paragraphs found in the License Exception sections of by ECCNs 6A001, 6A002, 6A003, 6A004, 6A006, 6A008, or 6B008 to any of the destinations listed in Country Group A:6 (See Supplement No.1 to part 740 of the EAR)."
+6E002,TSR,Technology and software under restriction,15 CFR 740.6,"Yes, except for the following:"
+6E003,TSR,Technology and software under restriction,15 CFR 740.6,Yes
+6E101,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+6E201,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+6E202,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+6E619,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 6E619.
+6E619,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+6E991,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+6E992,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+6E993,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+7A001,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+7A001,LVS,Shipments of limited value,15 CFR 740.3,N/A
+7A002,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+7A002,LVS,Shipments of limited value,15 CFR 740.3,N/A
+7A003,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+7A003,LVS,Shipments of limited value,15 CFR 740.3,N/A
+7A004,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+7A004,LVS,Shipments of limited value,15 CFR 740.3,N/A
+7A005,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+7A005,LVS,Shipments of limited value,15 CFR 740.3,N/A
+7A006,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+7A006,LVS,Shipments of limited value,15 CFR 740.3,N/A
+7A008,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+7A008,LVS,Shipments of limited value,15 CFR 740.3,N/A
+7A101,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+7A101,LVS,Shipments of limited value,15 CFR 740.3,N/A
+7A102,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+7A102,LVS,Shipments of limited value,15 CFR 740.3,N/A
+7A103,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+7A103,LVS,Shipments of limited value,15 CFR 740.3,N/A
+7A104,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+7A104,LVS,Shipments of limited value,15 CFR 740.3,N/A
+7A105,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+7A105,LVS,Shipments of limited value,15 CFR 740.3,N/A
+7A107,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+7A107,LVS,Shipments of limited value,15 CFR 740.3,N/A
+7A116,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+7A116,LVS,Shipments of limited value,15 CFR 740.3,N/A
+7A611,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+7A611,LVS,Shipments of limited value,15 CFR 740.3,$1500
+7A611,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 7A611.
+7A994,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+7A994,LVS,Shipments of limited value,15 CFR 740.3,N/A
+7B001,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+7B001,LVS,Shipments of limited value,15 CFR 740.3,N/A
+7B002,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+7B002,LVS,Shipments of limited value,15 CFR 740.3,N/A
+7B003,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+7B003,LVS,Shipments of limited value,15 CFR 740.3,N/A
+7B101,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+7B101,LVS,Shipments of limited value,15 CFR 740.3,N/A
+7B102,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+7B102,LVS,Shipments of limited value,15 CFR 740.3,N/A
+7B611,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+7B611,LVS,Shipments of limited value,15 CFR 740.3,$1500
+7B611,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 7B611.
+7B994,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+7B994,LVS,Shipments of limited value,15 CFR 740.3,N/A
+7D001,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+7D002,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+7D003,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship or transmit software in 7D003.a or .b to any of the destinations listed in Country Group A:6 (See Supplement No. 1 to part 740 of the EAR).
+7D003,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+7D004,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship or transmit “software” in 7D004.a to .d and .g to any of the destinations listed in Country Group A:6 (See Supplement No. 1 to part 740 of the EAR).
+7D004,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+7D005,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+7D101,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+7D102,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+7D611,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any software in 7D611.
+7D611,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+7D994,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+7E001,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship or transmit any technology in this entry to any of the destinations listed in Country Group A:6 (See Supplement No. 1 to part 740 of the EAR).
+7E001,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+7E002,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship or transmit any technology in this entry to any of the destinations listed in Country Group A:6 (See Supplement No. 1 to part 740 of the EAR).
+7E002,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+7E003,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+7E004,STA,Strategic Trade Authorization,15 CFR 740.20,"(1) Paragraph (c)(1) of License Exception STA (§ 740.20(c)(1) of the EAR) may not be used for 7E004, except for 7E004.a.7. (2) Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for 7E004, except for 7E004.a.7."
+7E004,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+7E101,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+7E102,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+7E611,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any technology in 7E611.
+7E611,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+7E994,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+8A001,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+8A001,LVS,Shipments of limited value,15 CFR 740.3,$5000; N/A for 8A001.b and .c.1
+8A001,STA,Strategic Trade Authorization,15 CFR 740.20,"License Exception STA may not be used to ship any commodity in 8A001.b, 8A001.c or 8A001.d to any of the destinations listed in Country Group A:6 (See Supplement No.1 to part 740 of the EAR)."
+8A002,GBS,Shipments to Country Group B countries,15 CFR 740.4,"Yes for manipulators for civil end uses (e.g., underwater oil, gas or mining operations) controlled by 8A002.i.2 and having 5 degrees of freedom of movement; and 8A002.r."
+8A002,LVS,Shipments of limited value,15 CFR 740.3,$5000; N/A for 8A002.o.3.b
+8A002,STA,Strategic Trade Authorization,15 CFR 740.20,"License Exception STA may not be used to ship any commodity in 8A002.b, h, j, o.3, or p to any of the destinations listed in Country Group A:6 (See Supplement No.1 to part 740 of the EAR)."
+8A609,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+8A609,LVS,Shipments of limited value,15 CFR 740.3,"$1,500"
+8A609,STA,Strategic Trade Authorization,15 CFR 740.20,"(1) Paragraph (c)(1) of License Exception STA (§ 740.20(c)(1) of the EAR) may not be used for any item in 8A609.a, unless determined by BIS to be eligible for License Exception STA in accordance with § 740.20(g) (License Exception STA eligibility requests for 9x515 and “600 series” items). (2) Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 8A609."
+8A620,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+8A620,LVS,Shipments of limited value,15 CFR 740.3,"$1,500"
+8A620,STA,Strategic Trade Authorization,15 CFR 740.20,"(1) Paragraph (c)(1) of License Exception STA (§ 740.20(c)(1) of the EAR) may not be used for any item in 8A620.a or .b, unless determined by BIS to be eligible for License Exception STA in accordance with § 740.20(g) (License Exception STA eligibility requests for “600 series” end items). (2) Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 8A620."
+8A992,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+8A992,LVS,Shipments of limited value,15 CFR 740.3,N/A
+8B001,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+8B001,LVS,Shipments of limited value,15 CFR 740.3,"$3,000"
+8B609,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+8B609,LVS,Shipments of limited value,15 CFR 740.3,$1500
+8B609,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 8B609.
+8B620,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+8B620,LVS,Shipments of limited value,15 CFR 740.3,$1500
+8B620,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 8B620.
+8C001,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+8C001,LVS,Shipments of limited value,15 CFR 740.3,N/A
+8C609,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+8C609,LVS,Shipments of limited value,15 CFR 740.3,$1500
+8C609,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 8C609.
+8D001,STA,Strategic Trade Authorization,15 CFR 740.20,"License Exception STA may not be used to ship or transmit “software” “specially designed” for the “development” or “production” of equipment in 8A001.b, 8A001.c, 8A002.b, 8A002.h, 8A002.j, 8A002.o.3 or 8A002.p to any of the destinations listed in Country Group A:6 (See Supplement No. 1 to part 740 of the EAR)."
+8D001,TSR,Technology and software under restriction,15 CFR 740.6,"Yes, except for exports or reexports to destinations outside of those countries listed in Country Group A:5 (See Supplement No. 1 to part 740 of the EAR) of “software” “specially designed” for the “development” or “production” of equipment controlled by 8A001.b, 8A001.c.1, or 8A002.o.3.b."
+8D002,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship or transmit any software in this entry to any of the destinations listed in Country Group A:6 (See Supplement No. 1 to part 740 of the EAR).
+8D002,TSR,Technology and software under restriction,15 CFR 740.6,Yes
+8D609,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any “software” in 8D609.
+8D609,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+8D620,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any “software” in 8D620.
+8D620,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+8D992,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+8D999,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+8E001,STA,Strategic Trade Authorization,15 CFR 740.20,"License Exception STA may not be used to ship or transmit “technology” according to the General Technology Note for the “development” or “production” of equipment specified by 8A001.b, 8A001.c, 8A002.b, 8A002.h, 8A002.j, 8A002.o.3 or 8A002.p to any of the destinations listed in Country Group A:6 (See Supplement No.1 to part 740 of the EAR)."
+8E001,TSR,Technology and software under restriction,15 CFR 740.6,"Yes, except for exports or reexport to destinations outside of those countries listed in Country Group A:5 (Supplement No. 1 to part 740 of the EAR) of “technology” for items controlled by 8A001.b, 8A001.c.1 or 8A002.o.3.b."
+8E002,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship or transmit technology in 8E002.a to any of the destinations listed in Country Group A:6 (See Supplement No. 1 to part 740 of the EAR).
+8E002,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+8E609,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any “technology” in 8E609.
+8E609,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+8E620,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any “technology” in 8E620.
+8E620,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+8E992,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+9A001,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9A001,LVS,Shipments of limited value,15 CFR 740.3,N/A
+9A002,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9A002,LVS,Shipments of limited value,15 CFR 740.3,"$5,000"
+9A003,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9A003,LVS,Shipments of limited value,15 CFR 740.3,$5000
+9A004,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9A004,LVS,Shipments of limited value,15 CFR 740.3,N/A
+9A012,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9A012,LVS,Shipments of limited value,15 CFR 740.3,N/A
+9A012,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship commodities in 9A012.a that are controlled for missile technology (MT) reasons that have a payload capability of at least 500 kg to a range of at least 300 km to any of the destinations listed in Country Groups A:5 or A:6 (See supplement no. 1 to part 740 of the EAR).
+9A101,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9A101,LVS,Shipments of limited value,15 CFR 740.3,N/A
+9A102,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9A102,LVS,Shipments of limited value,15 CFR 740.3,N/A
+9A106,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9A106,LVS,Shipments of limited value,15 CFR 740.3,N/A
+9A110,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9A110,LVS,Shipments of limited value,15 CFR 740.3,N/A
+9A115,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9A115,LVS,Shipments of limited value,15 CFR 740.3,N/A
+9A120,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9A120,LVS,Shipments of limited value,15 CFR 740.3,N/A
+9A515,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9A515,LVS,Shipments of limited value,15 CFR 740.3,$1500
+9A515,STA,Strategic Trade Authorization,15 CFR 740.20,"(1) Paragraph (c)(1) of License Exception STA (§ 740.20(c)(1) of the EAR) may not be used for “spacecraft” in ECCNs 9A515.a.1, a.2, a.3, or a.4, “sub-orbital craft,” or items in 9A515.g, unless determined by BIS to be eligible for License Exception STA in accordance with § 740.20(g) (License Exception STA eligibility requests for certain 9x515 and “600 series” items). (2) License Exception STA may not be used if the “spacecraft” controlled in ECCN 9A515.a.1, a.2, a.3, or a.4 contains a separable or removable propulsion system described in USML Category IV(d)(2) or USML Category XV(e)(12) and designated MT. (3) Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 9A515."
+9A604,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9A604,LVS,Shipments of limited value,15 CFR 740.3,N/A
+9A604,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in this ECCN 9A604.
+9A610,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9A610,LVS,Shipments of limited value,15 CFR 740.3,"$1,500"
+9A610,STA,Strategic Trade Authorization,15 CFR 740.20,"(1) Paragraph (c)(1) of License Exception STA (§ 740.20(c)(1) of the EAR) may not be used for any item in 9A610.a (i.e., “end item” military aircraft), unless determined by BIS to be eligible for License Exception STA in accordance with § 740.20(g) (License Exception STA eligibility requests for 9x515 and “600 series” items). (2) License Exception STA may not be used to ship commodities in 9A610.a that are controlled for missile technology (MT) reasons that have a payload capability of at least 500 kg to a range of at least 300 km to any of the destinations listed in Country Groups A:5 or A:6 (See supplement no.1 to part 740 of the EAR). (3) Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 9A610."
+9A619,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9A619,LVS,Shipments of limited value,15 CFR 740.3,"$1,500"
+9A619,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in ECCN 9A619.
+9A620,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9A620,LVS,Shipments of limited value,15 CFR 740.3,$1500.
+9A620,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 9A620.
+9A980,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9A980,LVS,Shipments of limited value,15 CFR 740.3,N/A
+9A990,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9A990,LVS,Shipments of limited value,15 CFR 740.3,N/A
+9A991,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9A991,LVS,Shipments of limited value,15 CFR 740.3,N/A
+9A992,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9A992,LVS,Shipments of limited value,15 CFR 740.3,N/A
+9B001,GBS,Shipments to Country Group B countries,15 CFR 740.4,"Yes, except N/A for MT"
+9B001,LVS,Shipments of limited value,15 CFR 740.3,"$5000, except N/A for MT"
+9B001,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship commodities in 9B001 to any of the destinations listed in Country Group A:6 (See Supplement No.1 to part 740 of the EAR).
+9B002,GBS,Shipments to Country Group B countries,15 CFR 740.4,"Yes, except N/A for MT"
+9B002,LVS,Shipments of limited value,15 CFR 740.3,"$3,000, except N/A for MT"
+9B003,GBS,Shipments to Country Group B countries,15 CFR 740.4,"Yes, except N/A for MT"
+9B003,LVS,Shipments of limited value,15 CFR 740.3,"$5000, except N/A for MT"
+9B004,GBS,Shipments to Country Group B countries,15 CFR 740.4,"Yes, except N/A for MT"
+9B004,LVS,Shipments of limited value,15 CFR 740.3,"$3000, except N/A for MT"
+9B005,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9B005,LVS,Shipments of limited value,15 CFR 740.3,N/A
+9B006,GBS,Shipments to Country Group B countries,15 CFR 740.4,Yes
+9B006,LVS,Shipments of limited value,15 CFR 740.3,$3000
+9B007,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9B007,LVS,Shipments of limited value,15 CFR 740.3,N/A
+9B008,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9B008,LVS,Shipments of limited value,15 CFR 740.3,$5000
+9B009,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9B009,LVS,Shipments of limited value,15 CFR 740.3,"$5,000"
+9B010,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9B010,LVS,Shipments of limited value,15 CFR 740.3,N/A
+9B104,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9B104,LVS,Shipments of limited value,15 CFR 740.3,N/A
+9B105,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9B105,LVS,Shipments of limited value,15 CFR 740.3,N/A
+9B106,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9B106,LVS,Shipments of limited value,15 CFR 740.3,N/A
+9B115,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9B115,LVS,Shipments of limited value,15 CFR 740.3,N/A
+9B116,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9B116,LVS,Shipments of limited value,15 CFR 740.3,N/A
+9B117,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9B117,LVS,Shipments of limited value,15 CFR 740.3,N/A
+9B515,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9B515,LVS,Shipments of limited value,15 CFR 740.3,$1500; $5000 for 9B515.b
+9B515,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 9B515.
+9B604,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9B604,LVS,Shipments of limited value,15 CFR 740.3,"$1,500"
+9B604,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in this ECCN 9B604.
+9B610,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9B610,LVS,Shipments of limited value,15 CFR 740.3,$1500
+9B610,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 9B610.
+9B619,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9B619,LVS,Shipments of limited value,15 CFR 740.3,"$1,500"
+9B619,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in ECCN 9B619.
+9B620,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9B620,LVS,Shipments of limited value,15 CFR 740.3,$1500.
+9B620,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 9B620.
+9B990,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9B990,LVS,Shipments of limited value,15 CFR 740.3,N/A
+9B991,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9B991,LVS,Shipments of limited value,15 CFR 740.3,N/A
+9C110,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9C110,LVS,Shipments of limited value,15 CFR 740.3,N/A
+9C610,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9C610,LVS,Shipments of limited value,15 CFR 740.3,$1500
+9C610,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in 9C610.
+9C619,GBS,Shipments to Country Group B countries,15 CFR 740.4,N/A
+9C619,LVS,Shipments of limited value,15 CFR 740.3,"$1,500"
+9C619,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in ECCN 9C619.
+9D001,STA,Strategic Trade Authorization,15 CFR 740.20,"License Exception STA may not be used to ship or transmit “software” “specially designed” or modified for the “development” of equipment or “technology”, specified by ECCNs 9B001.b. or 9E003.a.1, 9E003.a.2 to a.5, 9E003.a.8, or 9E003.h to any of the destinations listed in Country Group A:6 (See supplement no.1 to part 740 of the EAR)."
+9D001,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+9D002,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship or transmit “software” “specially designed” or modified for the “production” of equipment specified by 9B001.b to any of the destinations listed in Country Group A:6 (See supplement no.1 to part 740 of the EAR).
+9D002,TSR,Technology and software under restriction,15 CFR 740.6,N/A.
+9D003,TSR,Technology and software under restriction,15 CFR 740.6,"Yes, except N/A for MT"
+9D004,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship or transmit software in 9D004.a and 9D004.c to any of the destinations listed in Country Group A:6 (See supplement no.1 to part 740 of the EAR)
+9D004,TSR,Technology and software under restriction,15 CFR 740.6,N/A.
+9D101,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+9D104,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+9D515,STA,Strategic Trade Authorization,15 CFR 740.20,"(1) Paragraph (c)(1) of License Exception STA (§ 740.20(c)(1) of the EAR) may not be used for 9D515.b, .d, or .e. (2) Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any “software” in 9D515."
+9D515,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+9D604,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in this ECCN 9D604.
+9D604,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+9D610,STA,Strategic Trade Authorization,15 CFR 740.20,(1) Paragraph (c)(1) of License Exception STA (§ 740.20(c)(1) of the EAR) may not be used for 9D610.b. (2) Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any software in 9D610.
+9D610,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+9D619,STA,Strategic Trade Authorization,15 CFR 740.20,(1) Paragraph (c)(1) of License Exception STA (§ 740.20(c)(1) of the EAR) may not be used for 9D619.b. (2) Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any software in ECCN 9D619.
+9D619,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+9D620,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any “software” in 9D620.
+9D620,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+9D990,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+9D991,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+9E001,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship or transmit any technology in this entry to any of the destinations listed in Country Group A:6 (See supplement no. 1 to part 740 of the EAR)
+9E001,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+9E002,STA,Strategic Trade Authorization,15 CFR 740.20,License Exception STA may not be used to ship or transmit any technology in this entry to any of the destinations listed in Country Group A:6 (See Supplement No.1 to part 740 of the EAR).
+9E002,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+9E003,STA,Strategic Trade Authorization,15 CFR 740.20,"License Exception STA may not be used to ship or transmit any technology in 9E003.a.1 to a.5, 9E003.c., 9E003.h, or 9E003.i (other than technology for fan or power turbines) to any of the destinations listed in Country Group A:5 or A:6 (See Supplement No.1 to part 740 of the EAR)."
+9E003,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+9E101,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+9E102,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+9E515,STA,Strategic Trade Authorization,15 CFR 740.20,"(1) Paragraph (c)(1) of License Exception STA (§ 740.20(c)(1) of the EAR) may not be used for ECCN 9E515.b, .d, .e, or .f unless determined by BIS to be eligible for License Exception STA in accordance with § 740.20(g) (License Exception STA eligibility requests for certain 9x515 and “600 series” items). (2) Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any “technology” in 9E515."
+9E515,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+9E604,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any item in this ECCN 9E604.
+9E604,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+9E610,STA,Strategic Trade Authorization,15 CFR 740.20,(1) Paragraph (c)(1) of License Exception STA (§ 740.20(c)(1) of the EAR) may not be used for 9E610.b. (2) Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any technology in 9E610.
+9E610,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+9E619,STA,Strategic Trade Authorization,15 CFR 740.20,(1) Paragraph (c)(1) of License Exception STA (§ 740.20(c)(1) of the EAR) may not be used for 9E619.b. or .c. (2) Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any technology in ECCN 9E619.
+9E619,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+9E620,STA,Strategic Trade Authorization,15 CFR 740.20,Paragraph (c)(2) of License Exception STA (§ 740.20(c)(2) of the EAR) may not be used for any technology in 9E620.
+9E620,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+9E990,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+9E991,TSR,Technology and software under restriction,15 CFR 740.6,N/A
+9E993,TSR,Technology and software under restriction,15 CFR 740.6,N/A

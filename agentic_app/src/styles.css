@@ -1,0 +1,1190 @@
+:root {
+  --bg: #141414;
+  --panel: #1c1c1c;
+  --panel-2: #262626;
+  --edge: #383838;
+  --hair: #2e2e2e;
+  --fg: #e4e4e4;
+  --dim: #9b9b9b;
+  --faint: #8a8a8a;
+  --high: #ee5568;
+  --warn: #f5b942;
+  --mid: #3a9bd9;
+  --low: #5fae7e;
+  --mono: Consolas, Monaco, "Courier New", monospace;
+  color-scheme: dark;
+}
+
+/* An author display rule on .gate/.shell outranks the user-agent rule behind
+   [hidden], so without this the app would stay stuck behind the gate. */
+[hidden] {
+  display: none !important;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+}
+
+/* Surfaces the browser owns still belong to the palette. */
+::selection {
+  background: rgba(58, 155, 217, 0.32);
+  color: #ffffff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--mid);
+  outline-offset: 2px;
+}
+
+* {
+  scrollbar-color: var(--edge) transparent;
+  scrollbar-width: thin;
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+*::-webkit-scrollbar-thumb {
+  border: 3px solid transparent;
+  border-radius: 6px;
+  background: var(--edge);
+  background-clip: content-box;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--faint);
+  background-clip: content-box;
+}
+
+/* ---------- sign-in gate ---------- */
+
+.gate {
+  position: fixed;
+  inset: 0;
+  z-index: 9200;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background:
+    radial-gradient(circle at 20% 15%, rgba(58, 155, 217, 0.16), transparent 55%),
+    radial-gradient(circle at 80% 85%, rgba(238, 85, 104, 0.12), transparent 55%), var(--bg);
+}
+
+.gate-card {
+  max-width: 520px;
+  padding: 40px;
+  background: var(--panel);
+  border: 1px solid var(--edge);
+  border-radius: 6px;
+}
+
+.gate-kicker {
+  margin: 0;
+  color: var(--faint);
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+}
+
+.gate h1 {
+  margin: 10px 0 14px;
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.gate-lede {
+  margin: 0 0 26px;
+  color: var(--dim);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.gate-error {
+  margin: 0 0 20px;
+  padding: 11px 13px;
+  border: 1px solid #5c3034;
+  border-radius: 3px;
+  background: #2b1a1c;
+  color: #f2bdb8;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.gate-button {
+  width: 100%;
+  padding: 13px;
+  border: 0;
+  border-radius: 3px;
+  background: var(--mid);
+  color: #08141d;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.gate-button:disabled {
+  background: var(--edge);
+  color: var(--faint);
+  cursor: not-allowed;
+}
+
+.gate-foot {
+  margin: 22px 0 0;
+  color: var(--faint);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* ---------- splash: the boot readout after sign-in ---------- */
+
+.splash {
+  position: fixed;
+  inset: 0;
+  z-index: 9100;
+  display: grid;
+  padding: 24px;
+  /* A scrim, not a cover: the app loads in behind it. */
+  background: rgba(14, 14, 14, 0.3);
+  backdrop-filter: blur(2px) saturate(0.95);
+  place-items: center;
+  transition:
+    opacity 700ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 700ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.splash.is-leaving {
+  opacity: 0;
+  pointer-events: none;
+  transform: scale(1.012);
+}
+
+.splash-inner {
+  width: 100%;
+  max-width: 520px;
+  padding: 30px 32px 26px;
+  border-radius: 6px;
+  background: rgba(26, 26, 26, 0.96);
+  box-shadow: 0 22px 56px rgba(0, 0, 0, 0.55);
+}
+
+.splash-titleline {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.splash-titleline h1 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 30px;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+
+.splash-description {
+  margin: 10px 0 30px;
+  max-width: 46ch;
+  color: #b6b6b6;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.splash-stages {
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--hair);
+  list-style: none;
+}
+
+.splash-stages li {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 11px 2px;
+  border-bottom: 1px solid var(--hair);
+  animation: splash-row 520ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes splash-row {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+.splash-mark {
+  display: grid;
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+  color: var(--low);
+  place-items: center;
+}
+
+.splash-mark i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--edge);
+  animation: splash-pulse 1400ms ease-in-out infinite;
+}
+
+@keyframes splash-pulse {
+  50% {
+    background: var(--faint);
+  }
+}
+
+.splash-stage-label {
+  flex: 0 0 auto;
+  color: #d8d8d8;
+  font-size: 13px;
+}
+
+.is-pending .splash-stage-label {
+  color: #8f8f8f;
+}
+
+.splash-stage-detail {
+  overflow: hidden;
+  flex: 1 1 auto;
+  color: #8f8f8f;
+  font-size: 12px;
+  text-align: right;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.splash-progress {
+  height: 2px;
+  margin-top: 22px;
+  background: var(--hair);
+}
+
+.splash-progress div {
+  height: 2px;
+  background: var(--mid);
+  transform-origin: left center;
+  transition: transform 560ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.splash-foot {
+  margin: 18px 0 0;
+  color: #8f8f8f;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .splash,
+  .splash-stages li,
+  .splash-progress div,
+  .splash-mark i {
+    animation: none;
+    transition-duration: 1ms;
+  }
+}
+
+/* ---------- app shell ---------- */
+
+.shell {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* ---------- intro ---------- */
+
+.intro {
+  position: fixed;
+  inset: 0;
+  /* Above the assistant component, which otherwise paints over a lower scrim. */
+  z-index: 9000;
+  display: grid;
+  overflow-y: auto;
+  padding: 32px 24px;
+  /* A scrim, not a cover: the map is already live behind it. */
+  background: rgba(14, 14, 14, 0.26);
+  backdrop-filter: blur(2px) saturate(0.95);
+  place-items: center;
+}
+
+.intro-inner {
+  width: min(760px, 100%);
+  padding: 36px 40px 32px;
+  border-radius: 6px;
+  background: rgba(26, 26, 26, 0.97);
+  box-shadow: 0 26px 64px rgba(0, 0, 0, 0.58);
+  animation: intro-rise 620ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes intro-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+
+.intro-titleline {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.intro-titleline h1 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 30px;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+
+.intro-lede {
+  margin: 10px 0 0;
+  color: #c4c4c4;
+  font-size: 15px;
+  line-height: 1.55;
+  max-width: 60ch;
+}
+
+.intro-body {
+  display: grid;
+  gap: 28px;
+  margin-top: 28px;
+  padding-top: 26px;
+  border-top: 1px solid var(--hair);
+  grid-template-columns: 1.25fr 1fr;
+}
+
+.intro-body h2 {
+  margin: 0 0 9px;
+  color: #ededed;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.intro-body p {
+  margin: 0 0 10px;
+  color: #b6b6b6;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.intro-body strong {
+  color: #e4e4e4;
+  font-weight: 600;
+}
+
+.intro-prompts {
+  margin: 0 0 10px;
+  padding: 0;
+  list-style: none;
+}
+
+.intro-prompts li {
+  padding: 5px 0;
+  border-top: 1px solid var(--hair);
+  color: #cfcfcf;
+  font-size: 12.5px;
+  line-height: 1.45;
+}
+
+.intro-prompts li:first-child {
+  border-top: 0;
+}
+
+.intro-figures {
+  display: flex;
+  gap: 34px;
+  margin: 26px 0 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--hair);
+}
+
+.intro-figures dt {
+  color: #ffffff;
+  font-family: var(--mono);
+  font-size: 21px;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+.intro-figures dd {
+  margin: 3px 0 0;
+  color: var(--faint);
+  font-size: 10px;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.intro-proceed {
+  margin-top: 28px;
+  padding: 12px 26px;
+  border: 0;
+  border-radius: 3px;
+  background: var(--mid);
+  color: #08141d;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background-color 150ms ease,
+    transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.intro-proceed:hover {
+  background: #4fb0ea;
+  transform: translateY(-1px);
+}
+
+.intro-foot {
+  margin: 22px 0 0;
+  color: var(--faint);
+  font-size: 11px;
+  line-height: 1.65;
+}
+
+.intro-foot strong {
+  color: #c0c0c0;
+}
+
+.intro-foot a {
+  color: var(--mid);
+}
+
+@media (max-width: 780px) {
+  .intro-inner {
+    padding: 26px 22px 24px;
+  }
+
+  .intro-body {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .intro-titleline h1 {
+    font-size: 24px;
+  }
+
+  .intro-figures {
+    gap: 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .intro-inner {
+    animation: none;
+  }
+
+  .intro-proceed:hover {
+    transform: none;
+  }
+}
+
+/* ---------- header: the console's status readout ---------- */
+
+.topbar {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: stretch;
+  height: 78px;
+  border-bottom: 1px solid var(--edge);
+  background: linear-gradient(180deg, #1f1f1f 0%, var(--panel) 100%);
+  /* The legend tooltip hangs past the bar, so the header has to outrank the map
+     and the assistant below it. The assistant's own panels sit in the thousands,
+     hence the height; still well under the splash at 9000. */
+  position: relative;
+  z-index: 8000;
+}
+
+.topbar > * {
+  display: flex;
+  align-items: center;
+  padding: 0 18px;
+}
+
+.topbar > * + * {
+  border-left: 1px solid var(--hair);
+}
+
+.topbar-identity {
+  flex: 1 1 auto;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 5px;
+  min-width: 0;
+}
+
+.topbar-titleline {
+  display: flex;
+  align-items: baseline;
+  gap: 11px;
+  min-width: 0;
+}
+
+.topbar-title {
+  margin: 0;
+  color: #ffffff;
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+.demo-badge {
+  flex: 0 0 auto;
+  padding: 3px 9px;
+  border: 1px solid #6a5522;
+  border-radius: 999px;
+  background: #332a15;
+  color: #f7c95f;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.topbar-description {
+  overflow: hidden;
+  max-width: 100%;
+  margin: 0;
+  color: #b6b6b6;
+  font-size: 12.5px;
+  line-height: 1.35;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* The readout always answers "what am I looking at", so the slot never collapses. */
+.readout {
+  gap: 10px;
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+.readout-state {
+  width: 6px;
+  height: 6px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: var(--faint);
+  transition: background-color 180ms cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+
+.readout.is-altered .readout-state {
+  background: var(--warn);
+}
+
+.readout-label {
+  overflow: hidden;
+  color: #b6b6b6;
+  font-size: 12.5px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.readout.is-altered .readout-label {
+  color: var(--fg);
+}
+
+.readout-count {
+  flex: 0 0 auto;
+  color: #9d9d9d;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  font-variant-numeric: tabular-nums;
+}
+
+.readout-count b {
+  color: var(--fg);
+  font-weight: 600;
+}
+
+.readout.is-altered .readout-count b {
+  color: var(--warn);
+}
+
+.readout-reset {
+  display: inline-flex;
+  gap: 6px;
+  flex: 0 0 auto;
+  align-items: center;
+  margin-left: 4px;
+  padding: 5px 10px 5px 8px;
+  border: 1px solid var(--edge);
+  border-radius: 3px;
+  background: transparent;
+  color: var(--dim);
+  font-family: inherit;
+  font-size: 11px;
+  cursor: pointer;
+  transition:
+    color 140ms ease,
+    border-color 140ms ease;
+}
+
+.readout-reset:hover {
+  border-color: var(--faint);
+  color: var(--fg);
+}
+
+.topbar-source {
+  flex: 0 0 auto;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 3px;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.source-agency {
+  color: #b6b6b6;
+  font-size: 12px;
+  text-decoration: underline;
+  text-decoration-color: var(--edge);
+  text-underline-offset: 3px;
+  transition:
+    color 140ms ease,
+    text-decoration-color 140ms ease;
+}
+
+.source-agency:hover {
+  color: var(--mid);
+  text-decoration-color: var(--mid);
+}
+
+.source-currency {
+  color: #9d9d9d;
+  font-size: 12px;
+}
+
+.source-currency time {
+  color: var(--dim);
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.topbar-account {
+  gap: 10px;
+  flex: 0 0 auto;
+}
+
+.avatar {
+  display: grid;
+  width: 26px;
+  height: 26px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: #30414d;
+  color: #cfe3f2;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  place-items: center;
+}
+
+.account-name {
+  color: #b6b6b6;
+  font-size: 12.5px;
+  white-space: nowrap;
+}
+
+.ghost-button {
+  padding: 6px 12px;
+  border: 1px solid var(--edge);
+  border-radius: 3px;
+  background: transparent;
+  color: var(--dim);
+  font-family: inherit;
+  font-size: 11px;
+  cursor: pointer;
+  transition:
+    color 140ms ease,
+    border-color 140ms ease;
+}
+
+.ghost-button:hover {
+  border-color: var(--faint);
+  color: var(--fg);
+}
+
+/* ---------- header: map legend ---------- */
+
+.legend {
+  gap: 9px;
+  flex: 0 0 auto;
+}
+
+.legend-item {
+  position: relative;
+  display: inline-flex;
+  gap: 4px;
+  align-items: center;
+  cursor: default;
+}
+
+.legend-dot {
+  width: 5px;
+  height: 5px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+}
+
+.legend-label {
+  color: var(--faint);
+  font-size: 9px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.legend-item:hover .legend-label,
+.legend-item:focus-visible .legend-label {
+  color: var(--fg);
+}
+
+/* Hangs below the bar so the legend itself stays a row of dots. */
+.legend-tip {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: -10px;
+  z-index: 20;
+  display: block;
+  width: 210px;
+  padding: 8px 10px;
+  border: 1px solid var(--edge);
+  border-radius: 3px;
+  background: var(--panel-2);
+  box-shadow: 0 8px 20px rgb(0 0 0 / 45%);
+  color: var(--dim);
+  font-size: 11px;
+  letter-spacing: normal;
+  line-height: 1.5;
+  text-transform: none;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-3px);
+  transition:
+    opacity 130ms ease,
+    transform 130ms ease;
+}
+
+.legend-item:hover .legend-tip,
+.legend-item:focus-visible .legend-tip {
+  opacity: 1;
+  transform: none;
+}
+
+.legend-tip b {
+  display: block;
+  margin-bottom: 3px;
+  color: var(--fg);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.legend-tip-count {
+  display: block;
+  margin-top: 4px;
+  color: var(--faint);
+  font-family: var(--mono);
+  font-size: 10px;
+}
+
+@media (max-width: 1100px) {
+  .topbar-description,
+  .topbar-source,
+  .account-name {
+    display: none;
+  }
+
+  .legend-label {
+    display: none;
+  }
+
+  .topbar-identity {
+    justify-content: center;
+  }
+
+  .topbar > * {
+    padding: 0 12px;
+  }
+
+  .topbar-title {
+    overflow: hidden;
+    flex: 0 1 auto;
+    min-width: 0;
+    text-overflow: ellipsis;
+  }
+
+  .readout {
+    gap: 8px;
+  }
+
+  .readout-reset span,
+  .readout-reset {
+    font-size: 0;
+  }
+
+  .readout-reset {
+    padding: 6px;
+    gap: 0;
+  }
+}
+
+.banner {
+  padding: 10px 18px;
+  border-bottom: 1px solid #5a4a26;
+  background: #2a2318;
+  color: #f0d9a8;
+  font-size: 13px;
+}
+
+.stage {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+
+.main-col {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.map-wrap {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 360px;
+}
+
+arcgis-map {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.side {
+  display: flex;
+  flex: 0 0 400px;
+  flex-direction: column;
+  width: 400px;
+  min-height: 0;
+  border-left: 1px solid var(--edge);
+}
+
+.assistant {
+  flex: 0 0 400px;
+  width: 400px;
+  min-height: 0;
+  border-left: 1px solid var(--edge);
+}
+
+.assistant-placeholder {
+  background: var(--panel);
+}
+
+/* ---------- docked panel ---------- */
+
+/* A strip under the map: sized to the cards, so no column is left half empty.
+   The height is fixed rather than fitted, because a pop-up card loads its
+   content asynchronously; a strip that grew on arrival would resize the map a
+   second time, after the zoom had already framed the country. */
+.dock {
+  display: flex;
+  flex: 0 0 auto;
+  box-sizing: border-box;
+  height: 330px;
+  gap: 12px;
+  padding: 12px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  border-top: 1px solid var(--edge);
+  background: var(--bg);
+  animation: dock-in 260ms ease-out;
+}
+
+/* Opacity and transform only: animating the height would resize the map on every
+   frame and make the arrival worse than the pop it replaces. */
+@keyframes dock-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dock {
+    animation: none;
+  }
+}
+
+.dock-section {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 320px;
+  height: 100%;
+}
+
+/* A tall card scrolls inside itself rather than stretching the strip. Scrolling
+   the card and not the section keeps the close button pinned. */
+.dock-section > .card {
+  max-height: 100%;
+  overflow-y: auto;
+}
+
+.dock-close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 2;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: 1px solid var(--edge);
+  border-radius: 3px;
+  background: var(--panel-2);
+  color: var(--dim);
+  font-size: 15px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.dock-close:hover {
+  color: var(--fg);
+}
+
+.card {
+  border: 1px solid var(--edge);
+  border-radius: 4px;
+  background: var(--panel);
+  overflow: hidden;
+}
+
+.card-head {
+  padding: 13px 15px 12px;
+  border-bottom: 1px solid var(--edge);
+}
+
+.card-head h2 {
+  margin: 0;
+  padding-right: 26px;
+  font-family: var(--mono);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.card-head p {
+  margin: 5px 0 0;
+  color: var(--dim);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background: var(--hair);
+  border-bottom: 1px solid var(--edge);
+}
+
+.stat {
+  padding: 11px 14px;
+  background: var(--panel-2);
+}
+
+.stat-value {
+  display: block;
+  font-family: var(--mono);
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.stat-label {
+  display: block;
+  margin-top: 2px;
+  color: var(--faint);
+  font-size: 9px;
+  letter-spacing: 0.06em;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+.tone-high { color: var(--high); }
+.tone-warn { color: var(--warn); }
+.tone-mid { color: var(--mid); }
+.tone-low { color: var(--low); }
+
+.chart-holder {
+  padding: 8px;
+}
+
+arcgis-chart {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.card-note {
+  margin: 0;
+  padding: 10px 15px;
+  border-top: 1px solid var(--hair);
+  color: var(--faint);
+  font-size: 11px;
+  line-height: 1.55;
+}
+
+/* ---------- detail card ---------- */
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 11px 15px 0;
+}
+
+.chip {
+  padding: 2px 6px;
+  border-radius: 2px;
+  background: var(--edge);
+  font-family: var(--mono);
+  font-size: 10px;
+}
+
+.detail-rows {
+  margin: 0;
+  padding: 11px 15px;
+}
+
+.detail-row {
+  display: flex;
+  gap: 10px;
+  padding: 6px 0;
+  border-top: 1px solid var(--hair);
+  font-size: 11px;
+  line-height: 1.45;
+}
+
+.detail-row:first-child {
+  border-top: 0;
+}
+
+.detail-row dt {
+  flex: 0 0 42%;
+  color: var(--faint);
+}
+
+.detail-row dd {
+  flex: 1;
+  margin: 0;
+  color: var(--fg);
+}
+
+.detail-body {
+  max-height: 150px;
+  margin: 0 15px 12px;
+  padding: 10px 12px;
+  overflow-y: auto;
+  border: 1px solid var(--hair);
+  border-radius: 3px;
+  background: var(--panel-2);
+  color: var(--dim);
+  font-size: 11px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+.link-row {
+  display: flex;
+  gap: 14px;
+  padding: 0 15px 13px;
+}
+
+.link-row a {
+  color: var(--mid);
+  font-size: 11px;
+}
+
+/* ---------- country pop-up card ---------- */
+
+/* The Arcade pop-up paints its own dark card, so the shell around it stays
+   out of the way and only supplies the scroll box. */
+.country-popup {
+  border: 0;
+  background: transparent;
+}
+
+.country-popup arcgis-feature {
+  display: block;
+  --arcgis-feature-content-padding: 0;
+  background: transparent;
+}
+
+@media (max-width: 1500px) {
+  .assistant {
+    flex-basis: 360px;
+    width: 360px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .assistant {
+    flex-basis: 330px;
+    width: 330px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .assistant {
+    flex-basis: 300px;
+    width: 300px;
+  }
+
+  .dock {
+    flex-direction: column;
+  }
+}
+
+/* Stacking is a last resort: the map and the assistant belong side by side. */
+@media (max-width: 760px) {
+  .stage {
+    flex-direction: column;
+  }
+
+  .main-col {
+    flex: 1 1 55%;
+    min-height: 280px;
+  }
+
+  .assistant {
+    flex: 1 1 45%;
+    width: auto;
+    border-left: 0;
+    border-top: 1px solid var(--edge);
+  }
+}

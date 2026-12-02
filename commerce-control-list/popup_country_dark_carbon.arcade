@@ -1,0 +1,351 @@
+// ══════════════════════════════════════════════════════════════
+//  BIS Commerce Control List — country pop-up   [DARK · CARBON]
+//
+//  Profile : Pop-up element   (Pop-ups ▸ Add content ▸ Arcade)
+//  Returns : Dictionary { type: "text", text: <html> }
+//  Arcade  : 1.40  (ArcGIS Online, JS SDK 5.1)
+//
+//  Styling: neutral carbon greys, one steel-blue accent, severity
+//  carried by tinted pills rather than filled blocks. Built for a
+//  dark basemap — every surface is opaque so nothing shows through.
+//
+//  Data logic is identical to popup_country.arcade.
+// ══════════════════════════════════════════════════════════════
+
+var MAX_ROWS = 20;   // ECCNs listed per category before "+N more". 9999 shows all.
+
+var iso3    = $feature.iso3;
+var embargo = DefaultValue($feature.embargoed, 0) == 1;
+
+// ── helpers ───────────────────────────────────────────────────
+// Escape before inserting any HTML entities, never after, or the
+// ampersand in "&bull;" gets escaped into a visible "&amp;bull;".
+function esc(t) {
+  var s = DefaultValue(t, '');
+  s = Replace(s, '&', '&amp;', true);
+  s = Replace(s, '<', '&lt;',  true);
+  s = Replace(s, '>', '&gt;',  true);
+  return s;
+}
+
+// Plain scan rather than a dictionary: Arcade documents variable
+// keys for reading a dictionary, not for assigning one.
+function lookup(keys, values, k) {
+  for (var i in keys) {
+    if (keys[i] == k) { return values[i]; }
+  }
+  return '';
+}
+
+// ── palette ───────────────────────────────────────────────────
+var BASE  = '#101317';   // outermost surface
+var SURF  = '#161a1f';   // raised panel
+var SUNK  = '#0c0e12';   // recessed strip
+var HAIR  = '#262c34';   // hairline
+var EDGE  = '#343c46';   // stronger divider
+var FG    = '#e6eaef';   // primary text
+var BODYC = '#b3bcc6';   // running text
+var DIM    = '#8b95a1';  // labels
+var FAINT  = '#5f6874';  // incidental
+var ACCENT = '#5b9dd9';
+var MONO = 'Consolas,Monaco,monospace';
+var SANS = 'Avenir Next,Segoe UI,Helvetica Neue,Arial,sans-serif';
+
+// Dark backgrounds need lifted severity hues; the low-chroma
+// versions used on paper go muddy here.
+var HI_FG = '#ff6b6b'; var HI_BG = '#2b1416'; var HI_BD = '#5a2226';
+var WA_FG = '#e8a33d'; var WA_BG = '#2a1f0e'; var WA_BD = '#56411a';
+var MI_FG = '#6aa9e0'; var MI_BG = '#12202d'; var MI_BD = '#24425e';
+var LO_FG = '#4ec99a'; var LO_BG = '#0f2620'; var LO_BD = '#1f4a3c';
+
+// ── related table 1: this country's licence-required ECCNs ────
+// Embargoed destinations carry 'embargo_see_part_746', never
+// 'license_required', so both values must be in the filter or
+// Cuba, Iran, North Korea and Syria come back empty.
+var dets = OrderBy(
+  Filter(
+    FeatureSetByName($datastore, 'eccn_country_determinations',
+                     ['eccn', 'category', 'control_codes'], false),
+    "iso3 = @iso3 AND determination IN ('license_required','embargo_see_part_746')"
+  ),
+  'category ASC, eccn ASC'
+);
+
+var rEccn = [], rCat = [], rCode = [];
+for (var d in dets) {
+  Push(rEccn, d.eccn);
+  Push(rCat,  DefaultValue(d.category, ''));
+  Push(rCode, DefaultValue(d.control_codes, ''));
+}
+var total = Count(rEccn);
+
+// ── related table 2: ECCN headings and licence exceptions ─────
+var eFs = FeatureSetByName($datastore, 'eccns',
+            ['eccn', 'heading', 'category', 'category_title',
+             'license_exception_codes'], false);
+
+var eCode = [], eHead = [], eExc = [];
+var catTitle = ['', '', '', '', '', '', '', '', '', ''];
+for (var e in eFs) {
+  Push(eCode, e.eccn);
+  Push(eHead, DefaultValue(e.heading, ''));
+  Push(eExc,  DefaultValue(e.license_exception_codes, ''));
+  var cs = DefaultValue(e.category, '');
+  if (cs != '') {
+    var ci = Number(cs);
+    if (ci >= 0 && ci <= 9 && catTitle[ci] == '') {
+      catTitle[ci] = DefaultValue(e.category_title, '');
+    }
+  }
+}
+
+// ── related table 3: code to plain English ────────────────────
+var aFs = Filter(
+  FeatureSetByName($datastore, 'acronyms', ['kind', 'code', 'name'], false),
+  "kind IN ('country_chart_column','reason_for_control')"
+);
+var colCode = [], colName = [], rsnCode = [], rsnName = [];
+for (var a in aFs) {
+  if (a.kind == 'country_chart_column') {
+    Push(colCode, a.code);
+    Push(colName, DefaultValue(a.name, ''));
+  } else {
+    Push(rsnCode, a.code);
+    Push(rsnName, DefaultValue(a.name, ''));
+  }
+}
+
+function codeChips(codes) {
+  if (codes == '') { return ''; }
+  var parts = Split(codes, '|');
+  var out = '';
+  for (var i in parts) {
+    var full = lookup(colCode, colName, parts[i]);
+    if (out != '') { out += ' '; }
+    out += '<span style="background-color:' + SUNK + ';border:1px solid ' + HAIR + ';'
+         + 'color:' + DIM + ';display:inline-block;font-family:' + MONO + ';'
+         + 'font-size:10px;padding:0 5px;">'
+         + IIf(full == '', esc(parts[i]),
+               '<abbr title="' + esc(full) + '">' + esc(parts[i]) + '</abbr>')
+         + '</span>';
+  }
+  return out;
+}
+
+// ── severity ──────────────────────────────────────────────────
+var pct = DefaultValue($feature.pct_eccns_any_licence, 0);
+var sev = LO_FG; var sevBg = LO_BG; var sevBd = LO_BD;
+var sevText = 'Limited controls';
+if (embargo) {
+  sev = HI_FG; sevBg = HI_BG; sevBd = HI_BD; sevText = 'Embargoed destination';
+} else if (pct >= 60) {
+  sev = WA_FG; sevBg = WA_BG; sevBd = WA_BD; sevText = 'Broad controls';
+} else if (pct >= 25) {
+  sev = MI_FG; sevBg = MI_BG; sevBd = MI_BD; sevText = 'Substantial controls';
+}
+
+// ── shell ─────────────────────────────────────────────────────
+var h = '<div style="background-color:' + BASE + ';border:1px solid ' + HAIR + ';'
+      + 'font-family:' + SANS + ';overflow:hidden;">';
+
+// ── header ────────────────────────────────────────────────────
+var fn = DefaultValue($feature.chart_footnotes, '');
+h += '<div style="border-bottom:1px solid ' + HAIR + ';padding:16px 18px 14px;">'
+   +   '<div style="color:' + FAINT + ';font-size:9px;letter-spacing:.2em;'
+   +        'text-transform:uppercase;">Export administration regulations</div>'
+   +   '<div style="color:' + FG + ';font-size:22px;font-weight:600;line-height:1.2;'
+   +        'margin-top:8px;">' + esc($feature.country_name) + '</div>'
+   +   '<div style="margin-top:11px;">'
+   +     '<span style="background-color:' + sevBg + ';border:1px solid ' + sevBd + ';'
+   +          'color:' + sev + ';display:inline-block;font-size:10px;'
+   +          'letter-spacing:.1em;padding:3px 9px;text-transform:uppercase;'
+   +          'vertical-align:middle;">' + sevText + '</span>'
+   +     '<span style="color:' + FAINT + ';font-family:' + MONO + ';font-size:11px;'
+   +          'margin-left:10px;vertical-align:middle;">' + esc(iso3)
+   +       IIf(fn == '', '', '  &middot;  FN ' + esc(fn)) + '</span>'
+   +   '</div>'
+   + '</div>';
+
+if (embargo) {
+  h += '<div style="background-color:' + HI_BG + ';border-bottom:1px solid ' + HAIR + ';'
+     +      'border-left:3px solid ' + HI_FG + ';color:#f3b7b7;font-size:11px;'
+     +      'line-height:1.6;padding:11px 15px;">'
+     +   esc(DefaultValue($feature.embargo_note, '')) + '</div>';
+}
+
+// ── determination: 2 × 2 tile grid ────────────────────────────
+// Each tile carries only its right and bottom border so adjacent
+// tiles never double up into a 2px line.
+function tile(label, value, tone, big) {
+  return '<span style="border-right:1px solid ' + HAIR + ';'
+       +      'border-bottom:1px solid ' + HAIR + ';box-sizing:border-box;'
+       +      'display:inline-block;padding:12px 14px;vertical-align:top;width:50%;">'
+       +   '<span style="color:' + tone + ';display:block;font-family:' + MONO + ';'
+       +        'font-size:' + IIf(big, '22px', '18px') + ';line-height:1.1;">'
+       +     '<strong>' + Text(value, '#,###') + '</strong></span>'
+       +   '<span style="color:' + DIM + ';display:block;font-size:10px;'
+       +        'letter-spacing:.06em;line-height:1.45;margin-top:6px;">'
+       +     label + '</span></span>';
+}
+
+h += '<div style="background-color:' + SURF + ';border-bottom:1px solid ' + HAIR + ';'
+   +      'font-size:0;">'
+   +   tile('Licence required by the Country Chart', total, sev, true)
+   +   tile('Cleared by the Country Chart',
+            DefaultValue($feature.n_eccns_no_lic_by_chart, 0), FG, false)
+   +   tile('Chart does not decide',
+            DefaultValue($feature.n_eccns_not_by_chart, 0), FG, false)
+   +   tile('No controls listed in the entry',
+            DefaultValue($feature.n_eccns_no_controls, 0), FG, false)
+   + '</div>';
+
+// ── section label ─────────────────────────────────────────────
+function sectionLabel(name) {
+  return '<div style="color:' + DIM + ';font-size:9px;letter-spacing:.2em;'
+       +      'text-transform:uppercase;"><strong>' + name + '</strong></div>';
+}
+
+// ── basis for control ─────────────────────────────────────────
+var marked = DefaultValue($feature.columns_marked_x, '');
+h += '<div style="padding:16px 18px 8px;">' + sectionLabel('Basis for control');
+
+if (marked == '') {
+  h += '<div style="color:' + FAINT + ';font-size:11px;line-height:1.6;'
+     +      'margin-top:9px;">No Country Chart column is marked for this '
+     +   'destination.</div>';
+} else {
+  // Codes look like CB1, NS2 — split the reason from the column number
+  // and gather the numbers under one row per reason.
+  var seen = [], nums = [];
+  var codes = Split(marked, '|');
+  for (var i2 in codes) {
+    var rc = Left(codes[i2], 2);
+    var nu = Mid(codes[i2], 2, 2);
+    var at = -1;
+    for (var s in seen) { if (seen[s] == rc) { at = s; } }
+    if (at == -1) { Push(seen, rc); Push(nums, nu); }
+    else { nums[at] = nums[at] + ', ' + nu; }
+  }
+  h += '<div style="margin-top:9px;">';
+  for (var r in seen) {
+    var nm = lookup(rsnCode, rsnName, seen[r]);
+    h += '<div style="border-top:1px solid ' + HAIR + ';font-size:0;padding:8px 0;">'
+       +   '<span style="color:' + ACCENT + ';box-sizing:border-box;'
+       +        'display:inline-block;font-family:' + MONO + ';font-size:11px;'
+       +        'vertical-align:top;width:13%;">'
+       +     '<strong>' + esc(seen[r]) + '</strong></span>'
+       +   '<span style="box-sizing:border-box;color:' + BODYC + ';'
+       +        'display:inline-block;font-size:11px;line-height:1.5;'
+       +        'padding-right:6px;vertical-align:top;width:62%;">'
+       +     esc(IIf(nm == '', seen[r], nm)) + '</span>'
+       +   '<span style="box-sizing:border-box;color:' + FAINT + ';'
+       +        'display:inline-block;font-family:' + MONO + ';font-size:10px;'
+       +        'text-align:right;vertical-align:top;width:25%;">col '
+       +     esc(nums[r]) + '</span>'
+       + '</div>';
+  }
+  h += '</div>';
+}
+
+var grpCodes = DefaultValue($feature.country_groups, '');
+if (grpCodes != '') {
+  // country_groups and country_group_names are written in the same
+  // order, so index i of one describes index i of the other.
+  var gc = Split(grpCodes, '|');
+  var gn = Split(DefaultValue($feature.country_group_names, ''), '|');
+  h += '<div style="border-top:1px solid ' + HAIR + ';padding-top:11px;">'
+     +   '<span style="color:' + DIM + ';font-size:9px;letter-spacing:.2em;'
+     +        'text-transform:uppercase;">Country groups&nbsp;&nbsp;</span>';
+  for (var g in gc) {
+    var gname = IIf(g < Count(gn), gn[g], gc[g]);
+    h += '<span style="background-color:' + SURF + ';border:1px solid ' + EDGE + ';'
+       +      'color:' + FG + ';display:inline-block;font-family:' + MONO + ';'
+       +      'font-size:10px;margin:0 4px 4px 0;padding:1px 6px;">'
+       +   '<abbr title="' + esc(gname) + '">' + esc(gc[g]) + '</abbr></span>';
+  }
+  h += '</div>';
+}
+h += '</div>';
+
+// ── controlled items ──────────────────────────────────────────
+h += '<div style="padding:10px 18px 16px;">' + sectionLabel('Controlled items')
+   + '<div style="margin-top:4px;">';
+
+var hasItems = false;
+for (var c = 0; c <= 9; c++) {
+  var cs2 = Text(c);
+  var idx = [];
+  for (var j in rEccn) {
+    if (rCat[j] == cs2) { Push(idx, j); }
+  }
+  var n = Count(idx);
+  if (n == 0) { continue; }
+  hasItems = true;
+
+  var title = catTitle[c];
+  if (title == '') { title = 'Category ' + cs2; }
+
+  h += '<details style="background-color:' + SURF + ';border:1px solid ' + HAIR + ';'
+     +      'margin-top:6px;">'
+     +   '<summary style="color:' + FG + ';font-size:11px;line-height:1.5;'
+     +        'padding:9px 12px;">'
+     +     '<span style="color:' + ACCENT + ';font-family:' + MONO + ';">'
+     +       cs2 + '</span>&nbsp;&nbsp;'
+     +     '<strong>' + esc(title) + '</strong>'
+     +     '<span style="color:' + FAINT + ';">&nbsp;&nbsp;' + Text(n, '#,###')
+     +     '</span></summary>'
+     +   '<div style="background-color:' + BASE + ';border-top:1px solid ' + HAIR + ';'
+     +        'padding:2px 12px 10px;">';
+
+  var shown = 0;
+  for (var k in idx) {
+    if (shown >= MAX_ROWS) { break; }
+    var r2 = idx[k];
+    var code  = rEccn[r2];
+    var chips = IIf(embargo, '', codeChips(rCode[r2]));
+    var exc   = lookup(eCode, eExc, code);
+
+    h += '<div style="border-bottom:1px solid ' + HAIR + ';padding:9px 0;">'
+       +   '<div style="color:' + FG + ';font-family:' + MONO + ';font-size:11px;">'
+       +     '<strong>' + esc(code) + '</strong>'
+       +     IIf(chips == '', '', '<span style="margin-left:8px;">' + chips + '</span>')
+       +   '</div>'
+       +   '<div style="color:' + BODYC + ';font-size:12px;line-height:1.55;'
+       +        'margin-top:4px;">' + esc(lookup(eCode, eHead, code)) + '</div>';
+    if (exc != '') {
+      h += '<div style="color:' + FAINT + ';font-family:' + MONO + ';font-size:10px;'
+         +      'margin-top:4px;">EXC ' + Replace(esc(exc), '|', ' ', true) + '</div>';
+    }
+    h += '</div>';
+    shown++;
+  }
+  if (n > shown) {
+    h += '<div style="color:' + FAINT + ';font-size:10px;padding:9px 0 0;">'
+       +   Text(n - shown, '#,###') + ' further entries not shown</div>';
+  }
+  h += '</div></details>';
+}
+
+if (!hasItems) {
+  h += '<div style="color:' + FAINT + ';font-size:11px;line-height:1.65;'
+     +      'padding-top:9px;">The Commerce Country Chart requires no licence to '
+     +   'this destination for any listed ECCN. Licence exceptions and end-use '
+     +   'controls still apply.</div>';
+}
+h += '</div></div>';
+
+// ── citation ──────────────────────────────────────────────────
+h += '<div style="background-color:' + SUNK + ';border-top:1px solid ' + HAIR + ';'
+   +      'color:' + FAINT + ';font-size:9px;line-height:1.75;padding:12px 18px;">'
+   +   '<span style="color:' + DIM + ';letter-spacing:.16em;">'
+   +     '<strong>SOURCE</strong></span>&nbsp; 15 CFR part 774 supp. 1 '
+   +   '(Commerce Control List) and part 738 supp. 1 (Commerce Country Chart). '
+   +   '<strong>Not legal advice.</strong> Licence exceptions, de minimis rules and '
+   +   'end-use controls (parts 744, 746, 764) are not applied. '
+   +   '<a href="https://www.bis.gov/regulations/ear/interactive-commerce-control-list" '
+   +      'style="color:' + ACCENT + ';">Open the BIS interactive Commerce Control '
+   +   'List</a> (opens in a new tab).</div>';
+
+h += '</div>';
+
+return { type: 'text', text: h };
